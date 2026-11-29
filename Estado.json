@@ -231,7 +231,7 @@
     "urls": {
       "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8": {
         "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "fallos_multimedia": 2,
         "fallos_rapidos": 0,
         "multimedia": {
           "estado": "timeout_o_error"
@@ -672,7 +672,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "934x720",
+          "resolucion": "0x0",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -953,7 +953,7 @@
     "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1435,19 +1435,19 @@
     }
   },
   "PY-097": {
-    "multimedia": "sin_audio_video_confirmado",
+    "multimedia": "decodifica",
     "principal": "http://158.172.217.18:8000/play/a00m/index.m3u8",
     "rapida": "hls_master",
     "urls": {
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "",
-          "estado": "sin_audio_video_confirmado",
-          "resolucion": "",
-          "video": ""
+          "audio": "mp2",
+          "estado": "decodifica",
+          "resolucion": "720x480",
+          "video": "mpeg2video"
         },
         "rapida": "hls_master"
       }
