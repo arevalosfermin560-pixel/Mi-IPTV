@@ -675,7 +675,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "490x360",
+          "resolucion": "384x288",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1643,7 +1643,7 @@
       "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -1891,16 +1891,21 @@
     }
   },
   "PY-149": {
-    "multimedia": "pendiente",
+    "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/panambiveratv/panambiveratv.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/panambiveratv/panambiveratv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
-        "multimedia": {},
-        "rapida": "http_404"
+        "fallos_rapidos": 0,
+        "multimedia": {
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1280x720",
+          "video": "h264"
+        },
+        "rapida": "hls_media"
       }
     }
   },
