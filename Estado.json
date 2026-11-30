@@ -225,7 +225,7 @@
     "urls": {}
   },
   "PY-015": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "error_decodificacion",
     "principal": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
     "rapida": "hls_media",
     "urls": {
@@ -234,7 +234,10 @@
         "fallos_multimedia": 3,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "error_decodificacion",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_media"
       }
@@ -672,7 +675,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "0x0",
+          "resolucion": "1280x720",
           "video": "h264"
         },
         "rapida": "hls_media"
