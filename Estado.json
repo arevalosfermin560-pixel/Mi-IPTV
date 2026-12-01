@@ -5,7 +5,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -43,7 +43,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://a24-live.argosworkspace.com/a24/index.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -100,7 +100,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -138,7 +138,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://america-live.argosworkspace.com/america/index.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -237,7 +237,7 @@
       "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -254,7 +254,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -292,7 +292,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://guapa-live.argosworkspace.com/guapa/index.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -680,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "1280x720",
+          "resolucion": "320x240",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -908,19 +908,19 @@
   "PY-061": {
     "multimedia": "decodifica",
     "principal": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
-    "rapida": "hls_media",
+    "rapida": "http_404",
     "urls": {
       "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 0,
+        "fallos_rapidos": 1,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "hls_media"
+        "rapida": "http_404"
       }
     }
   },
@@ -958,19 +958,19 @@
   "PY-065": {
     "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
-    "rapida": "error_red_URLError",
+    "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -1344,19 +1344,19 @@
   "PY-091": {
     "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
-    "rapida": "error_red_URLError",
+    "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "hls_master"
       }
     }
   },
