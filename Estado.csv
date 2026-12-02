@@ -3,7 +3,7 @@
 2,PY-002,5 Días TV,no,Online,http_404,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
-5,PY-005,AGR FM TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+5,PY-005,AGR FM TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 6,PY-109,AlberdiNET TV,sin enlace,,sin_enlace,pendiente,,,
 7,PY-006,Alcance FM PLAY TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1920x1080
 8,PY-110,Almaya TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
@@ -35,7 +35,7 @@
 34,PY-127,Canal 6 Multimedios,sin enlace,,sin_enlace,pendiente,,,
 35,PY-128,Canal 7 TV Cable Caaguazú,sin enlace,,sin_enlace,pendiente,,,
 36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
-37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 38,PY-129,Canal de Salvación TV,sin enlace,,sin_enlace,pendiente,,,
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 40,PY-019,Canal Noticias PY,sin enlace,,sin_enlace,pendiente,,,
@@ -50,7 +50,7 @@
 49,PY-027,Costanera TV,sin enlace,,sin_enlace,pendiente,,,
 50,PY-028,Del Rey TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 51,PY-029,Diario La Jornada,sin enlace,,sin_enlace,pendiente,,,
-52,PY-030,Dismar Radio TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+52,PY-030,Dismar Radio TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 53,PY-130,DMpy,sin enlace,,sin_enlace,pendiente,,,
 54,PY-031,E40,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 55,PY-032,Educanal,no,Blocked / login,http_403,pendiente,,,
@@ -146,10 +146,10 @@
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
 146,PY-100,UGA TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 147,PY-101,Unicanal,no,Online,hls_media,sin_audio_video_confirmado,,,
-148,PY-102,Unión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+148,PY-102,Unión TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
 149,PY-103,UniRadio TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 150,PY-104,Vamo al Aire TV,sin enlace,,sin_enlace,pendiente,,,
 151,PY-105,Venus Media,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
-152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 153,PY-107,Visión Villarrica,no,Offline,error_red_URLError,pendiente,,,
 154,PY-108,Xpress TV,sin enlace,,sin_enlace,pendiente,,,
