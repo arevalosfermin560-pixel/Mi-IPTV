@@ -1,15 +1,18 @@
 {
   "PY-001": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1600x900",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -155,16 +158,19 @@
     "urls": {}
   },
   "PY-010": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 3,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -325,16 +331,19 @@
     }
   },
   "PY-021": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -431,16 +440,19 @@
     "urls": {}
   },
   "PY-030": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 2,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1280x720",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -501,7 +513,7 @@
       "http://159.203.148.226/live/farra.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -546,7 +558,7 @@
       "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 1,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "estado": "timeout_o_error"
         },
@@ -665,7 +677,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "1280x720",
+          "resolucion": "480x360",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -732,16 +744,19 @@
     }
   },
   "PY-051": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3gen.desdeparaguay.net/monumentaltv/monumentaltv_med/playlist.m3u8?admin=tvaccion",
     "rapida": "hls_master",
     "urls": {
       "https://rds3gen.desdeparaguay.net/monumentaltv/monumentaltv_med/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1280x720",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -831,16 +846,19 @@
     "urls": {}
   },
   "PY-058": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion",
     "rapida": "hls_master",
     "urls": {
       "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -974,16 +992,19 @@
     }
   },
   "PY-068": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
     "rapida": "hls_master",
     "urls": {
       "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1280x720",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -1109,16 +1130,19 @@
     }
   },
   "PY-078": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
     "rapida": "hls_master",
     "urls": {
       "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 3,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -1201,7 +1225,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1475,7 +1499,7 @@
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
