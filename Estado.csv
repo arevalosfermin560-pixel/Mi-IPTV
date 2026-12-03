@@ -34,13 +34,13 @@
 33,PY-015,Canal 5 TV Max,no,Online,hls_media,decodifica,h264,aac,1920x1080
 34,PY-127,Canal 6 Multimedios,sin enlace,,sin_enlace,pendiente,,,
 35,PY-128,Canal 7 TV Cable Caaguazú,sin enlace,,sin_enlace,pendiente,,,
-36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 38,PY-129,Canal de Salvación TV,sin enlace,,sin_enlace,pendiente,,,
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 40,PY-019,Canal Noticias PY,sin enlace,,sin_enlace,pendiente,,,
 41,PY-020,Canal Pro,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1920x1080
-42,PY-021,Cáritas TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+42,PY-021,Cáritas TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 43,PY-022,Causa Común,sin enlace,,sin_enlace,pendiente,,,
 44,PY-112,CBC Canal 8,sin enlace,,sin_enlace,pendiente,,,
 45,PY-023,Central TV,no,Offline,error_red_URLError,pendiente,,,
@@ -66,7 +66,7 @@
 65,PY-137,Fuente Paraguay TV,sin enlace,,sin_enlace,pendiente,,,
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
-68,PY-038,GO TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+68,PY-038,GO TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 69,PY-039,HEi Now,no,Online,hls_master,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,960x720
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -94,7 +94,7 @@
 93,PY-147,NetPlayGo,sin enlace,,sin_enlace,pendiente,,,
 94,PY-056,Next HD,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 95,PY-057,NotiFranco,sin enlace,,sin_enlace,pendiente,,,
-96,PY-058,NPY,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+96,PY-058,NPY,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 97,PY-059,Oasis TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 98,PY-148,Obedira TV,no,Timed out,error_red_URLError,pendiente,,,
 99,PY-060,Occidental TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1092x614
@@ -126,7 +126,7 @@
 125,PY-081,Red Interior TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 126,PY-082,Regional TV Yaguarón,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 127,PY-153,Renueva TV,sin enlace,,sin_enlace,pendiente,,,
-128,PY-083,República TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+128,PY-083,República TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 129,PY-084,Rewind,sin enlace,,sin_enlace,pendiente,,,
 130,PY-085,RTV 12,no,Timed out,error_red_URLError,pendiente,,,
 131,PY-086,Senado TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
