@@ -2,19 +2,19 @@
   "PY-001": {
     "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1600x900",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -100,7 +100,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -331,19 +331,16 @@
     }
   },
   "PY-021": {
-    "multimedia": "decodifica",
+    "multimedia": "timeout_o_error",
     "principal": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "1920x1080",
-          "video": "h264"
+          "estado": "timeout_o_error"
         },
         "rapida": "hls_master"
       }
@@ -680,7 +677,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "480x360",
+          "resolucion": "0x0",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1223,19 +1220,16 @@
     }
   },
   "PY-083": {
-    "multimedia": "decodifica",
+    "multimedia": "timeout_o_error",
     "principal": "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "1280x720",
-          "video": "h264"
+          "estado": "timeout_o_error"
         },
         "rapida": "hls_master"
       }
@@ -1469,7 +1463,7 @@
       "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
