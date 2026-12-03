@@ -1,13 +1,13 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
-1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
+1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1600x900
 2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 5,PY-005,AGR FM TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 6,PY-109,AlberdiNET TV,sin enlace,,sin_enlace,pendiente,,,
 7,PY-006,Alcance FM PLAY TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1920x1080
-8,PY-110,Almaya TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
-9,PY-007,Alt Media TV,no,Offline,http_404,decodifica,h264,aac,1920x1080
+8,PY-110,Almaya TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+9,PY-007,Alt Media TV,no,Offline,hls_media,decodifica,h264,aac,1920x1080
 10,PY-008,América Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 11,PY-009,Areguá TV,sin enlace,,sin_enlace,pendiente,,,
 12,PY-111,Artigas TV Online,sin enlace,,sin_enlace,pendiente,,,
@@ -40,7 +40,7 @@
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 40,PY-019,Canal Noticias PY,sin enlace,,sin_enlace,pendiente,,,
 41,PY-020,Canal Pro,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1920x1080
-42,PY-021,Cáritas TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
+42,PY-021,Cáritas TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 43,PY-022,Causa Común,sin enlace,,sin_enlace,pendiente,,,
 44,PY-112,CBC Canal 8,sin enlace,,sin_enlace,pendiente,,,
 45,PY-023,Central TV,no,Offline,error_red_URLError,pendiente,,,
@@ -50,7 +50,7 @@
 49,PY-027,Costanera TV,sin enlace,,sin_enlace,pendiente,,,
 50,PY-028,Del Rey TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 51,PY-029,Diario La Jornada,sin enlace,,sin_enlace,pendiente,,,
-52,PY-030,Dismar Radio TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+52,PY-030,Dismar Radio TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 53,PY-130,DMpy,sin enlace,,sin_enlace,pendiente,,,
 54,PY-031,E40,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 55,PY-032,Educanal,no,Blocked / login,http_403,pendiente,,,
