@@ -59,14 +59,14 @@
 58,PY-133,En Lengua de Señas TV,sin enlace,,sin_enlace,pendiente,,,
 59,PY-033,Estación Cristal TV,no,Timed out,error_red_URLError,pendiente,,,
 60,PY-134,Estación Radio TV,sin enlace,,sin_enlace,pendiente,,,
-61,PY-034,Farra Play,no,Offline,hls_master,decodifica,h264,aac,426x238
+61,PY-034,Farra Play,no,Offline,http_404,decodifica,h264,aac,426x238
 62,PY-136,Fe TV,sin enlace,,sin_enlace,pendiente,,,
 63,PY-035,Fiera TV,sin enlace,,sin_enlace,pendiente,,,
 64,PY-135,FM Frutillar TV,sin enlace,,sin_enlace,pendiente,,,
 65,PY-137,Fuente Paraguay TV,sin enlace,,sin_enlace,pendiente,,,
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
-68,PY-038,GO TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
+68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,timeout_o_error,,,
 69,PY-039,HEi Now,no,Online,hls_master,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
@@ -144,7 +144,7 @@
 143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
 144,PY-098,TV Canindeyú,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
-146,PY-100,UGA TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+146,PY-100,UGA TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 147,PY-101,Unicanal,no,Online,hls_media,sin_audio_video_confirmado,,,
 148,PY-102,Unión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 149,PY-103,UniRadio TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
