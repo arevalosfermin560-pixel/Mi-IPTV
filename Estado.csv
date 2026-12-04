@@ -50,7 +50,7 @@
 49,PY-027,Costanera TV,sin enlace,,sin_enlace,pendiente,,,
 50,PY-028,Del Rey TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 51,PY-029,Diario La Jornada,sin enlace,,sin_enlace,pendiente,,,
-52,PY-030,Dismar Radio TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+52,PY-030,Dismar Radio TV,sin fallo reportado,Online,hls_master,error_decodificacion,h264,aac,1280x720
 53,PY-130,DMpy,sin enlace,,sin_enlace,pendiente,,,
 54,PY-031,E40,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 55,PY-032,Educanal,no,Blocked / login,http_403,pendiente,,,
@@ -67,7 +67,7 @@
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
 68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,timeout_o_error,,,
-69,PY-039,HEi Now,no,Online,http_404,decodifica,h264,aac,1280x720
+69,PY-039,HEi Now,no,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,480x360
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,384x288
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -86,7 +86,7 @@
 85,PY-146,Miranda Radio TV,sin enlace,,sin_enlace,pendiente,,,
 86,PY-142,Misión TV Digital,sin enlace,,sin_enlace,pendiente,,,
 87,PY-050,MiTV,no,Blocked / login,http_403,pendiente,,,
-88,PY-051,Monumental TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+88,PY-051,Monumental TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 89,PY-052,Ñande Portetepe TV,no,Offline,http_404,pendiente,,,
 90,PY-053,Ñandejara Ne'e TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 91,PY-054,Ñandutí TV,sin fallo reportado,Online,http_403,decodifica,h264,aac,1280x720
