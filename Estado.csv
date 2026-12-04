@@ -1,5 +1,5 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
-1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1600x900
+1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
 2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,640x360
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -122,7 +122,7 @@
 121,PY-078,RCC TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 122,PY-079,RCN TV,no,Timed out,error_red_URLError,pendiente,,,
 123,PY-152,Red Activa Paraguay TV,sin enlace,,sin_enlace,pendiente,,,
-124,PY-080,Red Digital,no,Offline,hls_media,decodifica,h264,aac,1920x1080
+124,PY-080,Red Digital,no,Offline,http_404,decodifica,h264,aac,1920x1080
 125,PY-081,Red Interior TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 126,PY-082,Regional TV Yaguarón,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 127,PY-153,Renueva TV,sin enlace,,sin_enlace,pendiente,,,
