@@ -7,7 +7,7 @@
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -956,17 +956,17 @@
     "urls": {}
   },
   "PY-065": {
-    "multimedia": "decodifica",
+    "multimedia": "error_decodificacion",
     "principal": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
     "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
-          "estado": "decodifica",
+          "estado": "error_decodificacion",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
@@ -1173,7 +1173,7 @@
       "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -1342,19 +1342,16 @@
     }
   },
   "PY-091": {
-    "multimedia": "decodifica",
+    "multimedia": "timeout_o_error",
     "principal": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
     "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "mp2",
-          "estado": "decodifica",
-          "resolucion": "720x480",
-          "video": "mpeg2video"
+          "estado": "timeout_o_error"
         },
         "rapida": "hls_master"
       }
