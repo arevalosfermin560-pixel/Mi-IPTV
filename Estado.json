@@ -40,19 +40,19 @@
   "PY-003": {
     "multimedia": "decodifica",
     "principal": "https://a24-live.argosworkspace.com/a24/index.m3u8",
-    "rapida": "hls_master",
+    "rapida": "http_500",
     "urls": {
       "https://a24-live.argosworkspace.com/a24/index.m3u8": {
-        "exitos_multimedia": 2,
+        "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 0,
+        "fallos_rapidos": 1,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "hls_master"
+        "rapida": "http_500"
       }
     }
   },
@@ -513,7 +513,7 @@
       "http://159.203.148.226/live/farra.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -669,17 +669,17 @@
     }
   },
   "PY-045": {
-    "multimedia": "error_decodificacion",
+    "multimedia": "decodifica",
     "principal": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 2,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
-          "estado": "error_decodificacion",
+          "estado": "decodifica",
           "resolucion": "0x0",
           "video": "h264"
         },
@@ -1171,7 +1171,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
