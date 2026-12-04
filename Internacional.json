@@ -684,6 +684,15 @@
     "url": "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
   },
   {
+    "name": "TSN The Ocho",
+    "id": "TSNTheOcho.ca@SD",
+    "country": "CA",
+    "group": "Deportes",
+    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
+    "language": "English",
+    "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8"
+  },
+  {
     "name": "TyC Sports",
     "id": "TyCSports.ar@SD",
     "country": "AR",
@@ -2778,7 +2787,7 @@
     "group": "Música",
     "logo": "",
     "language": "Spanish",
-    "url": "https://tv.alterna.ar/stream/hls/live.m3u8"
+    "url": "https://tv.alterna.ar/web/live.m3u8"
   },
   {
     "name": "Audiokiss",
@@ -4066,15 +4075,6 @@
     "logo": "https://i.imgur.com/PaQH5JM.png",
     "language": "Spanish",
     "url": "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8"
-  },
-  {
-    "name": "Canal 3 Arroyito",
-    "id": "Canal3Arroyito.ar@SD",
-    "country": "AR",
-    "group": "Argentina",
-    "logo": "https://i.imgur.com/FHVdMwg.jpeg",
-    "language": "Spanish",
-    "url": "https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8"
   },
   {
     "name": "Canal 3 Formosa",
@@ -5488,15 +5488,6 @@
     "logo": "https://i.imgur.com/ZQRb3L3.png",
     "language": "Spanish",
     "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8"
-  },
-  {
-    "name": "Aupur Television",
-    "id": "AupurTelevision.co@SD",
-    "country": "CO",
-    "group": "Colombia",
-    "logo": "https://i.imgur.com/FTv7zpJ.jpeg",
-    "language": "Spanish",
-    "url": "https://canal.aupurtv.co/live/stream/index.m3u8"
   },
   {
     "name": "Blu Radio",
@@ -8145,15 +8136,6 @@
     "url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8"
   },
   {
-    "name": "Parlamento de Navarra",
-    "id": "ParlamentodeNavarra.es@SD",
-    "country": "ES",
-    "group": "España",
-    "logo": "",
-    "language": "Spanish;Basque",
-    "url": "https://broadcasting.parlamentodenavarra.es/live/canal1/master.m3u8"
-  },
-  {
     "name": "Radio Television Marbella",
     "id": "RadioTelevisionMarbella.es@SD",
     "country": "ES",
@@ -8323,6 +8305,15 @@
     "logo": "https://i.imgur.com/5pMo7dL.png",
     "language": "Spanish",
     "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+  },
+  {
+    "name": "Real Madrid TV English",
+    "id": "RealMadridTVEnglish.es@SD",
+    "country": "ES",
+    "group": "España",
+    "logo": "https://i.imgur.com/5pMo7dL.png",
+    "language": "English",
+    "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
   },
   {
     "name": "Agrotendencia TV",
@@ -8998,5 +8989,14 @@
     "logo": "https://i.imgur.com/eTmHk4e.png",
     "language": "German",
     "url": "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8"
+  },
+  {
+    "name": "Allgau TV",
+    "id": "AllgauTV.de@SD",
+    "country": "DE",
+    "group": "Desde Internet",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png",
+    "language": "German",
+    "url": "https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8"
   }
 ]
