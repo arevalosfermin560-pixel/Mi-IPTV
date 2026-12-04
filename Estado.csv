@@ -1,6 +1,6 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
 1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
-2,PY-002,5 Días TV,no,Online,http_404,sin_audio_video_confirmado,,,
+2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 5,PY-005,AGR FM TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
@@ -15,7 +15,7 @@
 14,PY-011,C9N,no,Offline,error_red_URLError,pendiente,,,
 15,PY-113,Caaguazú TV,sin enlace,,sin_enlace,pendiente,,,
 16,PY-012,Cablemás TV,no,Timed out,error_red_URLError,pendiente,,,
-17,PY-013,CAD TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+17,PY-013,CAD TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 18,PY-144,Cadena Master TV,sin enlace,,sin_enlace,pendiente,,,
 19,PY-014,Cambyretá TV,sin enlace,,sin_enlace,pendiente,,,
 20,PY-114,Campo 9 Online,sin enlace,,sin_enlace,pendiente,,,
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,352x262
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -139,7 +139,7 @@
 138,PY-092,Telefuturo,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 139,PY-093,TN Noticias,sin enlace,,sin_enlace,pendiente,,,
 140,PY-094,Trece,no,Online,hls_media,sin_audio_video_confirmado,,,
-141,PY-095,Tropicalia 93.9 FM,no,Online,http_404,sin_audio_video_confirmado,,,
+141,PY-095,Tropicalia 93.9 FM,no,Online,hls_media,sin_audio_video_confirmado,,,
 142,PY-096,TV Aire,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
 144,PY-098,TV Canindeyú,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
