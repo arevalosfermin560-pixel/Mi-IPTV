@@ -669,18 +669,18 @@
     }
   },
   "PY-045": {
-    "multimedia": "decodifica",
+    "multimedia": "error_decodificacion",
     "principal": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8": {
-        "exitos_multimedia": 1,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "480x360",
+          "estado": "error_decodificacion",
+          "resolucion": "0x0",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1448,7 +1448,7 @@
     "rapida": "hls_master",
     "urls": {
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1500,7 +1500,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
