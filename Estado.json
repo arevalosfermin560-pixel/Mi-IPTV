@@ -5,7 +5,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -551,16 +551,19 @@
     "urls": {}
   },
   "PY-038": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -569,7 +572,7 @@
   "PY-039": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -581,7 +584,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
@@ -677,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "640x360",
+          "resolucion": "480x360",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -910,7 +913,7 @@
       "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -1640,19 +1643,19 @@
   "PY-110": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
