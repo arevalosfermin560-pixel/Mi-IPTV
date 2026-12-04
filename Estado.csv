@@ -67,7 +67,7 @@
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
 68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,timeout_o_error,,,
-69,PY-039,HEi Now,no,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+69,PY-039,HEi Now,no,Online,http_404,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
@@ -81,7 +81,7 @@
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
 81,PY-140,Max Plus TV,sin enlace,,sin_enlace,pendiente,,,
 82,PY-048,Mbokayaty TV,sin enlace,,sin_enlace,pendiente,,,
-83,PY-049,Mega TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+83,PY-049,Mega TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 84,PY-141,Mil Ideas TV Canal 10,sin enlace,,sin_enlace,pendiente,,,
 85,PY-146,Miranda Radio TV,sin enlace,,sin_enlace,pendiente,,,
 86,PY-142,Misión TV Digital,sin enlace,,sin_enlace,pendiente,,,
