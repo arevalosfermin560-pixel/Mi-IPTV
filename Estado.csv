@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,0x0
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,480x360
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -100,7 +100,7 @@
 99,PY-060,Occidental TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1092x614
 100,PY-061,Oviedo TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 101,PY-149,Panambi Vera TV,no,Offline,http_404,decodifica,h264,aac,1280x720
-102,PY-062,Paraguay TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+102,PY-062,Paraguay TV,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 103,PY-063,Paraná Medios,sin enlace,,sin_enlace,pendiente,,,
 104,PY-064,Paraná TV,sin enlace,,sin_enlace,pendiente,,,
 105,PY-065,Paravisión,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
@@ -111,7 +111,7 @@
 110,PY-069,Progreso TV,sin enlace,,sin_enlace,pendiente,,,
 111,PY-070,Pykasu Radio TV,sin enlace,,sin_enlace,pendiente,,,
 112,PY-151,Radio Ciudad TV,sin enlace,,sin_enlace,pendiente,,,
-113,PY-071,Radio Colmenar 92.5 FM TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+113,PY-071,Radio Colmenar 92.5 FM TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 114,PY-072,Radio Fénix TV,sin enlace,,sin_enlace,pendiente,,,
 115,PY-073,Radio Guairá TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 116,PY-074,Radio Iguazú TV,sin enlace,,sin_enlace,pendiente,,,
@@ -141,7 +141,7 @@
 140,PY-094,Trece,no,Online,hls_media,sin_audio_video_confirmado,,,
 141,PY-095,Tropicalia 93.9 FM,no,Online,hls_media,sin_audio_video_confirmado,,,
 142,PY-096,TV Aire,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
-143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
+143,PY-097,TV Cámara,no,Online,http_404,decodifica,mpeg2video,mp2,720x480
 144,PY-098,TV Canindeyú,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
 146,PY-100,UGA TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
