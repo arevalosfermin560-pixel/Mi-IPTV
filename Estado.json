@@ -925,16 +925,19 @@
     }
   },
   "PY-062": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_master"
       }
@@ -1028,7 +1031,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://tvdatta.com:3041/live/colmenarlive.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1447,7 +1450,7 @@
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
