@@ -40,19 +40,19 @@
   "PY-003": {
     "multimedia": "decodifica",
     "principal": "https://a24-live.argosworkspace.com/a24/index.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "hls_master",
     "urls": {
       "https://a24-live.argosworkspace.com/a24/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -135,19 +135,19 @@
   "PY-008": {
     "multimedia": "decodifica",
     "principal": "https://america-live.argosworkspace.com/america/index.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_500",
     "urls": {
       "https://america-live.argosworkspace.com/america/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_500"
       }
     }
   },
@@ -289,19 +289,19 @@
   "PY-018": {
     "multimedia": "decodifica",
     "principal": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "hls_master",
     "urls": {
       "https://guapa-live.argosworkspace.com/guapa/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -1102,7 +1102,7 @@
       "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -1559,7 +1559,7 @@
       "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
