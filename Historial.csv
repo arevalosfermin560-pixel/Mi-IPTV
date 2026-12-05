@@ -662,3 +662,7 @@ utc,id,canal,rapida,multimedia,evento
 2026-12-05T01:28:12+00:00,PY-100,UGA TV,http_404,decodifica,estado
 2026-12-05T01:52:51+00:00,PY-003,A24 Paraguay,http_500,decodifica,estado
 2026-12-05T01:52:51+00:00,PY-008,América Paraguay,hls_master,error_decodificacion,estado
+2026-12-05T02:33:42+00:00,PY-003,A24 Paraguay,error_red_URLError,decodifica,estado
+2026-12-05T02:33:42+00:00,PY-008,América Paraguay,error_red_URLError,error_decodificacion,estado
+2026-12-05T02:33:42+00:00,PY-018,Canal Guapa,error_red_URLError,decodifica,estado
+2026-12-05T02:33:42+00:00,PY-100,UGA TV,hls_master,decodifica,estado
