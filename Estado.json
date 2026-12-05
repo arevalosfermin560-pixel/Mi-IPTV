@@ -669,17 +669,17 @@
     }
   },
   "PY-045": {
-    "multimedia": "decodifica",
+    "multimedia": "error_decodificacion",
     "principal": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
-          "estado": "decodifica",
+          "estado": "error_decodificacion",
           "resolucion": "1280x720",
           "video": "h264"
         },
