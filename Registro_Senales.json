@@ -6,25 +6,25 @@
     "grupo": "Paraguay",
     "nombre": "TV Cámara",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://159.203.148.226/live/farra.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-034\" tvg-name=\"Farra Play\" tvg-chno=\"61\" group-title=\"Paraguay\",061 - Farra Play",
     "estado": "no_confirmado",
-    "fallos": 7,
+    "fallos": 8,
     "grupo": "Paraguay",
     "nombre": "Farra Play",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://159.203.148.226/live/farra_low.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Farra Play",
     "estado": "no_confirmado",
-    "fallos": 7,
+    "fallos": 8,
     "grupo": "Paraguay",
     "nombre": "Farra Play",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a00b/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",A&E HD",
@@ -942,244 +942,244 @@
   "http://168.232.168.242:4000/play/a04y/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Musica\",Canal de Conciertos",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Música",
     "nombre": "Canal de Conciertos",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a051/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Golden Premiere HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "Golden Premiere HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a053/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",El Gourmet",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Entretenimiento",
     "nombre": "El Gourmet",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a057/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Cine Arte HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "Cine Arte HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a058/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Latinoamerica\",Multimedios Monterrey",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Multimedios Monterrey",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05b/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Noticias\",RT Noticias",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Noticias",
     "nombre": "RT Noticias",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05e/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05g/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 3 HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN 3 HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05h/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 6 HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN 6 HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05j/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 4 HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN 4 HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05o/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 5 HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN 5 HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://168.232.168.242:4000/play/a05q/index.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 2 HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "ESPN 2 HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0l0": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",CARACOL TV HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "CARACOL TV HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0l3": {
     "cabecera": "#EXTINF:0 group-title=\"Musica\",LA KALLE",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Música",
     "nombre": "LA KALLE",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0l4": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",RCN HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "RCN HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0l7": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",SEÃAL COLOMBIA",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "SEÃAL COLOMBIA",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0l8": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",CANAL INSTITUCIONAL",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "CANAL INSTITUCIONAL",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0lb": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",TELECARIBE",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "TELECARIBE",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mm": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Playboy HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Playboy HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mn": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",ETC",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Chile",
     "nombre": "ETC",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mo": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",TNT SPORTS",
     "estado": "no_confirmado",
-    "fallos": 31,
+    "fallos": 32,
     "grupo": "Deportes",
     "nombre": "TNT SPORTS",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mp": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",RAI Italia",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "España",
     "nombre": "RAI Italia",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mt": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",A&E HD",
@@ -1190,7 +1190,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mu": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Comedy Central HD",
@@ -1201,18 +1201,18 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mv": {
     "cabecera": "#EXTINF:0 group-title=\"General\",El Gourmet HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "El Gourmet HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mw": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",UNIVERSAL CHANNEL HD",
@@ -1223,51 +1223,51 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0mx": {
     "cabecera": "#EXTINF:0 group-title=\"General\",HEI HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "HEI HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0n0": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Atres Series",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Atres Series",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0n1": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",Win Sports+ HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "Win Sports+ HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0n2": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",AMC HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "AMC HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0n4": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",Canal 13",
@@ -1278,7 +1278,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0n8": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Discovery World HD",
@@ -1289,7 +1289,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0na": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",TNT Novelas HD",
@@ -1300,7 +1300,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0nc": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",MTV HD",
@@ -1311,84 +1311,84 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0ov": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Ecuavisa",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Ecuavisa",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0ow": {
     "cabecera": "#EXTINF:0 group-title=\"Latinoamerica\",Teleamazonas",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Teleamazonas",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0ox": {
     "cabecera": "#EXTINF:0 group-title=\"General\",GamavisiÃ³n",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "GamavisiÃ³n",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0oy": {
     "cabecera": "#EXTINF:0 group-title=\"Colombia\",Televicentro",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Colombia",
     "nombre": "Televicentro",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0oz": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Cartoon Network HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Entretenimiento",
     "nombre": "Cartoon Network HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p0": {
     "cabecera": "#EXTINF:0 group-title=\"Infantiles\",Discovery Kids HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Infantil",
     "nombre": "Discovery Kids HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p2": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Home & Health HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cultura",
     "nombre": "Home & Health HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p3": {
     "cabecera": "#EXTINF:0 group-title=\"Noticias\",CNN EspaÃ±ol",
@@ -1399,18 +1399,18 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p5": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Sony Movies",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "Sony Movies",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p7": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Disney Jr.",
@@ -1421,7 +1421,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p8": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Discovery Turbo",
@@ -1432,29 +1432,29 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0p9": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Nick Jr.",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Entretenimiento",
     "nombre": "Nick Jr.",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pa": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",TLC",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cultura",
     "nombre": "TLC",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pb": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Discovery Science",
@@ -1465,51 +1465,51 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pe": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Tooncast",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Entretenimiento",
     "nombre": "Tooncast",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pf": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",HGTV",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cultura",
     "nombre": "HGTV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pg": {
     "cabecera": "#EXTINF:0 group-title=\"General\",TelefÃ©",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "TelefÃ©",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0ph": {
     "cabecera": "#EXTINF:0 group-title=\"Religion\",EWTN",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Religioso",
     "nombre": "EWTN",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pi": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Lifetime",
@@ -1520,18 +1520,18 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pj": {
     "cabecera": "#EXTINF:0 group-title=\"Religion\",Enlace",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Religioso",
     "nombre": "Enlace",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pk": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Adult Swim",
@@ -1542,18 +1542,18 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pl": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",TVE",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "España",
     "nombre": "TVE",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pm": {
     "cabecera": "#EXTINF:0 group-title=\"General\",13 C",
@@ -1564,7 +1564,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pn": {
     "cabecera": "#EXTINF:0 group-title=\"Religion\",BETHEL TV",
@@ -1575,7 +1575,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0po": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Animal Planet",
@@ -1586,7 +1586,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pp": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Cinecanal",
@@ -1597,7 +1597,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pt": {
     "cabecera": "#EXTINF:0 group-title=\"Documentales\",Nat Geo HD",
@@ -1608,29 +1608,29 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pw": {
     "cabecera": "#EXTINF:0 group-title=\"General\",HOLA TV HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "HOLA TV HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0py": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Sony HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "Sony HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0pz": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Warner TV HD",
@@ -1641,7 +1641,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0q0": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",AXN HD",
@@ -1652,29 +1652,29 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0q2": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Space HD",
     "estado": "no_confirmado",
-    "fallos": 23,
+    "fallos": 24,
     "grupo": "Cine y series",
     "nombre": "Space HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0q5": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",FX HD",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "FX HD",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0q8": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Canal TUVES",
@@ -1685,7 +1685,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0q9": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",TNT Sports Premium SD",
@@ -1696,7 +1696,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qb": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",De Pelicula",
@@ -1707,29 +1707,29 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qc": {
     "cabecera": "#EXTINF:0 group-title=\"General\",REC TV",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "REC TV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qd": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",HBO",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Cine y series",
     "nombre": "HBO",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qh": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Pasiones HD",
@@ -1740,7 +1740,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qj": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",ESPN 2 HD",
@@ -1751,18 +1751,18 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0ql": {
     "cabecera": "#EXTINF:0 group-title=\"Deportes\",L1 MAX",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Deportes",
     "nombre": "L1 MAX",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qm": {
     "cabecera": "#EXTINF:0 group-title=\"Entretenimiento\",Nickelodeon HD",
@@ -1773,7 +1773,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qn": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",MEGA HD",
@@ -1784,62 +1784,62 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qo": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",TV+",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Chile",
     "nombre": "TV+",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qp": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",CNN Chile",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Chile",
     "nombre": "CNN Chile",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qq": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",La Red",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Chile",
     "nombre": "La Red",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qr": {
     "cabecera": "#EXTINF:0 group-title=\"Chile\",Canal 24 Horas",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Chile",
     "nombre": "Canal 24 Horas",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qt": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Food Network",
     "estado": "no_confirmado",
-    "fallos": 50,
+    "fallos": 51,
     "grupo": "Desde Internet",
     "nombre": "Food Network",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qu": {
     "cabecera": "#EXTINF:0 group-title=\"General\",Las Estrellas HD",
@@ -1850,7 +1850,7 @@
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "http://181.78.79.131:8000/play/a0qv": {
     "cabecera": "#EXTINF:0 group-title=\"Infantiles\",DHE HD",
@@ -2625,29 +2625,29 @@
   "http://190.108.83.69:8000/play/a070/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-067\" tvg-name=\"Popu TV\" tvg-chno=\"108\" group-title=\"Paraguay\",108 - Popu TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Popu TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://190.128.214.97:64333/play/a011/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-032\" tvg-name=\"Educanal\" tvg-chno=\"55\" group-title=\"Paraguay\",055 - Educanal",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Educanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://190.128.214.97:64333/play/a02w/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-050\" tvg-name=\"MiTV\" tvg-chno=\"87\" group-title=\"Paraguay\",087 - MiTV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "MiTV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://190.60.52.28:5001/play/a094/index.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"-\",ESPN 3 HD (N2)",
@@ -2854,7 +2854,7 @@
     "grupo": "Paraguay",
     "nombre": "Paravisión",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-091\" tvg-name=\"SUR TV Itapúa\" tvg-chno=\"137\" group-title=\"Paraguay\",137 - SUR TV Itapúa",
@@ -2863,7 +2863,7 @@
     "grupo": "Paraguay",
     "nombre": "SUR TV Itapúa",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.170.130.224:8000/play/a03x/index.m3u8?hls": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",TV Cámara",
@@ -2872,79 +2872,79 @@
     "grupo": "Paraguay",
     "nombre": "TV Cámara",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-087\" tvg-name=\"SNT\" tvg-chno=\"133\" group-title=\"Paraguay\",133 - SNT",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "SNT",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Paravisión",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Paravisión",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-002\" tvg-name=\"5 Días TV\" tvg-chno=\"2\" group-title=\"Paraguay\",002 - 5 Días TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "5 Días TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-095\" tvg-name=\"Tropicalia 93.9 FM\" tvg-chno=\"141\" group-title=\"Paraguay\",141 - Tropicalia 93.9 FM",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Tropicalia 93.9 FM",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-004\" tvg-name=\"ABC TV\" tvg-chno=\"4\" group-title=\"Paraguay\",004 - ABC TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "ABC TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-101\" tvg-name=\"Unicanal\" tvg-chno=\"147\" group-title=\"Paraguay\",147 - Unicanal",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Unicanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-094\" tvg-name=\"Trece\" tvg-chno=\"140\" group-title=\"Paraguay\",140 - Trece",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Trece",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://45.55.127.106/live/unicanal_mid.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Unicanal",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Unicanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal2000.es@SD\" tvg-name=\"Canal 2000\" tvg-logo=\"https://i.imgur.com/9RoBASf.png\" tvg-country=\"ES\" tvg-chno=\"1034\" group-title=\"España\",1034 - Canal 2000",
@@ -5491,11 +5491,11 @@
   "http://inliveserver.com:1935/8312/8312/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-107\" tvg-name=\"Visión Villarrica\" tvg-chno=\"153\" group-title=\"Paraguay\",153 - Visión Villarrica",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Visión Villarrica",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://intelincloud01.com.ar/hls/cn3/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal3Pinamar.ar@SD\" tvg-name=\"Canal 3 Pinamar\" tvg-logo=\"https://i.imgur.com/IABFaH1.png\" tvg-country=\"AR\" tvg-chno=\"613\" group-title=\"Argentina\",613 - Canal 3 Pinamar",
@@ -5527,47 +5527,47 @@
   "http://nextplayparaguay.live/hls/canal10.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-036\" tvg-name=\"GCV Canal 10 Guajayví\" tvg-chno=\"66\" group-title=\"Paraguay\",066 - GCV Canal 10 Guajayví",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "GCV Canal 10 Guajayví",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://nextplayparaguay.live/hls/guajayvifm.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-024\" tvg-name=\"Choré TV\" tvg-chno=\"46\" group-title=\"Paraguay\",046 - Choré TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Choré TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://nextplayparaguay.live/hls/integraciontv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-040\" tvg-name=\"Integración TV\" tvg-chno=\"70\" group-title=\"Paraguay\",070 - Integración TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Integración TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://strm.unicanal.com.py/live/unicanal.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Unicanal",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Unicanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://strm.unicanal.com.py/live/unicanal_src.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Unicanal",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Unicanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DisneyJrLatinAmerica.ar@South\" tvg-name=\"Disney Jr. Latin America (South)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg\" tvg-country=\"AR\" tvg-chno=\"625\" group-title=\"Argentina\",625 - Disney Jr. Latin America (South)",
@@ -5590,11 +5590,11 @@
   "http://workingsolutionparaguay.store/hls/centralparaguaytv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-023\" tvg-name=\"Central TV\" tvg-chno=\"45\" group-title=\"Paraguay\",045 - Central TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Central TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://022d66c197dd4a1e9008e0134a74f34e.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-es_HolaPlay/playlist.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",HOLA! Play",
@@ -6125,11 +6125,11 @@
   "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RakutenTVActionMovies.es@UK\" tvg-name=\"Rakuten TV Action Movies (UK)\" tvg-logo=\"https://i.imgur.com/Meew6eX.png\" tvg-country=\"ES\" tvg-chno=\"325\" group-title=\"Cine y series\",325 - Rakuten TV Action Movies (UK)",
     "estado": "no_confirmado",
-    "fallos": 48,
+    "fallos": 49,
     "grupo": "Cine y series",
     "nombre": "Rakuten TV Action Movies (UK)",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AlcarrizosTV.do@SD\" tvg-name=\"Alcarrizos TV\" tvg-logo=\"https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg\" tvg-country=\"DO\" tvg-chno=\"1094\" group-title=\"República Dominicana\",1094 - Alcarrizos TV",
@@ -6138,7 +6138,7 @@
     "grupo": "República Dominicana",
     "nombre": "Alcarrizos TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CenovisionHD.do@HD\" tvg-name=\"Cenovision HD\" tvg-logo=\"https://imgur.com/ShPaOvn.jpg\" tvg-country=\"DO\" tvg-chno=\"1105\" group-title=\"República Dominicana\",1105 - Cenovision HD",
@@ -6147,7 +6147,7 @@
     "grupo": "República Dominicana",
     "nombre": "Cenovision HD",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BonchesLatinosTV.do@SD\" tvg-name=\"Bonches Latinos TV\" tvg-logo=\"https://i.imgur.com/Kp8x0NS.png\" tvg-country=\"DO\" tvg-chno=\"581\" group-title=\"Desde Internet\",581 - Bonches Latinos TV",
@@ -6156,16 +6156,16 @@
     "grupo": "Desde Internet",
     "nombre": "Bonches Latinos TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"SolTV.pe@SD\" tvg-name=\"SolTV\" tvg-logo=\"https://i.imgur.com/GtNkuAc.png\" tvg-country=\"PE\" tvg-chno=\"854\" group-title=\"Perú\",854 - SolTV",
-    "estado": "video_detectado",
-    "fallos": 0,
+    "estado": "no_confirmado",
+    "fallos": 1,
     "grupo": "Perú",
     "nombre": "SolTV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CinevisionCanal19.do@SD\" tvg-name=\"Cinevision Canal 19\" tvg-logo=\"https://i.imgur.com/mJN2XNm.png\" tvg-country=\"DO\" tvg-chno=\"1106\" group-title=\"República Dominicana\",1106 - Cinevision Canal 19",
@@ -6174,7 +6174,7 @@
     "grupo": "República Dominicana",
     "nombre": "Cinevision Canal 19",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TheRetroChannel.pr@SD\" tvg-name=\"The Retro Channel\" tvg-logo=\"https://i.imgur.com/t3i1HtE.jpg\" tvg-country=\"PR\" tvg-chno=\"1127\" group-title=\"Puerto Rico\",1127 - The Retro Channel",
@@ -6183,7 +6183,7 @@
     "grupo": "Puerto Rico",
     "nombre": "The Retro Channel",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://584097344c1f0.streamlock.net/29/stream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"FamiliaVisionHD.pr@SD\" tvg-name=\"Familia Vision HD\" tvg-logo=\"https://i.imgur.com/uqTH7m5.jpg\" tvg-country=\"PR\" tvg-chno=\"1124\" group-title=\"Puerto Rico\",1124 - Familia Vision HD",
@@ -6192,7 +6192,7 @@
     "grupo": "Puerto Rico",
     "nombre": "Familia Vision HD",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"7080TV.it@SD\" tvg-name=\"70-80 TV\" tvg-logo=\"https://i.imgur.com/y4kNV3Q.png\" tvg-country=\"IT\" tvg-chno=\"455\" group-title=\"Música\",455 - 70-80 TV",
@@ -6201,7 +6201,7 @@
     "grupo": "Música",
     "nombre": "80 TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AlkarmaTVFamily.us@SD\" tvg-name=\"Alkarma TV Family\" tvg-logo=\"https://i.imgur.com/yUEuQA2.png\" tvg-country=\"US\" tvg-chno=\"575\" group-title=\"Religioso\",575 - Alkarma TV Family",
@@ -6241,12 +6241,12 @@
   },
   "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal4ManchaCentro.es@SD\" tvg-name=\"Canal 4 Mancha Centro\" tvg-logo=\"https://i.imgur.com/t3O3O9M.png\" tvg-country=\"ES\" tvg-chno=\"1036\" group-title=\"España\",1036 - Canal 4 Mancha Centro",
-    "estado": "video_detectado",
-    "fallos": 0,
+    "estado": "no_confirmado",
+    "fallos": 1,
     "grupo": "España",
     "nombre": "Canal 4 Mancha Centro",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"12TVParma.it@SD\" tvg-name=\"12 TV Parma\" tvg-logo=\"https://i.imgur.com/mBYxWOg.png\" tvg-country=\"IT\" tvg-chno=\"1139\" group-title=\"Desde Internet\",1139 - 12 TV Parma",
@@ -6255,7 +6255,7 @@
     "grupo": "Desde Internet",
     "nombre": "12 TV Parma",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CompanyTV.it@SD\" tvg-name=\"Company TV\" tvg-logo=\"https://i.imgur.com/ccdwsWj.png\" tvg-country=\"IT\" tvg-chno=\"482\" group-title=\"Música\",482 - Company TV",
@@ -6264,7 +6264,7 @@
     "grupo": "Música",
     "nombre": "Company TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"UrolaTelebista.es@SD\" tvg-name=\"Urola Telebista\" tvg-logo=\"https://i.imgur.com/V23bltn.png\" tvg-country=\"ES\" tvg-chno=\"1077\" group-title=\"España\",1077 - Urola Telebista",
@@ -6273,7 +6273,7 @@
     "grupo": "España",
     "nombre": "Urola Telebista",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AlmagdTVMiddleEast.us@SD\" tvg-name=\"Almagd TV Middle East\" tvg-logo=\"https://i.imgur.com/3pUik3b.png\" tvg-country=\"US\" tvg-chno=\"580\" group-title=\"Religioso\",580 - Almagd TV Middle East",
@@ -6300,7 +6300,7 @@
     "grupo": "Puerto Rico",
     "nombre": "WECN",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://59825a54e4454.streamlock.net:8443/william233/william233/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PuraPalabra.pr@SD\" tvg-name=\"Pura Palabra\" tvg-logo=\"https://i.imgur.com/nl5vyIw.png\" tvg-country=\"PR\" tvg-chno=\"1125\" group-title=\"Puerto Rico\",1125 - Pura Palabra",
@@ -6309,106 +6309,106 @@
     "grupo": "Puerto Rico",
     "nombre": "Pura Palabra",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/cristaltv/cristaltv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-033\" tvg-name=\"Estación Cristal TV\" tvg-chno=\"59\" group-title=\"Paraguay\",059 - Estación Cristal TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Estación Cristal TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/educanal/educanal/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Educanal",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Educanal",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/mastv/mastv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-047\" tvg-name=\"Más TV Encarnación\" tvg-chno=\"80\" group-title=\"Paraguay\",080 - Más TV Encarnación",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Más TV Encarnación",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/mediosenpy/mediosenpy/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-085\" tvg-name=\"RTV 12\" tvg-chno=\"130\" group-title=\"Paraguay\",130 - RTV 12",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "RTV 12",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/obediratv/obediratv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-148\" tvg-name=\"Obedira TV\" tvg-chno=\"98\" group-title=\"Paraguay\",098 - Obedira TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Obedira TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/rcctv02/rcctv02/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",RCC TV",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "RCC TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/rcntv/rcntv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-079\" tvg-name=\"RCN TV\" tvg-chno=\"122\" group-title=\"Paraguay\",122 - RCN TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "RCN TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/somosdeleste/somosdeleste/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-089\" tvg-name=\"Somos del Este TV\" tvg-chno=\"135\" group-title=\"Paraguay\",135 - Somos del Este TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Somos del Este TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/somosdeleste/somosdeleste/playlist.m3u8?PlaylistM3UCL": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Somos del Este TV",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "Somos del Este TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net/sucesotv/sucesotv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-090\" tvg-name=\"Suceso TV\" tvg-chno=\"136\" group-title=\"Paraguay\",136 - Suceso TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Suceso TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59ce1298bfb98.streamlock.net:443/cablemas/cablemas/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-012\" tvg-name=\"Cablemás TV\" tvg-chno=\"16\" group-title=\"Paraguay\",016 - Cablemás TV",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "Cablemás TV",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Globovision.ve@SD\" tvg-name=\"Globovision\" tvg-logo=\"https://i.imgur.com/v6nRdxQ.png\" tvg-country=\"VE\" tvg-chno=\"860\" group-title=\"Venezuela\",860 - Globovision",
@@ -6912,7 +6912,7 @@
     "grupo": "Noticias",
     "nombre": "AMX Noticias",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"UltraTVPuebla.mx@SD\" tvg-name=\"Ultra TV Puebla\" tvg-logo=\"https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png\" tvg-country=\"MX\" tvg-chno=\"909\" group-title=\"México\",909 - Ultra TV Puebla",
@@ -6921,7 +6921,7 @@
     "grupo": "México",
     "nombre": "Ultra TV Puebla",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RhemaTV.gt@SD\" tvg-name=\"Rhema TV\" tvg-logo=\"https://i.imgur.com/5o821rT.png\" tvg-country=\"GT\" tvg-chno=\"1134\" group-title=\"Centroamérica\",1134 - Rhema TV",
@@ -6930,7 +6930,7 @@
     "grupo": "Centroamérica",
     "nombre": "Rhema TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TelevisionMetropolis192.hn@SD\" tvg-name=\"Television Metropolis 19.2\" tvg-logo=\"https://i.imgur.com/QaocW5x.png\" tvg-country=\"HN\" tvg-chno=\"1118\" group-title=\"Honduras\",1118 - Television Metropolis 19.2",
@@ -7002,7 +7002,7 @@
     "grupo": "Infantil",
     "nombre": "Iunior TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal33Tijuana.mx@SD\" tvg-name=\"Canal 33 Tijuana\" tvg-logo=\"https://iili.io/JCt1Nbn.png\" tvg-country=\"MX\" tvg-chno=\"384\" group-title=\"Noticias\",384 - Canal 33 Tijuana",
@@ -7409,7 +7409,7 @@
     "grupo": "Paraguay",
     "nombre": "A24 Paraguay",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RakutenTVDramaMovies.es@Spain\" tvg-name=\"Rakuten TV Drama Movies\" tvg-logo=\"https://i.imgur.com/Meew6eX.png\" tvg-country=\"ES\" tvg-chno=\"330\" group-title=\"Cine y series\",330 - Rakuten TV Drama Movies",
@@ -7675,29 +7675,29 @@
   "https://alba-py-c9n-c9n.stream.mediatiquestream.com/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-011\" tvg-name=\"C9N\" tvg-chno=\"14\" group-title=\"Paraguay\",014 - C9N",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "C9N",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://alba-py-snt-snt.stream.mediatiquestream.com/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-088\" tvg-name=\"SNT\" tvg-chno=\"134\" group-title=\"Paraguay\",134 - SNT",
     "estado": "no_confirmado",
-    "fallos": 306,
+    "fallos": 307,
     "grupo": "Paraguay",
     "nombre": "SNT",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://alba-py-snt-snt.stream.mediatiquestream.com/tracks-v2a1/mono.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",SNT",
     "estado": "no_confirmado",
-    "fallos": 304,
+    "fallos": 305,
     "grupo": "Paraguay",
     "nombre": "SNT",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AlexBerlin.de@SD\" tvg-name=\"Alex Berlin\" tvg-logo=\"https://i.imgur.com/eTmHk4e.png\" tvg-country=\"DE\" tvg-chno=\"1152\" group-title=\"Desde Internet\",1152 - Alex Berlin",
@@ -7791,12 +7791,12 @@
   },
   "https://america-live.argosworkspace.com/america/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-008\" tvg-name=\"América Paraguay\" tvg-chno=\"10\" group-title=\"Paraguay\",010 - América Paraguay",
-    "estado": "video_detectado",
-    "fallos": 0,
+    "estado": "no_confirmado",
+    "fallos": 1,
     "grupo": "Paraguay",
     "nombre": "América Paraguay",
     "opciones": [],
-    "ultimo": 1796432671
+    "ultimo": 1796434092
   },
   "https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"NatureTime.ca@AU\" tvg-name=\"NatureTime (AU)\" tvg-logo=\"https://i.imgur.com/72JmyjM.png\" tvg-country=\"CA\" tvg-chno=\"464\" group-title=\"Cultura\",464 - NatureTime (AU)",
@@ -7832,7 +7832,7 @@
     "grupo": "Cine y series",
     "nombre": "Dog the Bounty Hunter (UK)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DuckDynasty.us@UK\" tvg-name=\"Duck Dynasty\" tvg-logo=\"https://i.imgur.com/vMcSlwm.png\" tvg-country=\"US\" tvg-chno=\"265\" group-title=\"Cine y series\",265 - Duck Dynasty",
@@ -7841,7 +7841,7 @@
     "grupo": "Cine y series",
     "nombre": "Duck Dynasty",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CBS.us@WANF\" tvg-name=\"CBS (WANF)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png\" tvg-country=\"US\" tvg-chno=\"947\" group-title=\"Estados Unidos\",947 - CBS (WANF)",
@@ -7900,11 +7900,11 @@
   "https://amg00327-coxmediagroup-wftvbreaking-ono-hec7b.amagi.tv/playlist/amg00327-coxmediagroup-wftvbreaking-ono/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABC.us@WFTV\" tvg-name=\"ABC (WFTV)\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvETpbhVGYqrNLKf-Jh12zQsXVxAWJM-r6HlUG5NmHqNVlvDaWbBcFKRc-7wWaL7DVM0&usqp=CAU\" tvg-country=\"US\" tvg-chno=\"925\" group-title=\"Estados Unidos\",925 - ABC (WFTV)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Estados Unidos",
     "nombre": "ABC (WFTV)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABC.us@WFTV\" tvg-name=\"ABC (WFTV)\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvETpbhVGYqrNLKf-Jh12zQsXVxAWJM-r6HlUG5NmHqNVlvDaWbBcFKRc-7wWaL7DVM0&usqp=CAU\" tvg-country=\"US\" tvg-chno=\"917\" group-title=\"Estados Unidos\",917 - ABC (WFTV)",
@@ -7945,29 +7945,29 @@
   "https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MovieSphere.us@AU\" tvg-name=\"MovieSphere (AU)\" tvg-logo=\"https://i.imgur.com/0sfk3yp.png\" tvg-country=\"US\" tvg-chno=\"301\" group-title=\"Cine y series\",301 - MovieSphere (AU)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "MovieSphere (AU)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AngerManagementChannel.us@SD\" tvg-name=\"Anger Management Channel\" tvg-logo=\"https://i.imgur.com/VXZgrNy.png\" tvg-country=\"US\" tvg-chno=\"240\" group-title=\"Cine y series\",240 - Anger Management Channel",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Anger Management Channel",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AreWeThereYet.us@SD\" tvg-name=\"Are We There Yet?\" tvg-logo=\"https://i.imgur.com/3BJQiHP.png\" tvg-country=\"US\" tvg-chno=\"241\" group-title=\"Cine y series\",241 - Are We There Yet?",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Are We There Yet?",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MovieSphere.us@US\" tvg-name=\"MovieSphere\" tvg-logo=\"https://i.imgur.com/0sfk3yp.png\" tvg-country=\"US\" tvg-chno=\"300\" group-title=\"Cine y series\",300 - MovieSphere",
@@ -7976,7 +7976,7 @@
     "grupo": "Cine y series",
     "nombre": "MovieSphere",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00376-magellan-amg00376c5-samsung-nz-1714.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungnz/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MagellanTVNow.us@SD\" tvg-name=\"MagellanTV Now\" tvg-logo=\"https://i.imgur.com/gEraSp5.png\" tvg-country=\"US\" tvg-chno=\"458\" group-title=\"Cultura\",458 - MagellanTV Now",
@@ -8044,11 +8044,11 @@
   "https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"JudgeNosey.us@US\" tvg-name=\"Judge Nosey\" tvg-logo=\"https://i.imgur.com/S4r98AB.png\" tvg-country=\"US\" tvg-chno=\"283\" group-title=\"Cine y series\",283 - Judge Nosey",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Judge Nosey",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv/playlist/amg00627-banijaygroup-survivor-samsunguk/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Survivor.us@SD\" tvg-name=\"Survivor\" tvg-logo=\"https://i.imgur.com/Zz9SgY8.png\" tvg-country=\"US\" tvg-chno=\"326\" group-title=\"Cine y series\",326 - Survivor",
@@ -8066,25 +8066,25 @@
     "grupo": "Cultura",
     "nombre": "Into Crime",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CineWestern.fr@SD\" tvg-name=\"Cine Western\" tvg-logo=\"https://i.imgur.com/tteOFkL.png\" tvg-country=\"FR\" tvg-chno=\"255\" group-title=\"Cine y series\",255 - Cine Western",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Cine Western",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"InsideCrime.us@UK\" tvg-name=\"Inside Crime\" tvg-logo=\"https://i.imgur.com/wvQYWsj.png\" tvg-country=\"US\" tvg-chno=\"282\" group-title=\"Cine y series\",282 - Inside Crime",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Inside Crime",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"InTrouble.nl@SD\" tvg-name=\"InTrouble\" tvg-logo=\"https://cdn.uc.assets.prezly.com/28ebc4a6-cfda-4bb1-9b9c-14e2c3da67a8/InTrouble_portraitOrange.png\" tvg-country=\"NL\" tvg-chno=\"193\" group-title=\"Deportes\",193 - InTrouble",
@@ -8093,25 +8093,25 @@
     "grupo": "Deportes",
     "nombre": "InTrouble",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"INWILD.nl@SD\" tvg-name=\"INWILD\" tvg-logo=\"https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png\" tvg-country=\"NL\" tvg-chno=\"446\" group-title=\"Cultura\",446 - INWILD",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cultura",
     "nombre": "INWILD",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"InWonder.nl@SD\" tvg-name=\"InWonder\" tvg-logo=\"https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png\" tvg-country=\"NL\" tvg-chno=\"447\" group-title=\"Cultura\",447 - InWonder",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cultura",
     "nombre": "InWonder",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TrueCrimeNetwork.us@SD\" tvg-name=\"True Crime Network\" tvg-logo=\"https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png\" tvg-country=\"US\" tvg-chno=\"333\" group-title=\"Cine y series\",333 - True Crime Network",
@@ -8134,20 +8134,20 @@
   "https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"FUELTV.pt@AU\" tvg-name=\"FUEL TV (AU)\" tvg-logo=\"https://i.imgur.com/I8mviBy.png\" tvg-country=\"PT\" tvg-chno=\"187\" group-title=\"Deportes\",187 - FUEL TV (AU)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Deportes",
     "nombre": "FUEL TV (AU)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"B4UMovies.in@India\" tvg-name=\"B4U Movies\" tvg-logo=\"https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"246\" group-title=\"Cine y series\",246 - B4U Movies",
     "estado": "no_confirmado",
-    "fallos": 19,
+    "fallos": 20,
     "grupo": "Cine y series",
     "nombre": "B4U Movies",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Fox.us@KSTU\" tvg-name=\"Fox (KSTU)\" tvg-logo=\"https://farm8.staticflickr.com/7915/46516027895_d72f7ee41f_n.jpg\" tvg-country=\"US\" tvg-chno=\"985\" group-title=\"Estados Unidos\",985 - Fox (KSTU)",
@@ -8246,7 +8246,7 @@
     "grupo": "Puerto Rico",
     "nombre": "DeFiance Media",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CNNHeadlines.us@SD\" tvg-name=\"CNN Headlines\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png\" tvg-country=\"US\" tvg-chno=\"396\" group-title=\"Noticias\",396 - CNN Headlines",
@@ -8291,7 +8291,7 @@
     "grupo": "Deportes",
     "nombre": "FloHockey",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PBSRetro.us@SD\" tvg-name=\"PBS Retro\" tvg-logo=\"https://i.imgur.com/3iWzQqw.png\" tvg-country=\"US\" tvg-chno=\"544\" group-title=\"Infantil\",544 - PBS Retro",
@@ -8305,11 +8305,11 @@
   "https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"HasbroLegends.us@SD\" tvg-name=\"Hasbro Legends\" tvg-logo=\"https://i.imgur.com/JDM9rEV.png\" tvg-country=\"US\" tvg-chno=\"508\" group-title=\"Infantil\",508 - Hasbro Legends",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Infantil",
     "nombre": "Hasbro Legends",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CineJomjomat.in@SD\" tvg-name=\"Cine Jomjomat\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png\" tvg-country=\"IN\" tvg-chno=\"623\" group-title=\"Desde Internet\",623 - Cine Jomjomat",
@@ -8323,11 +8323,11 @@
   "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TheCowboyChannelCanada.ca@SD\" tvg-name=\"The Cowboy Channel Canada\" tvg-logo=\"https://i.imgur.com/xwntWOP.png\" tvg-country=\"CA\" tvg-chno=\"1015\" group-title=\"Desde Internet\",1015 - The Cowboy Channel Canada",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Desde Internet",
     "nombre": "The Cowboy Channel Canada",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"JudgeFaith.us@SD\" tvg-name=\"Judge Faith\" tvg-logo=\"https://i.imgur.com/BXgfOzW.png\" tvg-country=\"US\" tvg-chno=\"284\" group-title=\"Cine y series\",284 - Judge Faith",
@@ -8341,11 +8341,11 @@
   "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TyCSports.ar@SD\" tvg-name=\"TyC Sports\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png\" tvg-country=\"AR\" tvg-chno=\"232\" group-title=\"Deportes\",232 - TyC Sports",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Deportes",
     "nombre": "TyC Sports",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PickleballTV.us@HD\" tvg-name=\"Pickleball TV\" tvg-logo=\"https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg\" tvg-country=\"US\" tvg-chno=\"214\" group-title=\"Deportes\",214 - Pickleball TV",
@@ -8359,13 +8359,13 @@
   "https://amodino-crtvg.flumotion.com/playlist.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",TVG 2",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "TVG 2",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ARTFLIXMovieClassics.us@SD\" tvg-name=\"ARTFLIX Movie Classics\" tvg-logo=\"https://i.imgur.com/5pOZQB4.png\" tvg-country=\"US\" tvg-chno=\"246\" group-title=\"Cine y series\",246 - ARTFLIX Movie Classics",
@@ -8383,7 +8383,7 @@
     "grupo": "Cine y series",
     "nombre": "Grjngo Western Movies",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AnjanTV.in@SD\" tvg-name=\"Anjan TV\" tvg-logo=\"https://i.imgur.com/sh0yFSf.png\" tvg-country=\"IN\" tvg-chno=\"600\" group-title=\"Desde Internet\",600 - Anjan TV",
@@ -8406,20 +8406,20 @@
   "https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AmericaInternacional.pe@SD\" tvg-name=\"America Internacional\" tvg-logo=\"\" tvg-country=\"PE\" tvg-chno=\"813\" group-title=\"Perú\",813 - America Internacional",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Perú",
     "nombre": "America Internacional",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AamarBangla.in@SD\" tvg-name=\"Aamar Bangla\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Amaar_Bangla.png\" tvg-country=\"IN\" tvg-chno=\"1149\" group-title=\"Desde Internet\",1149 - Aamar Bangla",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Desde Internet",
     "nombre": "Aamar Bangla",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://app.tvufop.com.br/hls/tvufop.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TVUFOP.br@HD\" tvg-name=\"TV UFOP\" tvg-logo=\"\" tvg-country=\"BR\" tvg-chno=\"691\" group-title=\"Brasil\",691 - TV UFOP",
@@ -8428,7 +8428,7 @@
     "grupo": "Brasil",
     "nombre": "TV UFOP",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MyTimeMovieNetwork.br@SD\" tvg-name=\"MyTime Movie Network\" tvg-logo=\"https://i.imgur.com/aiGQtzI.png\" tvg-country=\"BR\" tvg-chno=\"305\" group-title=\"Cine y series\",305 - MyTime Movie Network",
@@ -8437,7 +8437,7 @@
     "grupo": "Cine y series",
     "nombre": "MyTime Movie Network",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MyTimeMovieNetwork.mx@SD\" tvg-name=\"MyTime Movie Network\" tvg-logo=\"https://i.imgur.com/pw4NZK1.png\" tvg-country=\"MX\" tvg-chno=\"306\" group-title=\"Cine y series\",306 - MyTime Movie Network",
@@ -8446,7 +8446,7 @@
     "grupo": "Cine y series",
     "nombre": "MyTime Movie Network",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MyTimeMovieNetwork.es@SD\" tvg-name=\"MyTime Movie Network\" tvg-logo=\"https://i.imgur.com/pw4NZK1.png\" tvg-country=\"ES\" tvg-chno=\"297\" group-title=\"Cine y series\",297 - MyTime Movie Network",
@@ -8464,7 +8464,7 @@
     "grupo": "Noticias",
     "nombre": "Asianet Suvarna News",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://asianet-samsung.vgcdn.net/ptnr-monitoring/vglive-sk-906908/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AsianetNews.in@SD\" tvg-name=\"Asianet News\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"365\" group-title=\"Noticias\",365 - Asianet News",
@@ -8473,7 +8473,7 @@
     "grupo": "Noticias",
     "nombre": "Asianet News",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TuTV.ve@SD\" tvg-name=\"Tu TV\" tvg-logo=\"https://i.imgur.com/OBEmXQF.png\" tvg-country=\"VE\" tvg-chno=\"869\" group-title=\"Venezuela\",869 - Tu TV",
@@ -8482,7 +8482,7 @@
     "grupo": "Venezuela",
     "nombre": "Tu TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://avantstreaming.es/hls/canal3.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal3TVBiar.es@SD\" tvg-name=\"Canal 3 TV Biar\" tvg-logo=\"https://i.imgur.com/cnKCZkK.png\" tvg-country=\"ES\" tvg-chno=\"1035\" group-title=\"España\",1035 - Canal 3 TV Biar",
@@ -8491,7 +8491,7 @@
     "grupo": "España",
     "nombre": "Canal 3 TV Biar",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://avm.ecuamedia.net/educatv/live/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"EducaTV.ec@SD\" tvg-name=\"Educa TV\" tvg-logo=\"https://i.imgur.com/lY9Bx2u.png\" tvg-country=\"EC\" tvg-chno=\"429\" group-title=\"Cultura\",429 - Educa TV",
@@ -8500,7 +8500,7 @@
     "grupo": "Cultura",
     "nombre": "Educa TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AwaazIndiaTV.in@SD\" tvg-name=\"Awaaz India TV\" tvg-logo=\"https://i.imgur.com/eKQs51V.png\" tvg-country=\"IN\" tvg-chno=\"369\" group-title=\"Noticias\",369 - Awaaz India TV",
@@ -8509,7 +8509,7 @@
     "grupo": "Noticias",
     "nombre": "Awaaz India TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://aweencore-vizio.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AWEPlus.us@SD\" tvg-name=\"AWE Plus\" tvg-logo=\"https://i.imgur.com/hL8i7Ar.png\" tvg-country=\"US\" tvg-chno=\"957\" group-title=\"Estados Unidos\",957 - AWE Plus",
@@ -8518,7 +8518,7 @@
     "grupo": "Estados Unidos",
     "nombre": "AWE Plus",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://azt-mun.otteravision.com/azt/mun/mun.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AztecaInternacional.mx@SD\" tvg-name=\"Azteca Internacional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png\" tvg-country=\"MX\" tvg-chno=\"877\" group-title=\"México\",877 - Azteca Internacional",
@@ -8527,7 +8527,7 @@
     "grupo": "México",
     "nombre": "Azteca Internacional",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AztecaUno.mx@Plus1\" tvg-name=\"Azteca Uno (+1)\" tvg-logo=\"https://i.imgur.com/rRxgBtI.png\" tvg-country=\"MX\" tvg-chno=\"878\" group-title=\"México\",878 - Azteca Uno (+1)",
@@ -8536,16 +8536,16 @@
     "grupo": "México",
     "nombre": "Azteca Uno (+1)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RadioKollasuyo.bo@SD\" tvg-name=\"Radio Kollasuyo\" tvg-logo=\"https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.png\" tvg-country=\"BO\" tvg-chno=\"704\" group-title=\"Bolivia\",704 - Radio Kollasuyo",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Bolivia",
     "nombre": "Radio Kollasuyo",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RakutenTVFamilyMovies.es@Spain\" tvg-name=\"Rakuten TV Family Movies\" tvg-logo=\"https://i.imgur.com/Meew6eX.png\" tvg-country=\"ES\" tvg-chno=\"1073\" group-title=\"España\",1073 - Rakuten TV Family Movies",
@@ -8559,11 +8559,11 @@
   "https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RakutenTVComedyMovies.es@Italy\" tvg-name=\"Rakuten TV Comedy Movies (Italy)\" tvg-logo=\"https://i.imgur.com/Meew6eX.png\" tvg-country=\"ES\" tvg-chno=\"328\" group-title=\"Cine y series\",328 - Rakuten TV Comedy Movies (Italy)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Rakuten TV Comedy Movies (Italy)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"NatureTime.ca@SD\" tvg-name=\"NatureTime\" tvg-logo=\"https://i.imgur.com/72JmyjM.png\" tvg-country=\"CA\" tvg-chno=\"463\" group-title=\"Cultura\",463 - NatureTime",
@@ -8590,7 +8590,7 @@
     "grupo": "Noticias",
     "nombre": "Bangla Jago",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ACLCornholeTV.us@SD\" tvg-name=\"ACL Cornhole TV\" tvg-logo=\"https://i.imgur.com/lBIq2ZD.png\" tvg-country=\"US\" tvg-chno=\"158\" group-title=\"Deportes\",158 - ACL Cornhole TV",
@@ -8608,7 +8608,7 @@
     "grupo": "Desde Internet",
     "nombre": "Bark TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ImpossibleQuizShow.us@SD\" tvg-name=\"Impossible Quiz Show\" tvg-logo=\"https://i.imgur.com/9EWffqx.png\" tvg-country=\"US\" tvg-chno=\"281\" group-title=\"Cine y series\",281 - Impossible Quiz Show",
@@ -8617,18 +8617,18 @@
     "grupo": "Cine y series",
     "nombre": "Impossible Quiz Show",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bcovlive-a.akamaihd.net/469e448f034b4d46afa4bcac53297d60/eu-central-1/6057955885001/playlist_dvr.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",A Punt Valencia",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "A Punt Valencia",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BibelTVMusik.de@SD\" tvg-name=\"Bibel TV Musik\" tvg-logo=\"https://i.imgur.com/yIqOcP5.png\" tvg-country=\"DE\" tvg-chno=\"473\" group-title=\"Música\",473 - Bibel TV Musik",
@@ -8637,7 +8637,7 @@
     "grupo": "Música",
     "nombre": "Bibel TV Musik",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bloomberg.com/media-manifest/streams/qt.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BloombergOriginals.us@US\" tvg-name=\"Bloomberg Originals\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"403\" group-title=\"Cultura\",403 - Bloomberg Originals",
@@ -8646,7 +8646,7 @@
     "grupo": "Cultura",
     "nombre": "Bloomberg Originals",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://bonappetit-samsung.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"bonappetit.us@SD\" tvg-name=\"bon appetit\" tvg-logo=\"https://i.imgur.com/YhFFxlE.png\" tvg-country=\"US\" tvg-chno=\"969\" group-title=\"Estados Unidos\",969 - bon appetit",
@@ -8655,16 +8655,16 @@
     "grupo": "Estados Unidos",
     "nombre": "bon appetit",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://broadcasting.parlamentodenavarra.es/live/canal1/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ParlamentodeNavarra.es@SD\" tvg-name=\"Parlamento de Navarra\" tvg-logo=\"\" tvg-country=\"ES\" tvg-chno=\"1062\" group-title=\"España\",1062 - Parlamento de Navarra",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "España",
     "nombre": "Parlamento de Navarra",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://buzzrota-ono.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Buzzr.us@SD\" tvg-name=\"Buzzr\" tvg-logo=\"https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS\" tvg-country=\"US\" tvg-chno=\"972\" group-title=\"Estados Unidos\",972 - Buzzr",
@@ -8673,7 +8673,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Buzzr",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://c.mjh.nz/abc-kids.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABCKids.au@Sydney\" tvg-name=\"ABC Kids\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512\" tvg-country=\"AU\" tvg-chno=\"494\" group-title=\"Infantil\",494 - ABC Kids",
@@ -8682,7 +8682,7 @@
     "grupo": "Infantil",
     "nombre": "ABC Kids",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://c.mjh.nz/abc-me.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABCEntertains.au@Sydney\" tvg-name=\"ABC Entertains\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png\" tvg-country=\"AU\" tvg-chno=\"493\" group-title=\"Infantil\",493 - ABC Entertains",
@@ -8691,7 +8691,7 @@
     "grupo": "Infantil",
     "nombre": "ABC Entertains",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://c.mjh.nz/abc-tv-plus.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABCTVPlus.au@Sydney\" tvg-name=\"ABC TV Plus\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png\" tvg-country=\"AU\" tvg-chno=\"564\" group-title=\"Desde Internet\",564 - ABC TV Plus",
@@ -8700,7 +8700,7 @@
     "grupo": "Desde Internet",
     "nombre": "ABC TV Plus",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AceTV.us@SD\" tvg-name=\"Ace TV\" tvg-logo=\"https://i.imgur.com/KtXQeeZ.png\" tvg-country=\"US\" tvg-chno=\"567\" group-title=\"Desde Internet\",567 - Ace TV",
@@ -8709,7 +8709,7 @@
     "grupo": "Desde Internet",
     "nombre": "Ace TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd": {
     "cabecera": "#EXTINF:-1 tvg-id=\"LaSeptima.es@HD\" tvg-name=\"La Septima\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649\" tvg-country=\"ES\" tvg-chno=\"1051\" group-title=\"España\",1051 - La Septima",
@@ -8723,13 +8723,13 @@
   "https://canadaremar2.todostreaming.es/live/peque-pequetv.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Infantiles\",Pequeradio TV",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "Infantil",
     "nombre": "Pequeradio TV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canal.aupurtv.co/live/stream/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AupurTelevision.co@SD\" tvg-name=\"Aupur Television\" tvg-logo=\"https://i.imgur.com/FTv7zpJ.jpeg\" tvg-country=\"CO\" tvg-chno=\"767\" group-title=\"Colombia\",767 - Aupur Television",
@@ -8738,7 +8738,7 @@
     "grupo": "Colombia",
     "nombre": "Aupur Television",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canal.mediaserver.com.co/live/buenisimatv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BuenisimaRadioTV.co@SD\" tvg-name=\"Buenisima Radio TV\" tvg-logo=\"\" tvg-country=\"CO\" tvg-chno=\"476\" group-title=\"Música\",476 - Buenisima Radio TV",
@@ -8747,7 +8747,7 @@
     "grupo": "Música",
     "nombre": "Buenisima Radio TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canal8mdq.unpocodeawita.workers.dev": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal8MardelPlata.ar@SD\" tvg-name=\"Canal 8 Mar del Plata\" tvg-logo=\"https://i.imgur.com/G7TaQ1L.png\" tvg-country=\"AR\" tvg-chno=\"623\" group-title=\"Argentina\",623 - Canal 8 Mar del Plata",
@@ -8756,16 +8756,16 @@
     "grupo": "Argentina",
     "nombre": "Canal 8 Mar del Plata",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canaleducacao-stream.ebc.com.br/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CanalEducacao.br@SD\" tvg-name=\"Canal Educacao\" tvg-logo=\"https://i.imgur.com/OOB7nrS.png\" tvg-country=\"BR\" tvg-chno=\"651\" group-title=\"Brasil\",651 - Canal Educacao",
-    "estado": "no_confirmado",
-    "fallos": 1,
+    "estado": "video_detectado",
+    "fallos": 0,
     "grupo": "Brasil",
     "nombre": "Canal Educacao",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canalgov-stream.ebc.com.br/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CanalGov.br@SD\" tvg-name=\"Canal Gov\" tvg-logo=\"\" tvg-country=\"BR\" tvg-chno=\"653\" group-title=\"Brasil\",653 - Canal Gov",
@@ -8774,7 +8774,7 @@
     "grupo": "Brasil",
     "nombre": "Canal Gov",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://canalsantaferts.argtelemax.workers.dev": {
     "cabecera": "#EXTINF:-1 tvg-id=\"SantaFeCanal.ar@SD\" tvg-name=\"Santa Fe Canal\" tvg-logo=\"https://i.imgur.com/C1mY5X4.png\" tvg-country=\"AR\" tvg-chno=\"639\" group-title=\"Argentina\",639 - Santa Fe Canal",
@@ -8783,7 +8783,7 @@
     "grupo": "Argentina",
     "nombre": "Santa Fe Canal",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CANTV19.us@SD\" tvg-name=\"CAN TV19\" tvg-logo=\"https://i.imgur.com/PUQtIa3.png\" tvg-country=\"US\" tvg-chno=\"975\" group-title=\"Estados Unidos\",975 - CAN TV19",
@@ -8792,7 +8792,7 @@
     "grupo": "Estados Unidos",
     "nombre": "CAN TV19",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CANTV21.us@SD\" tvg-name=\"CAN TV21\" tvg-logo=\"https://i.imgur.com/KP5bCYr.png\" tvg-country=\"US\" tvg-chno=\"976\" group-title=\"Estados Unidos\",976 - CAN TV21",
@@ -8801,7 +8801,7 @@
     "grupo": "Estados Unidos",
     "nombre": "CAN TV21",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CANTV27.us@SD\" tvg-name=\"CAN TV27\" tvg-logo=\"https://i.imgur.com/43EpWsD.png\" tvg-country=\"US\" tvg-chno=\"977\" group-title=\"Estados Unidos\",977 - CAN TV27",
@@ -8810,7 +8810,7 @@
     "grupo": "Estados Unidos",
     "nombre": "CAN TV27",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CANTV36.us@SD\" tvg-name=\"CAN TV36\" tvg-logo=\"https://i.imgur.com/43EpWsD.png\" tvg-country=\"US\" tvg-chno=\"978\" group-title=\"Estados Unidos\",978 - CAN TV36",
@@ -8819,7 +8819,7 @@
     "grupo": "Estados Unidos",
     "nombre": "CAN TV36",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CartoonCartoons.us@SD\" tvg-name=\"Cartoon Cartoons\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"522\" group-title=\"Infantil\",522 - Cartoon Cartoons",
@@ -8833,13 +8833,13 @@
   "https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",Aragon TV",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "Aragon TV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch1/video.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Akaku53.us@SD\" tvg-name=\"Akaku 53\" tvg-logo=\"https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel53-147x150-square.png\" tvg-country=\"US\" tvg-chno=\"938\" group-title=\"Estados Unidos\",938 - Akaku 53",
@@ -8848,7 +8848,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Akaku 53",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch2/video.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Akaku54.us@SD\" tvg-name=\"Akaku 54\" tvg-logo=\"https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel54-147x150-square.png\" tvg-country=\"US\" tvg-chno=\"939\" group-title=\"Estados Unidos\",939 - Akaku 54",
@@ -8857,7 +8857,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Akaku 54",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Akaku55.us@SD\" tvg-name=\"Akaku 55\" tvg-logo=\"https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel55-147x150-square.png\" tvg-country=\"US\" tvg-chno=\"940\" group-title=\"Estados Unidos\",940 - Akaku 55",
@@ -8866,7 +8866,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Akaku 55",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ACTV.us@SD\" tvg-name=\"ACTV\" tvg-logo=\"https://i.imgur.com/Z6lB0Ww.png\" tvg-country=\"US\" tvg-chno=\"935\" group-title=\"Estados Unidos\",935 - ACTV",
@@ -8875,7 +8875,7 @@
     "grupo": "Estados Unidos",
     "nombre": "ACTV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"EpicMusic.in@Digital\" tvg-name=\"Epic Music (Digital)\" tvg-logo=\"https://dtil.tmsimg.com/assets/GNLZZGG0032BWBW.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"492\" group-title=\"Música\",492 - Epic Music (Digital)",
@@ -8884,7 +8884,7 @@
     "grupo": "Música",
     "nombre": "Epic Music (Digital)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TheJungleBook.in@SD\" tvg-name=\"The Jungle Book\" tvg-logo=\"https://pash.ink/storage/uploads/JungleBook_Logo.png\" tvg-country=\"IN\" tvg-chno=\"554\" group-title=\"Infantil\",554 - The Jungle Book",
@@ -8902,7 +8902,7 @@
     "grupo": "Cine y series",
     "nombre": "Epic Bhojpuri (Digital)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CINDIETV.br@HD\" tvg-name=\"CINDIE TV\" tvg-logo=\"https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png\" tvg-country=\"BR\" tvg-chno=\"257\" group-title=\"Cine y series\",257 - CINDIE TV",
@@ -8920,7 +8920,7 @@
     "grupo": "Cultura",
     "nombre": "DocuBay TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"GreenGoldTV.in@India\" tvg-name=\"Green Gold TV\" tvg-logo=\"https://i.ibb.co/TDPsPVkT/Greengoldtv.png\" tvg-country=\"IN\" tvg-chno=\"506\" group-title=\"Infantil\",506 - Green Gold TV",
@@ -8929,7 +8929,7 @@
     "grupo": "Infantil",
     "nombre": "Green Gold TV",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"B4UBhojpuri.in@Plus\" tvg-name=\"B4U Bhojpuri (Plus)\" tvg-logo=\"https://i.imgur.com/NwOQUDp.png\" tvg-country=\"IN\" tvg-chno=\"245\" group-title=\"Cine y series\",245 - B4U Bhojpuri (Plus)",
@@ -8938,7 +8938,7 @@
     "grupo": "Cine y series",
     "nombre": "B4U Bhojpuri (Plus)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"EpicKids.in@Digital\" tvg-name=\"Epic Kids (Digital)\" tvg-logo=\"https://dtil.tmsimg.com/assets/GNLZZGG0032BVSR.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"503\" group-title=\"Infantil\",503 - Epic Kids (Digital)",
@@ -8947,7 +8947,7 @@
     "grupo": "Infantil",
     "nombre": "Epic Kids (Digital)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"EpicCrimes.in@SD\" tvg-name=\"Epic Crimes\" tvg-logo=\"https://i.imgur.com/a5kaqDc.png\" tvg-country=\"IN\" tvg-chno=\"432\" group-title=\"Cultura\",432 - Epic Crimes",
@@ -8956,7 +8956,7 @@
     "grupo": "Cultura",
     "nombre": "Epic Crimes",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"SouthStation.in@HD\" tvg-name=\"South Station\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png\" tvg-country=\"IN\" tvg-chno=\"321\" group-title=\"Cine y series\",321 - South Station",
@@ -8992,7 +8992,7 @@
     "grupo": "Estados Unidos",
     "nombre": "ATXN1",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ATXN3.us@SD\" tvg-name=\"ATXN3\" tvg-logo=\"https://i.imgur.com/tSMtDlz.png\" tvg-country=\"US\" tvg-chno=\"954\" group-title=\"Estados Unidos\",954 - ATXN3",
@@ -9001,7 +9001,7 @@
     "grupo": "Estados Unidos",
     "nombre": "ATXN3",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ATXN2.us@SD\" tvg-name=\"ATXN2\" tvg-logo=\"https://i.imgur.com/tSMtDlz.png\" tvg-country=\"US\" tvg-chno=\"953\" group-title=\"Estados Unidos\",953 - ATXN2",
@@ -9010,61 +9010,61 @@
     "grupo": "Estados Unidos",
     "nombre": "ATXN2",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AfricanewsEnglish.fr@SD\" tvg-name=\"Africanews English\" tvg-logo=\"\" tvg-country=\"FR\" tvg-chno=\"352\" group-title=\"Noticias\",352 - Africanews English",
     "estado": "no_confirmado",
-    "fallos": 1,
+    "fallos": 2,
     "grupo": "Noticias",
     "nombre": "Africanews English",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AfricanewsFrench.fr@SD\" tvg-name=\"Africanews Français\" tvg-logo=\"\" tvg-country=\"FR\" tvg-chno=\"353\" group-title=\"Noticias\",353 - Africanews Français",
-    "estado": "video_detectado",
-    "fallos": 0,
+    "estado": "no_confirmado",
+    "fallos": 1,
     "grupo": "Noticias",
     "nombre": "Africanews Français",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CBS.us@KIROTV\" tvg-name=\"CBS (KIRO-TV)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png\" tvg-country=\"US\" tvg-chno=\"980\" group-title=\"Estados Unidos\",980 - CBS (KIRO-TV)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Estados Unidos",
     "nombre": "CBS (KIRO-TV)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CBS.us@WHIOTV\" tvg-name=\"CBS (WHIO-TV)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png\" tvg-country=\"US\" tvg-chno=\"984\" group-title=\"Estados Unidos\",984 - CBS (WHIO-TV)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Estados Unidos",
     "nombre": "CBS (WHIO-TV)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wjaxbreaking-ono/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CBS.us@WJAXTV\" tvg-name=\"CBS (WJAX-TV)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png\" tvg-country=\"US\" tvg-chno=\"985\" group-title=\"Estados Unidos\",985 - CBS (WJAX-TV)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Estados Unidos",
     "nombre": "CBS (WJAX-TV)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABC.us@WSOCTV\" tvg-name=\"ABC (WSOC-TV)\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvETpbhVGYqrNLKf-Jh12zQsXVxAWJM-r6HlUG5NmHqNVlvDaWbBcFKRc-7wWaL7DVM0&usqp=CAU\" tvg-country=\"US\" tvg-chno=\"926\" group-title=\"Estados Unidos\",926 - ABC (WSOC-TV)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Estados Unidos",
     "nombre": "ABC (WSOC-TV)",
     "opciones": [],
-    "ultimo": 1796421434
+    "ultimo": 1796434092
   },
   "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MBCAmerica.us@SD\" tvg-name=\"MBC America\" tvg-logo=\"https://i.imgur.com/RRc23ra.png\" tvg-country=\"US\" tvg-chno=\"514\" group-title=\"Música\",514 - MBC America",
@@ -9078,29 +9078,29 @@
   "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BounceXL.us@SD\" tvg-name=\"Bounce XL\" tvg-logo=\"https://i.imgur.com/GzxgSkc.png\" tvg-country=\"US\" tvg-chno=\"583\" group-title=\"Desde Internet\",583 - Bounce XL",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Desde Internet",
     "nombre": "Bounce XL",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MovieSphereGold.us@WFXT\" tvg-name=\"MovieSphere Gold (WFXT)\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/8/87/MovieSphere_Gold_2025_logo.svg\" tvg-country=\"US\" tvg-chno=\"303\" group-title=\"Cine y series\",303 - MovieSphere Gold (WFXT)",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "MovieSphere Gold (WFXT)",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TennisChannel.us@SD\" tvg-name=\"Tennis Channel\" tvg-logo=\"https://i.imgur.com/tsljAnY.png\" tvg-country=\"US\" tvg-chno=\"226\" group-title=\"Deportes\",226 - Tennis Channel",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Deportes",
     "nombre": "Tennis Channel",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Primired.ar@HD\" tvg-name=\"Primired\" tvg-logo=\"https://primired.vercel.app/imgs/primired-logo.png\" tvg-country=\"AR\" tvg-chno=\"311\" group-title=\"Cine y series\",311 - Primired",
@@ -9132,29 +9132,29 @@
   "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Atreseries.es@SD\" tvg-name=\"Atreseries\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png\" tvg-country=\"ES\" tvg-chno=\"243\" group-title=\"Cine y series\",243 - Atreseries",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Atreseries",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/neox.mpd": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Neox.es@SD\" tvg-name=\"Neox\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png\" tvg-country=\"ES\" tvg-chno=\"1060\" group-title=\"España\",1060 - Neox",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "España",
     "nombre": "Neox",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.jwplayer.com/live/broadcast/aide2636.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",ABC TV",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "ABC TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://cdn.lawandcrime.net/rewind/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"LawCrime.us@SD\" tvg-name=\"Law & Crime\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"456\" group-title=\"Cultura\",456 - Law & Crime",
@@ -9172,7 +9172,7 @@
     "grupo": "Cultura",
     "nombre": "Hyder TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.ottlive.co.in/mahuaplay/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MahuaPlay.in@SD\" tvg-name=\"Mahua Play\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Mahua_Play.png\" tvg-country=\"IN\" tvg-chno=\"288\" group-title=\"Cine y series\",288 - Mahua Play",
@@ -9181,7 +9181,7 @@
     "grupo": "Cine y series",
     "nombre": "Mahua Play",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/10/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DDBharati.in@SD\" tvg-name=\"DD Bharati\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142779_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"417\" group-title=\"Cultura\",417 - DD Bharati",
@@ -9190,7 +9190,7 @@
     "grupo": "Cultura",
     "nombre": "DD Bharati",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/10007/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MahaMovie.in@SD\" tvg-name=\"Maha Movie\" tvg-logo=\"https://i.imgur.com/hpShFDL.png\" tvg-country=\"IN\" tvg-chno=\"287\" group-title=\"Cine y series\",287 - Maha Movie",
@@ -9199,7 +9199,7 @@
     "grupo": "Cine y series",
     "nombre": "Maha Movie",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/1007/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"4TVNews.in@SD\" tvg-name=\"4TV News\" tvg-logo=\"https://i.imgur.com/DSAaC2b.png\" tvg-country=\"IN\" tvg-chno=\"334\" group-title=\"Noticias\",334 - 4TV News",
@@ -9208,7 +9208,7 @@
     "grupo": "Noticias",
     "nombre": "4TV News",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/1011/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ManoranjanGrand.in@SD\" tvg-name=\"Manoranjan Grand\" tvg-logo=\"https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"289\" group-title=\"Cine y series\",289 - Manoranjan Grand",
@@ -9217,7 +9217,7 @@
     "grupo": "Cine y series",
     "nombre": "Manoranjan Grand",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/11/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DDNational.in@SD\" tvg-name=\"DD National\" tvg-logo=\"https://i.imgur.com/MohlE5B.png\" tvg-country=\"IN\" tvg-chno=\"600\" group-title=\"Desde Internet\",600 - DD National",
@@ -9235,7 +9235,7 @@
     "grupo": "Deportes",
     "nombre": "DD Sports",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/1211/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"99TV.in@SD\" tvg-name=\"99TV\" tvg-logo=\"https://i.imgur.com/dZA4gel.png\" tvg-country=\"IN\" tvg-chno=\"337\" group-title=\"Noticias\",337 - 99TV",
@@ -9244,7 +9244,7 @@
     "grupo": "Noticias",
     "nombre": "99TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/14/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Gyandarshan.in@SD\" tvg-name=\"Gyandarshan\" tvg-logo=\"https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"437\" group-title=\"Cultura\",437 - Gyandarshan",
@@ -9253,7 +9253,7 @@
     "grupo": "Cultura",
     "nombre": "Gyandarshan",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/1456/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DhoomMusic.in@SD\" tvg-name=\"Dhoom Music\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142882_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"488\" group-title=\"Música\",488 - Dhoom Music",
@@ -9262,7 +9262,7 @@
     "grupo": "Música",
     "nombre": "Dhoom Music",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/233/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"OscarMoviesBhojpuri.in@SD\" tvg-name=\"Oscar Movies Bhojpuri\" tvg-logo=\"https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"314\" group-title=\"Cine y series\",314 - Oscar Movies Bhojpuri",
@@ -9271,7 +9271,7 @@
     "grupo": "Cine y series",
     "nombre": "Oscar Movies Bhojpuri",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.pishow.tv/ott/live/961/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AradanaTV.in@SD\" tvg-name=\"Aradana TV\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142649_ld_h9_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"588\" group-title=\"Religioso\",588 - Aradana TV",
@@ -9289,16 +9289,16 @@
     "grupo": "República Dominicana",
     "nombre": "Canal 4 RD",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal17RTVD.do@HD\" tvg-name=\"Canal 17 RTVD\" tvg-logo=\"https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png\" tvg-country=\"DO\" tvg-chno=\"408\" group-title=\"Cultura\",408 - Canal 17 RTVD",
     "estado": "no_confirmado",
-    "fallos": 12,
+    "fallos": 13,
     "grupo": "Cultura",
     "nombre": "Canal 17 RTVD",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.rabta.stream/M-Sports/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MSports.pk@SD\" tvg-name=\"M Sports\" tvg-logo=\"https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png\" tvg-country=\"PK\" tvg-chno=\"197\" group-title=\"Deportes\",197 - M Sports",
@@ -9316,7 +9316,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Asian Culture TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn.whiplash.cc/whiplash-atlas/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Atlas.us@SD\" tvg-name=\"Atlas\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"399\" group-title=\"Cultura\",399 - Atlas",
@@ -9325,7 +9325,7 @@
     "grupo": "Cultura",
     "nombre": "Atlas",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TuristikTV.mx@SD\" tvg-name=\"Turistik TV\" tvg-logo=\"https://i.imgur.com/g9j0ze8.png\" tvg-country=\"MX\" tvg-chno=\"897\" group-title=\"México\",897 - Turistik TV",
@@ -9334,7 +9334,7 @@
     "grupo": "México",
     "nombre": "Turistik TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn1.etbon.eus/etb1on/index.mpd": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ETB1On.es@HD\" tvg-name=\"ETB1 On\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg\" tvg-country=\"ES\" tvg-chno=\"1051\" group-title=\"España\",1051 - ETB1 On",
@@ -9343,16 +9343,16 @@
     "grupo": "España",
     "nombre": "ETB1 On",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn1.etbon.eus/oc1/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ETBEvents1.es@SD\" tvg-name=\"ETB Events 1\" tvg-logo=\"https://i.imgur.com/bVUEmx9.png\" tvg-country=\"ES\" tvg-chno=\"1050\" group-title=\"España\",1050 - ETB Events 1",
-    "estado": "video_detectado",
-    "fallos": 0,
+    "estado": "no_confirmado",
+    "fallos": 1,
     "grupo": "España",
     "nombre": "ETB Events 1",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn12.henico.net:8443/live/ssct/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"SikhSpiritualCentreRexdale.ca@SD\" tvg-name=\"Sikh Spiritual Centre Rexdale\" tvg-logo=\"https://i.imgur.com/YKXoIsr.png\" tvg-country=\"CA\" tvg-chno=\"1011\" group-title=\"Desde Internet\",1011 - Sikh Spiritual Centre Rexdale",
@@ -9361,7 +9361,7 @@
     "grupo": "Desde Internet",
     "nombre": "Sikh Spiritual Centre Rexdale",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"HamaikaTelebista.es@SD\" tvg-name=\"Hamaika Telebista\" tvg-logo=\"https://i.imgur.com/HR3G3Ie.png\" tvg-country=\"ES\" tvg-chno=\"438\" group-title=\"Cultura\",438 - Hamaika Telebista",
@@ -9370,7 +9370,7 @@
     "grupo": "Cultura",
     "nombre": "Hamaika Telebista",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_006/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BHTV10.us@SD\" tvg-name=\"BHTV10\" tvg-logo=\"https://i.imgur.com/NRrJ6xb.png\" tvg-country=\"US\" tvg-chno=\"965\" group-title=\"Estados Unidos\",965 - BHTV10",
@@ -9379,7 +9379,7 @@
     "grupo": "Estados Unidos",
     "nombre": "BHTV10",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/beverlyhills/G0072_007/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BHTV35.us@SD\" tvg-name=\"BHTV35\" tvg-logo=\"https://i.imgur.com/3Gqc5f2.png\" tvg-country=\"US\" tvg-chno=\"966\" group-title=\"Estados Unidos\",966 - BHTV35",
@@ -9388,7 +9388,7 @@
     "grupo": "Estados Unidos",
     "nombre": "BHTV35",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BrevardGovernmentAccessTV.us@SD\" tvg-name=\"Brevard Government Access TV\" tvg-logo=\"https://i.imgur.com/eUTDIQ2.png\" tvg-country=\"US\" tvg-chno=\"970\" group-title=\"Estados Unidos\",970 - Brevard Government Access TV",
@@ -9397,7 +9397,7 @@
     "grupo": "Estados Unidos",
     "nombre": "Brevard Government Access TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CDN.do@HD\" tvg-name=\"CDN\" tvg-logo=\"https://i.imgur.com/eQyjIgf.png\" tvg-country=\"DO\" tvg-chno=\"1104\" group-title=\"República Dominicana\",1104 - CDN",
@@ -9406,7 +9406,7 @@
     "grupo": "República Dominicana",
     "nombre": "CDN",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ColorVision.do@SD\" tvg-name=\"Color Vision\" tvg-logo=\"https://i.imgur.com/rkgWToA.jpg\" tvg-country=\"DO\" tvg-chno=\"1090\" group-title=\"República Dominicana\",1090 - Color Vision",
@@ -9420,11 +9420,11 @@
   "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BomCine.es@SD\" tvg-name=\"Bom Cine\" tvg-logo=\"https://bomcine.com/img/ico/logo-bom-negro.svg\" tvg-country=\"ES\" tvg-chno=\"249\" group-title=\"Cine y series\",249 - Bom Cine",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Cine y series",
     "nombre": "Bom Cine",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BUTV10.us@SD\" tvg-name=\"BUTV10\" tvg-logo=\"https://i.imgur.com/Iv1Fe67.png\" tvg-country=\"US\" tvg-chno=\"404\" group-title=\"Cultura\",404 - BUTV10",
@@ -9433,7 +9433,7 @@
     "grupo": "Cultura",
     "nombre": "BUTV10",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"B4UBhojpuri.in@SD\" tvg-name=\"B4U Bhojpuri\" tvg-logo=\"https://i.imgur.com/NwOQUDp.png\" tvg-country=\"IN\" tvg-chno=\"244\" group-title=\"Cine y series\",244 - B4U Bhojpuri",
@@ -9442,7 +9442,7 @@
     "grupo": "Cine y series",
     "nombre": "B4U Bhojpuri",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AnimalPlanetLatinAmerica.us@HD\" tvg-name=\"Animal Planet Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png\" tvg-country=\"US\" tvg-chno=\"407\" group-title=\"Cultura\",407 - Animal Planet Latin America",
@@ -9568,7 +9568,7 @@
     "grupo": "República Dominicana",
     "nombre": "Cana TV Digital",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnfox.hostlagarto.com/cct49/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CTTCanal49.do@SD\" tvg-name=\"CTT Canal 49\" tvg-logo=\"https://i.imgur.com/jsi4qVb.jpg\" tvg-country=\"DO\" tvg-chno=\"1091\" group-title=\"República Dominicana\",1091 - CTT Canal 49",
@@ -9591,13 +9591,13 @@
   "https://cdnlive.codev8.net/rtvalive/smil:channel1.smil/playlist.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",Canal Sur Andalucia",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "Canal Sur Andalucia",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"eSportsMaxTV.ve@SD\" tvg-name=\"eSports Max TV\" tvg-logo=\"https://i.imgur.com/OprRgQN.png\" tvg-country=\"VE\" tvg-chno=\"859\" group-title=\"Venezuela\",859 - eSports Max TV",
@@ -9606,7 +9606,7 @@
     "grupo": "Venezuela",
     "nombre": "eSports Max TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MAXAnime.ve@SD\" tvg-name=\"MAX Anime\" tvg-logo=\"https://i.imgur.com/Oj3hEBh.jpg\" tvg-country=\"VE\" tvg-chno=\"863\" group-title=\"Venezuela\",863 - MAX Anime",
@@ -9615,7 +9615,7 @@
     "grupo": "Venezuela",
     "nombre": "MAX Anime",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CanalSanRoque.es@SD\" tvg-name=\"Canal San Roque\" tvg-logo=\"https://i.imgur.com/SN9kFKh.png\" tvg-country=\"ES\" tvg-chno=\"1032\" group-title=\"España\",1032 - Canal San Roque",
@@ -9642,16 +9642,16 @@
     "grupo": "Perú",
     "nombre": "Lider TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ChardiklaGurbaaniTV.in@SD\" tvg-name=\"Chardikla Gurbaani TV\" tvg-logo=\"https://i.imgur.com/NXD8CPq.png\" tvg-country=\"IN\" tvg-chno=\"392\" group-title=\"Noticias\",392 - Chardikla Gurbaani TV",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Noticias",
     "nombre": "Chardikla Gurbaani TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://chardiklatimestvna.akamaized.net/chardiklatimetvna/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ChardiklaTimeTVNorthAmerica.in@SD\" tvg-name=\"Chardikla Time TV North America\" tvg-logo=\"https://i.imgur.com/IUeMFey.jpg\" tvg-country=\"IN\" tvg-chno=\"387\" group-title=\"Noticias\",387 - Chardikla Time TV North America",
@@ -9665,11 +9665,11 @@
   "https://chardiklatimetv.akamaized.net/chardiklatimetv/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ChardiklaTimeTV.in@SD\" tvg-name=\"Chardikla Time TV\" tvg-logo=\"\" tvg-country=\"IN\" tvg-chno=\"393\" group-title=\"Noticias\",393 - Chardikla Time TV",
     "estado": "no_confirmado",
-    "fallos": 44,
+    "fallos": 45,
     "grupo": "Noticias",
     "nombre": "Chardikla Time TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web": {
     "cabecera": "#EXTINF:-1 tvg-id=\"HTSporTV.tr@SD\" tvg-name=\"HTSpor TV\" tvg-logo=\"https://www.htspor.com/images/manifest/social-share-logo.png\" tvg-country=\"TR\" tvg-chno=\"190\" group-title=\"Deportes\",190 - HTSpor TV",
@@ -9723,7 +9723,7 @@
     "grupo": "Cultura",
     "nombre": "Classic Arts Showcase",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"BTATV.ve@SD\" tvg-name=\"BTA TV\" tvg-logo=\"https://i.imgur.com/vygOosC.png\" tvg-country=\"VE\" tvg-chno=\"475\" group-title=\"Música\",475 - BTA TV",
@@ -9732,7 +9732,7 @@
     "grupo": "Música",
     "nombre": "BTA TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CatatumboTV.ve@SD\" tvg-name=\"Catatumbo TV\" tvg-logo=\"https://i.imgur.com/LBI2la0.png\" tvg-country=\"VE\" tvg-chno=\"858\" group-title=\"Venezuela\",858 - Catatumbo TV",
@@ -9741,7 +9741,7 @@
     "grupo": "Venezuela",
     "nombre": "Catatumbo TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TelevisoradeOriente.ve@SD\" tvg-name=\"Televisora de Oriente\" tvg-logo=\"https://i.imgur.com/wFC6Xxq.png\" tvg-country=\"VE\" tvg-chno=\"867\" group-title=\"Venezuela\",867 - Televisora de Oriente",
@@ -9750,7 +9750,7 @@
     "grupo": "Venezuela",
     "nombre": "Televisora de Oriente",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"VepacoTV.ve@SD\" tvg-name=\"Vepaco TV\" tvg-logo=\"https://i.imgur.com/0bqJksL.png\" tvg-country=\"VE\" tvg-chno=\"874\" group-title=\"Venezuela\",874 - Vepaco TV",
@@ -9759,7 +9759,7 @@
     "grupo": "Venezuela",
     "nombre": "Vepaco TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"12tv.es@SD\" tvg-name=\"12tv\" tvg-logo=\"https://i.imgur.com/VSTgXsh.png\" tvg-country=\"ES\" tvg-chno=\"1011\" group-title=\"España\",1011 - 12tv",
@@ -9786,7 +9786,7 @@
     "grupo": "España",
     "nombre": "EsTuTele",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.tvomix.com/CUMBIAMIX/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CumbiaMix.ar@HD\" tvg-name=\"Cumbia Mix\" tvg-logo=\"https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png\" tvg-country=\"AR\" tvg-chno=\"483\" group-title=\"Música\",483 - Cumbia Mix",
@@ -9795,7 +9795,7 @@
     "grupo": "Música",
     "nombre": "Cumbia Mix",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.tvomix.com/KPOPMIX/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"KpopMix.ar@SD\" tvg-name=\"Kpop Mix\" tvg-logo=\"https://tvomix.com/Logos/Kpopmix.png\" tvg-country=\"AR\" tvg-chno=\"633\" group-title=\"Argentina\",633 - Kpop Mix",
@@ -9804,7 +9804,7 @@
     "grupo": "Argentina",
     "nombre": "Kpop Mix",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.tvomix.com/TITOTV/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TitoTV.es@HD\" tvg-name=\"Tito TV\" tvg-logo=\"\" tvg-country=\"ES\" tvg-chno=\"1071\" group-title=\"España\",1071 - Tito TV",
@@ -9813,7 +9813,7 @@
     "grupo": "España",
     "nombre": "Tito TV",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.tvomix.com/TVOJESUS/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TVOJesus.es@SD\" tvg-name=\"TVO Jesus\" tvg-logo=\"https://tvomix.com/Logos/Tvojesus.png\" tvg-country=\"ES\" tvg-chno=\"1075\" group-title=\"España\",1075 - TVO Jesus",
@@ -9822,7 +9822,7 @@
     "grupo": "España",
     "nombre": "TVO Jesus",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud.tvomix.com/URBANMIX/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"UrbanMix.ar@SD\" tvg-name=\"Urban Mix\" tvg-logo=\"https://tvomix.com/Logos/Urbanmix.png\" tvg-country=\"AR\" tvg-chno=\"647\" group-title=\"Argentina\",647 - Urban Mix",
@@ -9831,7 +9831,7 @@
     "grupo": "Argentina",
     "nombre": "Urban Mix",
     "opciones": [],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CiracuTV.ec@SD\" tvg-name=\"Ciracu TV\" tvg-logo=\"https://i.imgur.com/mkf2TJ6.png\" tvg-country=\"EC\" tvg-chno=\"410\" group-title=\"Cultura\",410 - Ciracu TV",
@@ -9867,7 +9867,7 @@
     "grupo": "Paraguay",
     "nombre": "Educanal",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AlcarriaTV.es@SD\" tvg-name=\"Alcarria TV\" tvg-logo=\"\" tvg-country=\"ES\" tvg-chno=\"1030\" group-title=\"España\",1030 - Alcarria TV",
@@ -9926,13 +9926,13 @@
   "https://cnnsanjuan.com:9999/zonda/zonda/playlist.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Peliculas\",Zonda TV",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "Cine y series",
     "nombre": "Zonda TV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://common01.todostreaming.es/live/ribera-livestream.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RiberaTV.es@SD\" tvg-name=\"Ribera TV\" tvg-logo=\"https://i.imgur.com/mPvSubP.png\" tvg-country=\"ES\" tvg-chno=\"1067\" group-title=\"España\",1067 - Ribera TV",
@@ -9977,7 +9977,7 @@
     "grupo": "Paraguay",
     "nombre": "HEi Now",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Monumental TV",
@@ -9986,7 +9986,7 @@
     "grupo": "Paraguay",
     "nombre": "Monumental TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-053\" tvg-name=\"Ñandejara Ne'e TV\" tvg-chno=\"90\" group-title=\"Paraguay\",090 - Ñandejara Ne'e TV",
@@ -9995,7 +9995,7 @@
     "grupo": "Paraguay",
     "nombre": "Ñandejara Ne'e TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",NPY",
@@ -10004,16 +10004,16 @@
     "grupo": "Paraguay",
     "nombre": "NPY",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/telefuturo/telefuturo_py_alta/media.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Telefuturo",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Telefuturo",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Popu TV",
@@ -10022,16 +10022,16 @@
     "grupo": "Paraguay",
     "nombre": "Popu TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-106\" tvg-name=\"Villa Elisa Radio TV\" tvg-chno=\"152\" group-title=\"Paraguay\",152 - Villa Elisa Radio TV",
-    "estado": "no_confirmado",
-    "fallos": 1,
+    "estado": "video_detectado",
+    "fallos": 0,
     "grupo": "Paraguay",
     "nombre": "Villa Elisa Radio TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-068\" tvg-name=\"Productiva TV\" tvg-chno=\"109\" group-title=\"Paraguay\",109 - Productiva TV",
@@ -10040,7 +10040,7 @@
     "grupo": "Paraguay",
     "nombre": "Productiva TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-078\" tvg-name=\"RCC TV\" tvg-chno=\"121\" group-title=\"Paraguay\",121 - RCC TV",
@@ -10049,7 +10049,7 @@
     "grupo": "Paraguay",
     "nombre": "RCC TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-031\" tvg-name=\"E40\" tvg-chno=\"54\" group-title=\"Paraguay\",054 - E40",
@@ -10058,7 +10058,7 @@
     "grupo": "Paraguay",
     "nombre": "E40",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-043\" tvg-name=\"Latele\" tvg-chno=\"73\" group-title=\"Paraguay\",073 - Latele",
@@ -10067,7 +10067,7 @@
     "grupo": "Paraguay",
     "nombre": "Latele",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Telefuturo",
@@ -10076,7 +10076,7 @@
     "grupo": "Paraguay",
     "nombre": "Telefuturo",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-092\" tvg-name=\"Telefuturo\" tvg-chno=\"138\" group-title=\"Paraguay\",138 - Telefuturo",
@@ -10085,7 +10085,7 @@
     "grupo": "Paraguay",
     "nombre": "Telefuturo",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://create.lls.pbs.org/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Create.us@SD\" tvg-name=\"Create\" tvg-logo=\"https://en-academic.com/pictures/enwiki/67/Createtv.png\" tvg-country=\"US\" tvg-chno=\"419\" group-title=\"Cultura\",419 - Create",
@@ -10144,13 +10144,13 @@
   "https://d15umi5iaezxgx.cloudfront.net/LA7/CLN/HLS-B/Live.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"Europa\",La7 Italia",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "Desde Internet",
     "nombre": "La7 Italia",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_COMEDY.smil/Playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"MCN6ArtsChannel.us@SD\" tvg-name=\"MCN6 Arts Channel\" tvg-logo=\"https://i.imgur.com/j6IiysJ.png\" tvg-country=\"US\" tvg-chno=\"460\" group-title=\"Cultura\",460 - MCN6 Arts Channel",
@@ -10308,20 +10308,20 @@
   "https://d2b5h5wyivfnfl.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",C9N",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "C9N",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://d2e809bgs49c6y.cloudfront.net/live/d87c2b7b-9ecf-4e6e-b63b-b32772bd7851/live.isml/d87c2b7b-9ecf-4e6e-b63b-b32772bd7851.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",ABC TV",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "ABC TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ABPNews.in@SD\" tvg-name=\"ABP News\" tvg-logo=\"https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"346\" group-title=\"Noticias\",346 - ABP News",
@@ -10434,11 +10434,11 @@
   "https://d2qsan2ut81n2k.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",C9N",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "C9N",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"CNNInternational.us@NorthAmerica\" tvg-name=\"CNN International (North America)\" tvg-logo=\"https://i.imgur.com/dfxefQw.png\" tvg-country=\"US\" tvg-chno=\"398\" group-title=\"Noticias\",398 - CNN International (North America)",
@@ -10470,13 +10470,13 @@
   "https://d2xqbi89ghm9hh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-79fx3huimw4xc-ssai-prd/fast-channel-el-pais.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",El Pais TV",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "El Pais TV",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://d2y1l0qikd751h.cloudfront.net/Fear_Factor.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"FearFactor.us@US\" tvg-name=\"Fear Factor\" tvg-logo=\"https://i.imgur.com/CIYnLWz.png\" tvg-country=\"US\" tvg-chno=\"271\" group-title=\"Cine y series\",271 - Fear Factor",
@@ -10589,11 +10589,11 @@
   "https://d3epa8orr2qy3m.cloudfront.net/ts:abr.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",SNT",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "SNT",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TheMovieClub.in@Plus2\" tvg-name=\"The Movie Club (+2)\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png\" tvg-country=\"IN\" tvg-chno=\"329\" group-title=\"Cine y series\",329 - The Movie Club (+2)",
@@ -10787,13 +10787,13 @@
   "https://daqnsnf5phf17.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sde7fypd1420w-prod/fast-channel-elconfidencial/fast-channel-elconfidencial.m3u8": {
     "cabecera": "#EXTINF:0 group-title=\"EspaÃ±a\",El Confidencial",
     "estado": "no_confirmado",
-    "fallos": 43,
+    "fallos": 44,
     "grupo": "España",
     "nombre": "El Confidencial",
     "opciones": [
       "#EXTVLCOPT:network-caching=1000"
     ],
-    "ultimo": 1796422555
+    "ultimo": 1796434092
   },
   "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DesheBidesheTV.ca@SD\" tvg-name=\"DesheBideshe TV\" tvg-logo=\"https://i.imgur.com/Ek1Ohj6.png\" tvg-country=\"CA\" tvg-chno=\"1000\" group-title=\"Desde Internet\",1000 - DesheBideshe TV",
@@ -10843,11 +10843,11 @@
   "https://deh05ueq91v6s.cloudfront.net/SNTPY/0bd4cfaf086c4ac0ce0101172a42ba20.sdp/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",SNT",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "SNT",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"DeshiTV.ca@SD\" tvg-name=\"Deshi TV\" tvg-logo=\"https://i.imgur.com/PzqzgMm.png\" tvg-country=\"CA\" tvg-chno=\"1001\" group-title=\"Desde Internet\",1001 - Deshi TV",
@@ -11343,7 +11343,7 @@
     "grupo": "Paraguay",
     "nombre": "Next HD",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://edge.enhdtv.com/redamerica/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"RedAmericaTV.bo@SD\" tvg-name=\"Red America TV\" tvg-logo=\"https://i.imgur.com/qYNmeDe.png\" tvg-country=\"BO\" tvg-chno=\"740\" group-title=\"Bolivia\",740 - Red America TV",
@@ -11856,7 +11856,7 @@
     "grupo": "Paraguay",
     "nombre": "Canal Guapa",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://gusto-xumo.amagi.tv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"GustoTV.ca@SD\" tvg-name=\"Gusto TV\" tvg-logo=\"https://i.imgur.com/swUX3hQ.png\" tvg-country=\"CA\" tvg-chno=\"1004\" group-title=\"Desde Internet\",1004 - Gusto TV",
@@ -13108,7 +13108,7 @@
     "grupo": "Paraguay",
     "nombre": "Next HD",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://live.enhdtv.com:8081/8060/index.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Suceso TV",
@@ -13117,7 +13117,7 @@
     "grupo": "Paraguay",
     "nombre": "Suceso TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://live.field59.com/kbsi/kbsi1/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Fox.us@KBSI\" tvg-name=\"Fox (KBSI)\" tvg-logo=\"https://farm8.staticflickr.com/7915/46516027895_d72f7ee41f_n.jpg\" tvg-country=\"US\" tvg-chno=\"982\" group-title=\"Estados Unidos\",982 - Fox (KBSI)",
@@ -14311,11 +14311,11 @@
   "https://nanduti.b-cdn.net/Source.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Ñandutí TV",
     "estado": "no_confirmado",
-    "fallos": 49,
+    "fallos": 50,
     "grupo": "Paraguay",
     "nombre": "Ñandutí TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master_720.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"WKAQTV22.pr@HD\" tvg-name=\"WKAQ-TV 2.2\" tvg-logo=\"https://i.imgur.com/TL6xy4y.png\" tvg-country=\"PR\" tvg-chno=\"1130\" group-title=\"Puerto Rico\",1130 - WKAQ-TV 2.2",
@@ -15123,11 +15123,11 @@
   "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",MiTV",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "MiTV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-083\" tvg-name=\"República TV\" tvg-chno=\"128\" group-title=\"Paraguay\",128 - República TV",
@@ -15150,20 +15150,20 @@
   "https://rds3gen.desdeparaguay.net/trecetv/trecetv_alta/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Trece",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Trece",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://rds3gen.desdeparaguay.net/unicanal/unicanal_alta/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Unicanal",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Unicanal",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-058\" tvg-name=\"NPY\" tvg-chno=\"96\" group-title=\"Paraguay\",096 - NPY",
@@ -16914,11 +16914,11 @@
   "https://stream.farra.com.py/live/farra_low.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Farra Play",
     "estado": "no_confirmado",
-    "fallos": 3,
+    "fallos": 4,
     "grupo": "Paraguay",
     "nombre": "Farra Play",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://stream.giostreaming.app/canal11/canal11.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"Canal11TuTV.sv@SD\" tvg-name=\"Canal 11 TuTV\" tvg-logo=\"https://i.imgur.com/itqQEux.png\" tvg-country=\"SV\" tvg-chno=\"1119\" group-title=\"El Salvador\",1119 - Canal 11 TuTV",
@@ -17586,11 +17586,11 @@
   "https://streaming.trece.com.py/live/trece.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Trece",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Trece",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"7TV.es@Cordoba\" tvg-name=\"7TV (Cordoba)\" tvg-logo=\"https://i.imgur.com/rnzMR9R.png\" tvg-country=\"ES\" tvg-chno=\"1024\" group-title=\"España\",1024 - 7TV (Cordoba)",
@@ -18022,11 +18022,11 @@
   "https://tigocloud.desdeparaguay.net/mitv/mitv/chunklist_w680215671.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",MiTV",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "MiTV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://tigocloud.desdeparaguay.net/tvs/tvs/chunklist_w821417915.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-099\" tvg-name=\"TVS\" tvg-chno=\"145\" group-title=\"Paraguay\",145 - TVS",
@@ -18276,11 +18276,11 @@
   "https://tv.mitvparaguay.com/hls?id=trece&type=hls": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Trece",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Trece",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://tv.ondadigital.pe/ondadigital/index.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"ONDADIGITAL.pe@SD\" tvg-name=\"ONDA DIGITAL\" tvg-logo=\"\" tvg-country=\"PE\" tvg-chno=\"841\" group-title=\"Perú\",841 - ONDA DIGITAL",
@@ -19272,7 +19272,7 @@
     "grupo": "Paraguay",
     "nombre": "Red Digital",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-082\" tvg-name=\"Regional TV Yaguarón\" tvg-chno=\"126\" group-title=\"Paraguay\",126 - Regional TV Yaguarón",
@@ -19281,7 +19281,7 @@
     "grupo": "Paraguay",
     "nombre": "Regional TV Yaguarón",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-096\" tvg-name=\"TV Aire\" tvg-chno=\"142\" group-title=\"Paraguay\",142 - TV Aire",
@@ -19290,7 +19290,7 @@
     "grupo": "Paraguay",
     "nombre": "TV Aire",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-098\" tvg-name=\"TV Canindeyú\" tvg-chno=\"144\" group-title=\"Paraguay\",144 - TV Canindeyú",
@@ -19299,7 +19299,7 @@
     "grupo": "Paraguay",
     "nombre": "TV Canindeyú",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-103\" tvg-name=\"UniRadio TV\" tvg-chno=\"149\" group-title=\"Paraguay\",149 - UniRadio TV",
@@ -19308,7 +19308,7 @@
     "grupo": "Paraguay",
     "nombre": "UniRadio TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"AmericaEstereoGuayaquil.ec@SD\" tvg-name=\"America Estereo Guayaquil\" tvg-logo=\"https://i.imgur.com/gUqKymM.png\" tvg-country=\"EC\" tvg-chno=\"794\" group-title=\"Ecuador\",794 - America Estereo Guayaquil",
@@ -19398,7 +19398,7 @@
     "grupo": "Paraguay",
     "nombre": "Alcance FM PLAY TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-060\" tvg-name=\"Occidental TV\" tvg-chno=\"99\" group-title=\"Paraguay\",099 - Occidental TV",
@@ -19407,7 +19407,7 @@
     "grupo": "Paraguay",
     "nombre": "Occidental TV",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"PY-061\" tvg-name=\"Oviedo TV\" tvg-chno=\"100\" group-title=\"Paraguay\",100 - Oviedo TV",
@@ -19448,11 +19448,11 @@
   "https://video.wilohosting.com:19360/tvmax/tvmax.m3u8": {
     "cabecera": "#EXTINF:-1 group-title=\"Paraguay\",Canal 5 TV Max",
     "estado": "no_confirmado",
-    "fallos": 152,
+    "fallos": 153,
     "grupo": "Paraguay",
     "nombre": "Canal 5 TV Max",
     "opciones": [],
-    "ultimo": 1796429707
+    "ultimo": 1796434092
   },
   "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8": {
     "cabecera": "#EXTINF:-1 tvg-id=\"TDTMultimedia.bo@SD\" tvg-name=\"TDT Multimedia\" tvg-logo=\"https://i.imgur.com/JkCywl5.png\" tvg-country=\"BO\" tvg-chno=\"709\" group-title=\"Bolivia\",709 - TDT Multimedia",
