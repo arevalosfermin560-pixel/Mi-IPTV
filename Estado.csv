@@ -1,7 +1,7 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
 1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
 2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
-3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,timeout_o_error,,,
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 5,PY-005,AGR FM TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 6,PY-109,AlberdiNET TV,sin enlace,,sin_enlace,pendiente,,,
@@ -147,7 +147,7 @@
 146,PY-100,UGA TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 147,PY-101,Unicanal,no,Online,hls_media,sin_audio_video_confirmado,,,
 148,PY-102,Unión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
-149,PY-103,UniRadio TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+149,PY-103,UniRadio TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 150,PY-104,Vamo al Aire TV,sin enlace,,sin_enlace,pendiente,,,
 151,PY-105,Venus Media,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
