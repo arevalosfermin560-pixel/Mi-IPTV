@@ -157,7 +157,7 @@
     "id": "DTPlay.bo@SD",
     "country": "BO",
     "group": "Deportes",
-    "logo": "https://i.imgur.com/2nVIjho.png",
+    "logo": "",
     "language": "Spanish",
     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
   },
@@ -835,6 +835,15 @@
     "logo": "https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540",
     "language": "",
     "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8"
+  },
+  {
+    "name": "Bollygold",
+    "id": "Bollygold.in@HD",
+    "country": "IN",
+    "group": "Cine y series",
+    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png",
+    "language": "Hindi",
+    "url": "https://jmp2.uk/stvp-IN4000600Q"
   },
   {
     "name": "Bom Cine",
@@ -1519,15 +1528,6 @@
     "logo": "https://i.imgur.com/0xttibX.png",
     "language": "Persian",
     "url": "https://euhls.persiana.live/hls/stream.m3u8"
-  },
-  {
-    "name": "Persiana Series",
-    "id": "PersianaSeries.fr@HD",
-    "country": "FR",
-    "group": "Cine y series",
-    "logo": "",
-    "language": "Persian",
-    "url": "https://onehls.persiana.live/hls/stream.m3u8"
   },
   {
     "name": "10 TV",
@@ -3168,6 +3168,15 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8"
   },
   {
+    "name": "Nickelodeon Toons (LatAm)",
+    "id": "NickelodeonToons.us@LatAm",
+    "country": "US",
+    "group": "Infantil",
+    "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
+    "language": "Spanish",
+    "url": "https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8"
+  },
+  {
     "name": "Nicktoons",
     "id": "Nicktoons.fr@SD",
     "country": "FR",
@@ -3229,15 +3238,6 @@
     "logo": "https://i.imgur.com/3iWzQqw.png",
     "language": "English",
     "url": "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "Peques TV",
-    "id": "PequesTV.pe@SD",
-    "country": "PE",
-    "group": "Infantil",
-    "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png",
-    "language": "Spanish",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8"
   },
   {
     "name": "15.1 BPB",
@@ -5706,13 +5706,13 @@
     "url": "https://stream1.bitred.cl/nuestra-tele/index.m3u8"
   },
   {
-    "name": "Panche Television",
-    "id": "PancheTelevision.co@SD",
+    "name": "Señal Colombia",
+    "id": "SenalColombia.co@SD",
     "country": "CO",
     "group": "Colombia",
-    "logo": "https://i.imgur.com/BJVlOVA.jpeg",
+    "logo": "",
     "language": "Spanish",
-    "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8"
+    "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8"
   },
   {
     "name": "StreamForce 360",
@@ -5929,15 +5929,6 @@
     "logo": "https://i.imgur.com/1uLGa3w.png",
     "language": "Spanish",
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8"
-  },
-  {
-    "name": "America Internacional",
-    "id": "AmericaInternacional.pe@SD",
-    "country": "PE",
-    "group": "Perú",
-    "logo": "",
-    "language": "Spanish",
-    "url": "https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470"
   },
   {
     "name": "Antena 1",
@@ -6298,6 +6289,15 @@
     "logo": "https://i.imgur.com/iHaFLHX.png",
     "language": "Spanish",
     "url": "https://live.obslivestream.com/tvoriente/index.m3u8"
+  },
+  {
+    "name": "Real Television",
+    "id": "RealTelevision.pe@SD",
+    "country": "PE",
+    "group": "Perú",
+    "logo": "https://i.imgur.com/7KECyh5.jpeg",
+    "language": "Spanish",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8"
   },
   {
     "name": "Canal ALMA",
@@ -8163,6 +8163,15 @@
     "url": "https://zuzenean.goienamedia.eus/goiena-telebista.m3u8"
   },
   {
+    "name": "Goierri Irrati Telebista",
+    "id": "GoierriIrratiTelebista.es@SD",
+    "country": "ES",
+    "group": "España",
+    "logo": "",
+    "language": "Basque",
+    "url": "https://streaming.gitb.eus/hls/z.m3u8"
+  },
+  {
     "name": "Imas TV",
     "id": "ImasTV.es@SD",
     "country": "ES",
@@ -8341,15 +8350,6 @@
     "logo": "https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png",
     "language": "Spanish",
     "url": "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
-  },
-  {
-    "name": "TV3CAT",
-    "id": "TV3CAT.es",
-    "country": "ES",
-    "group": "España",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png",
-    "language": "Catalan",
-    "url": "https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8"
   },
   {
     "name": "Agrotendencia TV",
