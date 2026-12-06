@@ -78,7 +78,7 @@
   "PY-005": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -90,7 +90,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -680,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "480x360",
+          "resolucion": "1280x720",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -873,7 +873,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1443,17 +1443,17 @@
     }
   },
   "PY-097": {
-    "multimedia": "error_decodificacion",
+    "multimedia": "decodifica",
     "principal": "http://158.172.217.18:8000/play/a00m/index.m3u8",
     "rapida": "hls_master",
     "urls": {
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
-          "estado": "error_decodificacion",
+          "estado": "decodifica",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
