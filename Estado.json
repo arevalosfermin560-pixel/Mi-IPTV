@@ -21,19 +21,19 @@
   "PY-002": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -81,7 +81,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1407,19 +1407,19 @@
   "PY-095": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -1516,19 +1516,19 @@
   "PY-101": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
