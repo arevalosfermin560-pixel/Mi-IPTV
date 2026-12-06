@@ -78,7 +78,7 @@
   "PY-005": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -90,7 +90,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
@@ -875,7 +875,7 @@
       "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
