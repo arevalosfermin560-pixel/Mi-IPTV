@@ -657,14 +657,14 @@
   "PY-044": {
     "multimedia": "pendiente",
     "principal": "https://tv.invasivamedia.com/hls/limtv.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://tv.invasivamedia.com/hls/limtv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
         "fallos_rapidos": 3,
         "multimedia": {},
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
