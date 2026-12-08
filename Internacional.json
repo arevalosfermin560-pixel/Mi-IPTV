@@ -963,6 +963,15 @@
     "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
   },
   {
+    "name": "Classic Cinema",
+    "id": "ClassicCinema.us@SD",
+    "country": "US",
+    "group": "Cine y series",
+    "logo": "https://i.imgur.com/FJoPnTb.png",
+    "language": "English",
+    "url": "https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8"
+  },
+  {
     "name": "Classique TV",
     "id": "ClassiqueTV.br@SD",
     "country": "BR",
@@ -1521,15 +1530,6 @@
     "url": "https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf"
   },
   {
-    "name": "Nosey",
-    "id": "Nosey.us@US",
-    "country": "US",
-    "group": "Cine y series",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsv_KrZtWIiODx5w-aXTru0YMO446I8ukXc5P0rPKrQg&s",
-    "language": "English",
-    "url": "https://samsungau-nosey-intl-1-samsungau-50d5x.amagi.tv/playlist/samsungau-nosey-intl-1-samsungau/playlist.m3u8"
-  },
-  {
     "name": "10 TV",
     "id": "10TV.in@SD",
     "country": "IN",
@@ -2029,7 +2029,7 @@
     "id": "BotflixNewsNetwork.us@HD",
     "country": "US",
     "group": "Noticias",
-    "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "logo": "",
     "language": "English",
     "url": "https://hls.botflix.tv/bnn/index.m3u8"
   },
@@ -2916,15 +2916,6 @@
     "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8"
   },
   {
-    "name": "DMF",
-    "id": "DMF.de@SD",
-    "country": "DE",
-    "group": "Música",
-    "logo": "https://i.imgur.com/sJaBU7X.jpeg",
-    "language": "German",
-    "url": "https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8"
-  },
-  {
     "name": "ABC Entertains",
     "id": "ABCEntertains.au@Sydney",
     "country": "AU",
@@ -3762,15 +3753,6 @@
     "url": "https://video.ejeserver.com/live/nets.m3u8"
   },
   {
-    "name": "Canal Pulpo TV",
-    "id": "CanalPulpoTV.ar@SD",
-    "country": "AR",
-    "group": "Entretenimiento",
-    "logo": "",
-    "language": "Spanish",
-    "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8"
-  },
-  {
     "name": "Canela TV",
     "id": "CanelaTV.us@SD",
     "country": "US",
@@ -3841,6 +3823,15 @@
     "logo": "https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs",
     "language": "Malayalam",
     "url": "https://live.skystream.in/live/citytv2924/index.m3u8"
+  },
+  {
+    "name": "City Vision Kannur",
+    "id": "CityVisionKannur.in@SD",
+    "country": "IN",
+    "group": "Entretenimiento",
+    "logo": "https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480",
+    "language": "Malayalam",
+    "url": "https://live.skystream.in/live/citykannurcity/index.m3u8"
   },
   {
     "name": "ABTV Bariloche",
@@ -5382,6 +5373,15 @@
     "url": "https://v2.tustreaming.cl/odiseatv/index.m3u8"
   },
   {
+    "name": "Oli TV",
+    "id": "OliTV.cl@SD",
+    "country": "CL",
+    "group": "Chile",
+    "logo": "https://i.imgur.com/2emMRvf.jpeg",
+    "language": "Spanish",
+    "url": "https://v4.tustreaming.cl/retroplaytv/index.m3u8"
+  },
+  {
     "name": "Osorno TV",
     "id": "OsornoTV.cl@SD",
     "country": "CL",
@@ -5506,15 +5506,6 @@
     "logo": "https://i.imgur.com/QFzCKRa.png",
     "language": "Spanish",
     "url": "https://5ff3d9babae13.streamlock.net/wympnqeqts/wympnqeqts/playlist.m3u8"
-  },
-  {
-    "name": "RTC Television",
-    "id": "RTCTelevision.cl@SD",
-    "country": "CL",
-    "group": "Chile",
-    "logo": "https://i.imgur.com/w91IBj7.png",
-    "language": "Spanish",
-    "url": "https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8"
   },
   {
     "name": "Aupur Television",
@@ -6606,6 +6597,15 @@
     "url": "https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8"
   },
   {
+    "name": "Golden",
+    "id": "Golden.mx@Panregional",
+    "country": "MX",
+    "group": "México",
+    "logo": "https://i.imgur.com/NNd1lYl.png",
+    "language": "Spanish",
+    "url": "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8"
+  },
+  {
     "name": "Imagen TV",
     "id": "ImagenTV.mx@SD",
     "country": "MX",
@@ -7524,6 +7524,15 @@
     "url": "https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8"
   },
   {
+    "name": "Camera Smile TV",
+    "id": "CameraSmileTV.us@SD",
+    "country": "US",
+    "group": "Estados Unidos",
+    "logo": "https://i.imgur.com/V5h4R83.png",
+    "language": "English",
+    "url": "https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8"
+  },
+  {
     "name": "CAN TV19",
     "id": "CANTV19.us@SD",
     "country": "US",
@@ -7576,15 +7585,6 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
     "language": "English",
     "url": "https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8"
-  },
-  {
-    "name": "CBS (KIRO-TV)",
-    "id": "CBS.us@KIROTV",
-    "country": "US",
-    "group": "Estados Unidos",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
-    "language": "English",
-    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8"
   },
   {
     "name": "Tooncast",
