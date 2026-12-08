@@ -230,16 +230,19 @@
     "urls": {}
   },
   "PY-015": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1920x1080",
+          "video": "h264"
         },
         "rapida": "hls_media"
       }
@@ -666,18 +669,18 @@
     }
   },
   "PY-045": {
-    "multimedia": "error_decodificacion",
+    "multimedia": "decodifica",
     "principal": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
-          "estado": "error_decodificacion",
-          "resolucion": "0x0",
+          "estado": "decodifica",
+          "resolucion": "352x262",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1440,21 +1443,21 @@
     }
   },
   "PY-097": {
-    "multimedia": "decodifica",
+    "multimedia": "error_decodificacion",
     "principal": "http://158.172.217.18:8000/play/a00m/index.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_master",
     "urls": {
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
         "exitos_multimedia": 0,
-        "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_multimedia": 1,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
-          "estado": "decodifica",
+          "estado": "error_decodificacion",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
-        "rapida": "http_404"
+        "rapida": "hls_master"
       }
     }
   },
