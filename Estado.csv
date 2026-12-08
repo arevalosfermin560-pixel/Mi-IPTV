@@ -69,13 +69,13 @@
 68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 69,PY-039,HEi Now,no,Online,hls_master,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
-71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,sin_audio_video_confirmado,,,
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
-73,PY-043,Latele,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+73,PY-043,Latele,sin fallo reportado,Online,hls_media,sin_audio_video_confirmado,h264,,1280x720
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,480x356
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -111,7 +111,7 @@
 110,PY-069,Progreso TV,sin enlace,,sin_enlace,pendiente,,,
 111,PY-070,Pykasu Radio TV,sin enlace,,sin_enlace,pendiente,,,
 112,PY-151,Radio Ciudad TV,sin enlace,,sin_enlace,pendiente,,,
-113,PY-071,Radio Colmenar 92.5 FM TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+113,PY-071,Radio Colmenar 92.5 FM TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 114,PY-072,Radio Fénix TV,sin enlace,,sin_enlace,pendiente,,,
 115,PY-073,Radio Guairá TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 116,PY-074,Radio Iguazú TV,sin enlace,,sin_enlace,pendiente,,,

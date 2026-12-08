@@ -81,7 +81,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -464,7 +464,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -603,19 +603,19 @@
     }
   },
   "PY-041": {
-    "multimedia": "decodifica",
+    "multimedia": "sin_audio_video_confirmado",
     "principal": "https://tv-omega-nine.vercel.app/hls/live.m3u8",
     "rapida": "hls_master",
     "urls": {
       "https://tv-omega-nine.vercel.app/hls/live.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "1280x720",
-          "video": "h264"
+          "audio": "",
+          "estado": "sin_audio_video_confirmado",
+          "resolucion": "",
+          "video": ""
         },
         "rapida": "hls_master"
       }
@@ -636,17 +636,17 @@
     }
   },
   "PY-043": {
-    "multimedia": "decodifica",
+    "multimedia": "sin_audio_video_confirmado",
     "principal": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
     "rapida": "hls_media",
     "urls": {
       "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion": {
         "exitos_multimedia": 0,
-        "fallos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "aac",
-          "estado": "decodifica",
+          "audio": "",
+          "estado": "sin_audio_video_confirmado",
           "resolucion": "1280x720",
           "video": "h264"
         },
@@ -680,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "480x356",
+          "resolucion": "1280x720",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1028,19 +1028,19 @@
   "PY-071": {
     "multimedia": "decodifica",
     "principal": "https://tvdatta.com:3041/live/colmenarlive.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://tvdatta.com:3041/live/colmenarlive.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -1366,7 +1366,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1500,7 +1500,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1538,7 +1538,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1582,7 +1582,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
