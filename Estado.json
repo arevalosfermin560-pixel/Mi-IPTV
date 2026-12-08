@@ -230,19 +230,16 @@
     "urls": {}
   },
   "PY-015": {
-    "multimedia": "decodifica",
+    "multimedia": "timeout_o_error",
     "principal": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
-          "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "1920x1080",
-          "video": "h264"
+          "estado": "timeout_o_error"
         },
         "rapida": "hls_media"
       }
@@ -609,7 +606,7 @@
     "urls": {
       "https://tv-omega-nine.vercel.app/hls/live.m3u8": {
         "exitos_multimedia": 0,
-        "fallos_multimedia": 2,
+        "fallos_multimedia": 3,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
@@ -642,7 +639,7 @@
     "urls": {
       "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion": {
         "exitos_multimedia": 0,
-        "fallos_multimedia": 2,
+        "fallos_multimedia": 3,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
@@ -669,18 +666,18 @@
     }
   },
   "PY-045": {
-    "multimedia": "decodifica",
+    "multimedia": "error_decodificacion",
     "principal": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8": {
-        "exitos_multimedia": 2,
-        "fallos_multimedia": 0,
+        "exitos_multimedia": 0,
+        "fallos_multimedia": 1,
         "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
-          "estado": "decodifica",
-          "resolucion": "480x360",
+          "estado": "error_decodificacion",
+          "resolucion": "0x0",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -1557,7 +1554,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1646,7 +1643,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
