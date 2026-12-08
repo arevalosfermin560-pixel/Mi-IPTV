@@ -81,7 +81,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -868,16 +868,19 @@
     }
   },
   "PY-059": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 3,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "aac",
+          "estado": "decodifica",
+          "resolucion": "1280x720",
+          "video": "h264"
         },
         "rapida": "hls_media"
       }
