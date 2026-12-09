@@ -1,6 +1,6 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
 1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
-2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
+2,PY-002,5 Días TV,no,Online,http_404,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 5,PY-005,AGR FM TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
@@ -15,7 +15,7 @@
 14,PY-011,C9N,no,Offline,error_red_URLError,pendiente,,,
 15,PY-113,Caaguazú TV,sin enlace,,sin_enlace,pendiente,,,
 16,PY-012,Cablemás TV,no,Timed out,error_red_URLError,pendiente,,,
-17,PY-013,CAD TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+17,PY-013,CAD TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 18,PY-144,Cadena Master TV,sin enlace,,sin_enlace,pendiente,,,
 19,PY-014,Cambyretá TV,sin enlace,,sin_enlace,pendiente,,,
 20,PY-114,Campo 9 Online,sin enlace,,sin_enlace,pendiente,,,
@@ -52,8 +52,8 @@
 51,PY-029,Diario La Jornada,sin enlace,,sin_enlace,pendiente,,,
 52,PY-030,Dismar Radio TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 53,PY-130,DMpy,sin enlace,,sin_enlace,pendiente,,,
-54,PY-031,E40,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
-55,PY-032,Educanal,no,Blocked / login,http_403,pendiente,,,
+54,PY-031,E40,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
+55,PY-032,Educanal,no,Blocked / login,error_red_URLError,pendiente,,,
 56,PY-131,El Observador TV,sin enlace,,sin_enlace,pendiente,,,
 57,PY-132,Emprende TV,sin enlace,,sin_enlace,pendiente,,,
 58,PY-133,En Lengua de Señas TV,sin enlace,,sin_enlace,pendiente,,,
@@ -71,11 +71,11 @@
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,sin_audio_video_confirmado,,,
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
-73,PY-043,Latele,sin fallo reportado,Online,hls_media,sin_audio_video_confirmado,h264,,1280x720
+73,PY-043,Latele,sin fallo reportado,Online,http_404,sin_audio_video_confirmado,h264,,1280x720
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,480x360
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,0x0
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -85,29 +85,29 @@
 84,PY-141,Mil Ideas TV Canal 10,sin enlace,,sin_enlace,pendiente,,,
 85,PY-146,Miranda Radio TV,sin enlace,,sin_enlace,pendiente,,,
 86,PY-142,Misión TV Digital,sin enlace,,sin_enlace,pendiente,,,
-87,PY-050,MiTV,no,Blocked / login,http_403,pendiente,,,
-88,PY-051,Monumental TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+87,PY-050,MiTV,no,Blocked / login,error_red_URLError,pendiente,,,
+88,PY-051,Monumental TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 89,PY-052,Ñande Portetepe TV,no,Offline,http_404,pendiente,,,
-90,PY-053,Ñandejara Ne'e TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
+90,PY-053,Ñandejara Ne'e TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 91,PY-054,Ñandutí TV,sin fallo reportado,Online,http_403,decodifica,h264,aac,1280x720
 92,PY-055,Natalicio TV,sin enlace,,sin_enlace,pendiente,,,
 93,PY-147,NetPlayGo,sin enlace,,sin_enlace,pendiente,,,
 94,PY-056,Next HD,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
 95,PY-057,NotiFranco,sin enlace,,sin_enlace,pendiente,,,
-96,PY-058,NPY,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+96,PY-058,NPY,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 97,PY-059,Oasis TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 98,PY-148,Obedira TV,no,Timed out,error_red_URLError,pendiente,,,
-99,PY-060,Occidental TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1092x614
+99,PY-060,Occidental TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1092x614
 100,PY-061,Oviedo TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 101,PY-149,Panambi Vera TV,no,Offline,http_404,decodifica,h264,aac,1280x720
 102,PY-062,Paraguay TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 103,PY-063,Paraná Medios,sin enlace,,sin_enlace,pendiente,,,
 104,PY-064,Paraná TV,sin enlace,,sin_enlace,pendiente,,,
-105,PY-065,Paravisión,no,Online,hls_master,error_decodificacion,mpeg2video,mp2,720x480
+105,PY-065,Paravisión,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
 106,PY-150,PDS Radio y TV,sin enlace,,sin_enlace,pendiente,,,
 107,PY-066,PLRA TV,sin enlace,,sin_enlace,pendiente,,,
 108,PY-067,Popu TV,no,Offline,http_404,pendiente,,,
-109,PY-068,Productiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+109,PY-068,Productiva TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
 110,PY-069,Progreso TV,sin enlace,,sin_enlace,pendiente,,,
 111,PY-070,Pykasu Radio TV,sin enlace,,sin_enlace,pendiente,,,
 112,PY-151,Radio Ciudad TV,sin enlace,,sin_enlace,pendiente,,,
@@ -119,7 +119,7 @@
 118,PY-075,Radio San Cristóbal TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1092x614
 119,PY-076,Radio TV El Arca del Pacto,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 120,PY-077,RB TV,no,Offline,http_404,decodifica,h264,aac,1280x720
-121,PY-078,RCC TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+121,PY-078,RCC TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 122,PY-079,RCN TV,no,Timed out,error_red_URLError,pendiente,,,
 123,PY-152,Red Activa Paraguay TV,sin enlace,,sin_enlace,pendiente,,,
 124,PY-080,Red Digital,no,Offline,http_404,decodifica,h264,aac,1920x1080
@@ -136,16 +136,16 @@
 135,PY-089,Somos del Este TV,no,Timed out,error_red_URLError,pendiente,,,
 136,PY-090,Suceso TV,no,Timed out,error_red_URLError,pendiente,,,
 137,PY-091,SUR TV Itapúa,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
-138,PY-092,Telefuturo,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
+138,PY-092,Telefuturo,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
 139,PY-093,TN Noticias,sin enlace,,sin_enlace,pendiente,,,
 140,PY-094,Trece,no,Online,hls_media,sin_audio_video_confirmado,,,
-141,PY-095,Tropicalia 93.9 FM,no,Online,hls_media,sin_audio_video_confirmado,,,
+141,PY-095,Tropicalia 93.9 FM,no,Online,http_404,sin_audio_video_confirmado,,,
 142,PY-096,TV Aire,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
 144,PY-098,TV Canindeyú,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
 146,PY-100,UGA TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
-147,PY-101,Unicanal,no,Online,hls_media,sin_audio_video_confirmado,,,
+147,PY-101,Unicanal,no,Online,http_404,sin_audio_video_confirmado,,,
 148,PY-102,Unión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 149,PY-103,UniRadio TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 150,PY-104,Vamo al Aire TV,sin enlace,,sin_enlace,pendiente,,,
