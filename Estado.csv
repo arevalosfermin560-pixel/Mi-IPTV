@@ -34,7 +34,7 @@
 33,PY-015,Canal 5 TV Max,no,Online,http_404,decodifica,h264,aac,1920x1080
 34,PY-127,Canal 6 Multimedios,sin enlace,,sin_enlace,pendiente,,,
 35,PY-128,Canal 7 TV Cable Caaguazú,sin enlace,,sin_enlace,pendiente,,,
-36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 38,PY-129,Canal de Salvación TV,sin enlace,,sin_enlace,pendiente,,,
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
@@ -123,7 +123,7 @@
 122,PY-079,RCN TV,no,Timed out,error_red_URLError,pendiente,,,
 123,PY-152,Red Activa Paraguay TV,sin enlace,,sin_enlace,pendiente,,,
 124,PY-080,Red Digital,no,Offline,http_404,decodifica,h264,aac,1920x1080
-125,PY-081,Red Interior TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+125,PY-081,Red Interior TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 126,PY-082,Regional TV Yaguarón,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 127,PY-153,Renueva TV,sin enlace,,sin_enlace,pendiente,,,
 128,PY-083,República TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
@@ -142,7 +142,7 @@
 141,PY-095,Tropicalia 93.9 FM,no,Online,http_404,sin_audio_video_confirmado,,,
 142,PY-096,TV Aire,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
-144,PY-098,TV Canindeyú,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+144,PY-098,TV Canindeyú,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
 146,PY-100,UGA TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
 147,PY-101,Unicanal,no,Online,http_404,sin_audio_video_confirmado,,,
