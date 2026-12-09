@@ -21,19 +21,19 @@
   "PY-002": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -78,7 +78,7 @@
   "PY-005": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -90,14 +90,14 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
   "PY-006": {
     "multimedia": "decodifica",
     "principal": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_404",
     "urls": {
       "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8": {
         "exitos_multimedia": 0,
@@ -109,7 +109,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_404"
       }
     }
   },
@@ -207,19 +207,19 @@
   "PY-013": {
     "multimedia": "decodifica",
     "principal": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -251,19 +251,19 @@
   "PY-016": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_404",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_404"
       }
     }
   },
@@ -417,19 +417,19 @@
   "PY-028": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "1280x720",
+          "resolucion": "500x360",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -461,33 +461,33 @@
   "PY-031": {
     "multimedia": "decodifica",
     "principal": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
-    "rapida": "http_404",
+    "rapida": "hls_master",
     "urls": {
       "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_master"
       }
     }
   },
   "PY-032": {
     "multimedia": "pendiente",
     "principal": "http://190.128.214.97:64333/play/a011/index.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_403",
     "urls": {
       "http://190.128.214.97:64333/play/a011/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
         "fallos_rapidos": 3,
         "multimedia": {},
-        "rapida": "error_red_URLError"
+        "rapida": "http_403"
       }
     }
   },
@@ -638,19 +638,19 @@
   "PY-043": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -680,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "480x360",
+          "resolucion": "0x0",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -735,14 +735,14 @@
   "PY-050": {
     "multimedia": "pendiente",
     "principal": "http://190.128.214.97:64333/play/a02w/index.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_403",
     "urls": {
       "http://190.128.214.97:64333/play/a02w/index.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
         "fallos_rapidos": 3,
         "multimedia": {},
-        "rapida": "error_red_URLError"
+        "rapida": "http_403"
       }
     }
   },
@@ -782,7 +782,7 @@
   "PY-053": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion": {
         "exitos_multimedia": 0,
@@ -794,7 +794,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -851,19 +851,19 @@
   "PY-058": {
     "multimedia": "decodifica",
     "principal": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "hls_master",
     "urls": {
       "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -889,7 +889,7 @@
   "PY-060": {
     "multimedia": "decodifica",
     "principal": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_404",
     "urls": {
       "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8": {
         "exitos_multimedia": 0,
@@ -901,7 +901,7 @@
           "resolucion": "1092x614",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1135,19 +1135,19 @@
   "PY-078": {
     "multimedia": "decodifica",
     "principal": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "hls_master",
     "urls": {
       "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -1192,7 +1192,7 @@
       "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -1363,19 +1363,19 @@
   "PY-092": {
     "multimedia": "decodifica",
     "principal": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion",
-    "rapida": "http_404",
+    "rapida": "hls_master",
     "urls": {
       "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_master"
       }
     }
   },
@@ -1407,19 +1407,19 @@
   "PY-095": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -1464,19 +1464,19 @@
   "PY-098": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_404",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1497,7 +1497,7 @@
   "PY-100": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -1509,26 +1509,26 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
   "PY-101": {
     "multimedia": "sin_audio_video_confirmado",
     "principal": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 3,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "",
           "estado": "sin_audio_video_confirmado",
           "resolucion": "",
           "video": ""
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -1554,7 +1554,7 @@
   "PY-103": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8",
-    "rapida": "error_red_URLError",
+    "rapida": "http_404",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8": {
         "exitos_multimedia": 0,
@@ -1566,7 +1566,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_URLError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1648,7 +1648,7 @@
       "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
