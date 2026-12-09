@@ -1,5 +1,5 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
-1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1600x900
+1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
 2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
@@ -35,7 +35,7 @@
 34,PY-127,Canal 6 Multimedios,sin enlace,,sin_enlace,pendiente,,,
 35,PY-128,Canal 7 TV Cable Caaguazú,sin enlace,,sin_enlace,pendiente,,,
 36,PY-016,Canal 8 C&C Producciones,sin fallo reportado,Online,error_red_URLError,decodifica,h264,aac,1280x720
-37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
+37,PY-017,Canal 8 Visión TV,sin fallo reportado,Online,hls_master,error_decodificacion,h264,aac,1280x720
 38,PY-129,Canal de Salvación TV,sin enlace,,sin_enlace,pendiente,,,
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 40,PY-019,Canal Noticias PY,sin enlace,,sin_enlace,pendiente,,,
@@ -67,7 +67,7 @@
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
 68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
-69,PY-039,HEi Now,no,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+69,PY-039,HEi Now,no,Online,http_404,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,sin_audio_video_confirmado,,,
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,0x0
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -88,7 +88,7 @@
 87,PY-050,MiTV,no,Blocked / login,http_403,pendiente,,,
 88,PY-051,Monumental TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 89,PY-052,Ñande Portetepe TV,no,Offline,error_red_URLError,pendiente,,,
-90,PY-053,Ñandejara Ne'e TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
+90,PY-053,Ñandejara Ne'e TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
 91,PY-054,Ñandutí TV,sin fallo reportado,Online,http_403,decodifica,h264,aac,1280x720
 92,PY-055,Natalicio TV,sin enlace,,sin_enlace,pendiente,,,
 93,PY-147,NetPlayGo,sin enlace,,sin_enlace,pendiente,,,
@@ -103,11 +103,11 @@
 102,PY-062,Paraguay TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 103,PY-063,Paraná Medios,sin enlace,,sin_enlace,pendiente,,,
 104,PY-064,Paraná TV,sin enlace,,sin_enlace,pendiente,,,
-105,PY-065,Paravisión,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
+105,PY-065,Paravisión,no,Online,hls_master,timeout_o_error,,,
 106,PY-150,PDS Radio y TV,sin enlace,,sin_enlace,pendiente,,,
 107,PY-066,PLRA TV,sin enlace,,sin_enlace,pendiente,,,
 108,PY-067,Popu TV,no,Offline,http_404,pendiente,,,
-109,PY-068,Productiva TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+109,PY-068,Productiva TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1280x720
 110,PY-069,Progreso TV,sin enlace,,sin_enlace,pendiente,,,
 111,PY-070,Pykasu Radio TV,sin enlace,,sin_enlace,pendiente,,,
 112,PY-151,Radio Ciudad TV,sin enlace,,sin_enlace,pendiente,,,
@@ -135,7 +135,7 @@
 134,PY-088,SNT,no,Offline,error_red_URLError,pendiente,,,
 135,PY-089,Somos del Este TV,no,Timed out,error_red_URLError,pendiente,,,
 136,PY-090,Suceso TV,no,Timed out,error_red_URLError,pendiente,,,
-137,PY-091,SUR TV Itapúa,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
+137,PY-091,SUR TV Itapúa,no,Online,hls_master,timeout_o_error,,,
 138,PY-092,Telefuturo,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 139,PY-093,TN Noticias,sin enlace,,sin_enlace,pendiente,,,
 140,PY-094,Trece,no,Online,hls_media,sin_audio_video_confirmado,,,
