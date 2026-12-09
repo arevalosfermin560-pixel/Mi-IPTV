@@ -2,19 +2,19 @@
   "PY-001": {
     "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-    "rapida": "hls_master",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 0,
+        "fallos_rapidos": 1,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1600x900",
           "video": "h264"
         },
-        "rapida": "hls_master"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
@@ -333,19 +333,19 @@
   "PY-021": {
     "multimedia": "decodifica",
     "principal": "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "hls_master"
       }
     }
   },
@@ -395,7 +395,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -892,7 +892,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -911,7 +911,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -930,7 +930,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1443,16 +1443,19 @@
     }
   },
   "PY-097": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "http://158.172.217.18:8000/play/a00m/index.m3u8",
     "rapida": "hls_master",
     "urls": {
       "http://158.172.217.18:8000/play/a00m/index.m3u8": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "mp2",
+          "estado": "decodifica",
+          "resolucion": "720x480",
+          "video": "mpeg2video"
         },
         "rapida": "hls_master"
       }
@@ -1494,7 +1497,7 @@
   "PY-100": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -1506,7 +1509,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1535,7 +1538,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1554,7 +1557,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1595,7 +1598,7 @@
   "PY-106": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -1607,7 +1610,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },

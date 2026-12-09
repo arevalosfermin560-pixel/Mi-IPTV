@@ -1,5 +1,5 @@
 ﻿numero,id,canal,prueba_cielo_2026-11-26,checker_2026-11-26,rapida,multimedia,video,audio,resolucion
-1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1600x900
+1,PY-001,4DmásNoticias TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1600x900
 2,PY-002,5 Días TV,no,Online,hls_media,sin_audio_video_confirmado,,,
 3,PY-003,A24 Paraguay,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 4,PY-004,ABC TV,no,Online,hls_media,sin_audio_video_confirmado,,,
@@ -40,7 +40,7 @@
 39,PY-018,Canal Guapa,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 40,PY-019,Canal Noticias PY,sin enlace,,sin_enlace,pendiente,,,
 41,PY-020,Canal Pro,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1920x1080
-42,PY-021,Cáritas TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
+42,PY-021,Cáritas TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 43,PY-022,Causa Común,sin enlace,,sin_enlace,pendiente,,,
 44,PY-112,CBC Canal 8,sin enlace,,sin_enlace,pendiente,,,
 45,PY-023,Central TV,no,Offline,error_red_URLError,pendiente,,,
@@ -141,15 +141,15 @@
 140,PY-094,Trece,no,Online,hls_media,sin_audio_video_confirmado,,,
 141,PY-095,Tropicalia 93.9 FM,no,Online,hls_media,sin_audio_video_confirmado,,,
 142,PY-096,TV Aire,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
-143,PY-097,TV Cámara,no,Online,hls_master,timeout_o_error,,,
+143,PY-097,TV Cámara,no,Online,hls_master,decodifica,mpeg2video,mp2,720x480
 144,PY-098,TV Canindeyú,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 145,PY-099,TVS,no,Timed out,error_red_TimeoutError,pendiente,,,
-146,PY-100,UGA TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
+146,PY-100,UGA TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1920x1080
 147,PY-101,Unicanal,no,Online,hls_media,sin_audio_video_confirmado,,,
 148,PY-102,Unión TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 149,PY-103,UniRadio TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 150,PY-104,Vamo al Aire TV,sin enlace,,sin_enlace,pendiente,,,
 151,PY-105,Venus Media,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
-152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 153,PY-107,Visión Villarrica,no,Offline,error_red_URLError,pendiente,,,
 154,PY-108,Xpress TV,sin enlace,,sin_enlace,pendiente,,,

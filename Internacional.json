@@ -2106,15 +2106,6 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8"
   },
   {
-    "name": "ARD-alpha",
-    "id": "ARDalpha.de@SD",
-    "country": "DE",
-    "group": "Cultura",
-    "logo": "",
-    "language": "German",
-    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
-  },
-  {
     "name": "AsiriTV",
     "id": "AsiriTV.pe@SD",
     "country": "PE",
@@ -2563,6 +2554,15 @@
     "logo": "https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",
     "language": "English",
     "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8"
+  },
+  {
+    "name": "InWonder",
+    "id": "InWonder.nl@SD",
+    "country": "NL",
+    "group": "Cultura",
+    "logo": "https://cdn.uc.assets.prezly.com/1e0b2617-b145-4489-9d63-ba8438489f26/InWonder_portrait-black.png",
+    "language": "English",
+    "url": "https://amg00861-terninternation-inwonderushd-samsungus-gqtpa.amagi.tv/playlist/amg00861-terninternation-inwonderushd-samsungus/playlist.m3u8"
   },
   {
     "name": "30A Music",
@@ -3762,15 +3762,6 @@
     "url": "https://video.ejeserver.com/live/nets.m3u8"
   },
   {
-    "name": "Canal Pulpo TV",
-    "id": "CanalPulpoTV.ar@SD",
-    "country": "AR",
-    "group": "Entretenimiento",
-    "logo": "",
-    "language": "Spanish",
-    "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8"
-  },
-  {
     "name": "Canela TV",
     "id": "CanelaTV.us@SD",
     "country": "US",
@@ -3868,6 +3859,15 @@
     "logo": "https://dtil.tmsimg.com/assets/s157579_ld_h15_aa.png?lock=720x540",
     "language": "Kannada",
     "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8"
+  },
+  {
+    "name": "Colors Marathi",
+    "id": "ColorsMarathi.in@HD",
+    "country": "IN",
+    "group": "Entretenimiento",
+    "logo": "https://dtil.tmsimg.com/assets/s157580_ld_h15_aa.png?lock=720x540",
+    "language": "Marathi",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8"
   },
   {
     "name": "ABTV Bariloche",
