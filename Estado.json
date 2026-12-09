@@ -7,7 +7,7 @@
       "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -270,19 +270,19 @@
   "PY-017": {
     "multimedia": "error_decodificacion",
     "principal": "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8",
-    "rapida": "hls_master",
+    "rapida": "http_404",
     "urls": {
       "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 1,
-        "fallos_rapidos": 0,
+        "fallos_rapidos": 1,
         "multimedia": {
           "audio": "aac",
           "estado": "error_decodificacion",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "hls_master"
+        "rapida": "http_404"
       }
     }
   },
@@ -680,7 +680,7 @@
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
-          "resolucion": "0x0",
+          "resolucion": "1280x720",
           "video": "h264"
         },
         "rapida": "hls_media"
@@ -782,7 +782,7 @@
   "PY-053": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion": {
         "exitos_multimedia": 0,
@@ -794,7 +794,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -956,16 +956,19 @@
     "urls": {}
   },
   "PY-065": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
     "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "mp2",
+          "estado": "decodifica",
+          "resolucion": "720x480",
+          "video": "mpeg2video"
         },
         "rapida": "hls_master"
       }
@@ -997,7 +1000,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1339,16 +1342,19 @@
     }
   },
   "PY-091": {
-    "multimedia": "timeout_o_error",
+    "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
     "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
-        "exitos_multimedia": 0,
-        "fallos_multimedia": 1,
+        "exitos_multimedia": 1,
+        "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
-          "estado": "timeout_o_error"
+          "audio": "mp2",
+          "estado": "decodifica",
+          "resolucion": "720x480",
+          "video": "mpeg2video"
         },
         "rapida": "hls_master"
       }
@@ -1491,7 +1497,7 @@
   "PY-100": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -1503,7 +1509,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
@@ -1592,7 +1598,7 @@
   "PY-106": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -1604,7 +1610,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
