@@ -1277,3 +1277,6 @@ utc,id,canal,rapida,multimedia,evento
 2026-12-09T23:44:09+00:00,PY-065,Paravisión,hls_master,sin_audio_video_confirmado,estado
 2026-12-09T23:44:09+00:00,PY-091,SUR TV Itapúa,hls_master,sin_audio_video_confirmado,estado
 2026-12-09T23:44:09+00:00,PY-106,Villa Elisa Radio TV,http_404,decodifica,estado
+2026-12-10T00:50:12+00:00,PY-065,Paravisión,hls_master,decodifica,estado
+2026-12-10T00:50:12+00:00,PY-091,SUR TV Itapúa,hls_master,decodifica,estado
+2026-12-10T00:50:12+00:00,PY-106,Villa Elisa Radio TV,error_red_TimeoutError,decodifica,estado
