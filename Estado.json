@@ -1497,7 +1497,7 @@
   "PY-100": {
     "multimedia": "decodifica",
     "principal": "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://tigocloud.desdeparaguay.net/ugatv/ugatv/playlist.m3u8": {
         "exitos_multimedia": 0,
@@ -1509,7 +1509,7 @@
           "resolucion": "1920x1080",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1598,7 +1598,7 @@
   "PY-106": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "rapida": "http_404",
+    "rapida": "error_red_TimeoutError",
     "urls": {
       "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -1610,7 +1610,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "error_red_TimeoutError"
       }
     }
   },
