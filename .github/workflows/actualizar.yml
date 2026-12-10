@@ -1,49 +1,151 @@
-name: IPTV Paraguay - mantenimiento
+name: Mi-IPTV - mantenimiento y publicación
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '3 * * * *'
-    - cron: '23,43 * * * *'
-    - cron: '13,33,53 * * * *'
+    - cron: '7,27,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'Primero preview; luego activate; cleanup solo tras probar'
+        type: choice
+        options: [preview, activate, maintain, cleanup]
+        default: preview
+      confirmar_limpieza:
+        description: 'Confirmo respaldo y prueba en Samsung (solo cleanup)'
+        type: boolean
+        default: false
+      probar_navegador:
+        description: 'Prueba adicional Chromium (también se intenta diariamente)'
+        type: boolean
+        default: false
+      aceptar_reduccion:
+        description: 'Aceptar reducción masiva revisada (solo mantenimiento manual)'
+        type: boolean
+        default: false
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: iptv-paraguay
+  group: mi-iptv-unico
   cancel-in-progress: false
 jobs:
-  verificar:
+  mantener:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.site.outputs.deploy }}
     steps:
       - uses: actions/checkout@v6
-      - name: Instalar FFmpeg si falta
-        run: |
-          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
-            sudo apt-get update && sudo apt-get install -y ffmpeg
-          fi
-      - name: Respaldar señales existentes
-        run: python3 Actualizar_Individual.py guardar
-      - name: Verificar catálogo
+        with:
+          fetch-depth: 0
+      - name: Modo y protección de migración
+        id: mode
         env:
-          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ inputs.modo || 'maintain' }}
+          CONFIRM: ${{ inputs.confirmar_limpieza || false }}
+          BROWSER: ${{ inputs.probar_navegador || false }}
         run: |
-          case "$SCHEDULE" in
-            '13,33,53 * * * *') MODE=rapida ;;
-            '23,43 * * * *') MODE=profunda ;;
-            *) MODE=completa ;;
-          esac
-          python3 Verificar.py --modo "$MODE"
-      - name: Aplicar grupos fijos Xuper
-        run: python3 Grupos.py
-      - name: Integrar y verificar señales individuales
-        run: python3 Actualizar_Individual.py verificar
-      - name: Guardar cambios
+          test "$GITHUB_REF_NAME" = main
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = maintain ] && ! python3 -c 'import json,sys;sys.exit(not json.load(open("Catalogo.json")).get("active"))'; then
+            echo 'skip=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$MODE" = cleanup ]; then
+            test "$CONFIRM" = true
+            expected=$(python3 -c 'import json;print(json.load(open("Catalogo.json"))["publication_version"])')
+            actual=$(curl -fsSL --max-time 20 "https://arevalosfermin560-pixel.github.io/Mi-IPTV/version.txt?rev=$GITHUB_RUN_ID")
+            test "$expected" = "$actual"
+          fi
+          if [ "$MODE" = activate ] || [ "$MODE" = cleanup ]; then
+            backup="respaldo-mi-iptv-${GITHUB_RUN_ID}"
+            git push origin "HEAD:refs/heads/$backup"
+            echo "Respaldo: $backup" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "$MODE" = activate ] || [ "$MODE" = maintain ]; then
+            if [ "$BROWSER" = true ] || python3 -c 'import json,time,sys;sys.exit(not(time.time()-json.load(open("Catalogo.json")).get("last_browser",0)>=86400))'; then
+              echo 'browser=true' >> "$GITHUB_OUTPUT"
+            fi
+          fi
+      - name: Instalar herramientas multimedia
+        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'maintain')
+        run: |
+          if ! command -v ffmpeg || ! command -v ffprobe || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          fi
+      - name: Preparar Chromium (opcional)
+        id: browser
+        if: steps.mode.outputs.browser == 'true'
+        continue-on-error: true
+        run: |
+          python3 -m venv /tmp/miiptv-venv
+          /tmp/miiptv-venv/bin/pip install playwright
+          /tmp/miiptv-venv/bin/python -m playwright install chromium --with-deps
+          npm install --prefix /tmp/miiptv-browser hls.js@1
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - name: Ejecutar mantenimiento
+        if: steps.mode.outputs.skip != 'true'
+        env:
+          MODE: ${{ steps.mode.outputs.mode }}
+          CONFIRM: ${{ inputs.confirmar_limpieza || false }}
+          MASS: ${{ inputs.aceptar_reduccion || false }}
+          BROWSER_READY: ${{ steps.browser.outputs.ready || 'false' }}
+        run: |
+          set -o pipefail
+          args=()
+          py=python3
+          if [ "$MODE" = cleanup ] && [ "$CONFIRM" = true ]; then args+=(--confirm-cleanup); fi
+          if [ "$MASS" = true ]; then args+=(--allow-mass-drop); fi
+          if [ "$BROWSER_READY" = true ]; then py=/tmp/miiptv-venv/bin/python; args+=(--browser); fi
+          "$py" Actualizar.py "$MODE" "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar vista previa sin publicar
+        if: steps.mode.outputs.mode == 'preview'
+        uses: actions/upload-artifact@v6
+        with:
+          name: Vista-previa-Mi-IPTV
+          path: _preview/
+          retention-days: 7
+      - name: Guardar catálogo e historial
+        if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.mode != 'preview'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for f in Paraguay.m3u Canales.json Estado.json Estado.csv Historial.csv Candidatos.json Internacional.json Registro_Senales.json; do
-            if [ -f "$f" ]; then git add -- "$f"; fi
-          done
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'IPTV: actualizar estados y señales'
-          git push
+          git add Catalogo.json Paraguay.m3u
+          if [ -f Historial.csv ]; then git add Historial.csv; fi
+          git add -u
+          if ! git diff --cached --quiet; then
+            git commit -m 'Mi-IPTV: mantenimiento de catálogo'
+            git push origin HEAD:main
+          fi
+      - name: Comparar versión pública y preparar sitio
+        id: site
+        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'maintain')
+        run: |
+          expected=$(python3 -c 'import json;print(json.load(open("Catalogo.json"))["publication_version"])')
+          base='https://arevalosfermin560-pixel.github.io/Mi-IPTV'
+          if actual=$(curl -fsSL --max-time 20 "$base/version.txt?rev=$GITHUB_RUN_ID") && [ "$actual" = "$expected" ] && curl -fsSL --max-time 20 "$base/Paraguay.m3u?rev=$GITHUB_RUN_ID" -o /tmp/miiptv-publicado.m3u && cmp -s Paraguay.m3u /tmp/miiptv-publicado.m3u; then
+            echo 'deploy=false' >> "$GITHUB_OUTPUT"
+            echo 'Publicación al día.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 Actualizar.py site
+          echo 'deploy=true' >> "$GITHUB_OUTPUT"
+      - name: Preparar artefacto Pages
+        if: steps.site.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  publicar:
+    needs: mantener
+    if: needs.mantener.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
