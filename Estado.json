@@ -958,19 +958,19 @@
   "PY-065": {
     "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
-    "rapida": "http_404",
+    "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
-        "rapida": "http_404"
+        "rapida": "hls_master"
       }
     }
   },
@@ -1344,19 +1344,19 @@
   "PY-091": {
     "multimedia": "decodifica",
     "principal": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
-    "rapida": "http_404",
+    "rapida": "hls_master",
     "urls": {
       "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
           "resolucion": "720x480",
           "video": "mpeg2video"
         },
-        "rapida": "http_404"
+        "rapida": "hls_master"
       }
     }
   },
