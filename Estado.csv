@@ -67,7 +67,7 @@
 66,PY-036,GCV Canal 10 Guajayví,no,Offline,error_red_URLError,pendiente,,,
 67,PY-037,GEN,sin enlace,,sin_enlace,pendiente,,,
 68,PY-038,GO TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1920x1080
-69,PY-039,HEi Now,no,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+69,PY-039,HEi Now,no,Online,http_404,decodifica,h264,aac,1280x720
 70,PY-040,Integración TV,no,Offline,error_red_URLError,pendiente,,,
 71,PY-041,Invasiva TV,sin fallo reportado,Online,hls_master,sin_audio_video_confirmado,,,
 72,PY-042,KOA TV,no,Offline,error_red_URLError,pendiente,,,
@@ -75,7 +75,7 @@
 74,PY-044,LIM TV,no,Offline,http_404,pendiente,,,
 75,PY-138,Limpio Digital TV,sin enlace,,sin_enlace,pendiente,,,
 76,PY-145,Local TV,sin enlace,,sin_enlace,pendiente,,,
-77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,640x360
+77,PY-045,Los Ángeles TV Radio,sin fallo reportado,Online,hls_media,decodifica,h264,aac,0x0
 78,PY-139,Luque Puroite Radio TV,sin enlace,,sin_enlace,pendiente,,,
 79,PY-046,Magazine Global,sin enlace,,sin_enlace,pendiente,,,
 80,PY-047,Más TV Encarnación,no,Timed out,error_red_URLError,pendiente,,,
@@ -98,7 +98,7 @@
 97,PY-059,Oasis TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 98,PY-148,Obedira TV,no,Timed out,error_red_URLError,pendiente,,,
 99,PY-060,Occidental TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1092x614
-100,PY-061,Oviedo TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
+100,PY-061,Oviedo TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 101,PY-149,Panambi Vera TV,no,Offline,http_404,decodifica,h264,aac,1280x720
 102,PY-062,Paraguay TV,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
 103,PY-063,Paraná Medios,sin enlace,,sin_enlace,pendiente,,,
@@ -150,6 +150,6 @@
 149,PY-103,UniRadio TV,sin fallo reportado,Online,hls_media,decodifica,h264,aac,1280x720
 150,PY-104,Vamo al Aire TV,sin enlace,,sin_enlace,pendiente,,,
 151,PY-105,Venus Media,sin fallo reportado,Online,hls_master,decodifica,h264,aac,1920x1080
-152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,error_red_TimeoutError,decodifica,h264,aac,1280x720
+152,PY-106,Villa Elisa Radio TV,sin fallo reportado,Online,http_404,decodifica,h264,aac,1280x720
 153,PY-107,Visión Villarrica,no,Offline,error_red_URLError,pendiente,,,
 154,PY-108,Xpress TV,sin enlace,,sin_enlace,pendiente,,,
