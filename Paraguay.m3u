@@ -150,9 +150,9 @@ https://arevalosfermin560-pixel.github.io/Mi-IPTV/sin_senal/b5cf2f579e677838.mp4
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-092" tvg-name="Telefuturo" tvg-chno="97",097 - Telefuturo
 https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-094" tvg-name="Trece" tvg-chno="100",100 - Trece
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
-#EXTINF:-1 group-title="Paraguay" tvg-id="PY-094" tvg-name="Trece" tvg-chno="103",103 - Trece (alternativa 103)
 https://tv.mitvparaguay.com/hls?id=trece&type=hls
+#EXTINF:-1 group-title="Paraguay" tvg-id="PY-094" tvg-name="Trece" tvg-chno="2387",2387 - Trece (alternativa 2387)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-095" tvg-name="Tropicalia 93.9 FM" tvg-chno="104",104 - Tropicalia 93.9 FM
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-096" tvg-name="TV Aire" tvg-chno="105",105 - TV Aire
@@ -2119,6 +2119,8 @@ https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
 https://edge.enhdtv.com/vostv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-d586d9eb2b4df8f5" tvg-name="Amazon Sat" tvg-chno="1464",1464 - Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jl39ula.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-4ed579e01de367f4" tvg-name="Araruna TV" tvg-chno="1465",1465 - Araruna TV
+https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-f6b7871c368ba9b8" tvg-name="Canal 25 Jundiai" tvg-chno="1466",1466 - Canal 25 Jundiai
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-f7333c8f6379eca0" tvg-name="Canal Educacao" tvg-chno="1467",1467 - Canal Educacao
