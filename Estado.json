@@ -83,7 +83,7 @@
       "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -163,7 +163,7 @@
     "rapida": "hls_master",
     "urls": {
       "https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8": {
-        "exitos_multimedia": 1,
+        "exitos_multimedia": 2,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -392,19 +392,19 @@
   "PY-026": {
     "multimedia": "decodifica",
     "principal": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-    "rapida": "http_404",
+    "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 3,
+        "fallos_rapidos": 0,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "http_404"
+        "rapida": "hls_media"
       }
     }
   },
@@ -511,7 +511,7 @@
     "rapida": "hls_master",
     "urls": {
       "http://159.203.148.226/live/farra.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -572,7 +572,7 @@
   "PY-039": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -584,7 +584,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -913,7 +913,7 @@
       "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 2,
+        "fallos_rapidos": 3,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
@@ -963,7 +963,7 @@
       "http://45.170.130.224:8000/play/a032/index.m3u8?hls": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
@@ -1349,7 +1349,7 @@
       "http://45.170.130.224:8000/play/a036/index.m3u8?hls": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "mp2",
           "estado": "decodifica",
@@ -1429,7 +1429,7 @@
     "rapida": "hls_media",
     "urls": {
       "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8": {
-        "exitos_multimedia": 0,
+        "exitos_multimedia": 1,
         "fallos_multimedia": 0,
         "fallos_rapidos": 0,
         "multimedia": {
@@ -1598,7 +1598,7 @@
   "PY-106": {
     "multimedia": "decodifica",
     "principal": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "rapida": "error_red_TimeoutError",
+    "rapida": "http_404",
     "urls": {
       "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion": {
         "exitos_multimedia": 0,
@@ -1610,7 +1610,7 @@
           "resolucion": "1280x720",
           "video": "h264"
         },
-        "rapida": "error_red_TimeoutError"
+        "rapida": "http_404"
       }
     }
   },
@@ -1648,7 +1648,7 @@
       "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8": {
         "exitos_multimedia": 0,
         "fallos_multimedia": 0,
-        "fallos_rapidos": 1,
+        "fallos_rapidos": 2,
         "multimedia": {
           "audio": "aac",
           "estado": "decodifica",
