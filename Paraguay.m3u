@@ -485,6 +485,8 @@ http://181.78.8.199:8000/play/a0d2/index.m3u8
 http://181.78.8.199:8000/play/a0as/index.m3u8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-1e89b2b37b554285" tvg-name="Canal del Congreso" tvg-chno="203",203 - Canal del Congreso
 http://181.78.79.131:8000/play/a0se
+#EXTINF:-1 tvg-logo="https://i.imgur.com/edaAexc.png" tvg-country="CO" group-title="Desde Internet" tvg-id="INT-b6a8801f54c4ef30" tvg-name="Canal Nets" tvg-chno="204",204 - Canal Nets
+https://video.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-edbd2cb9e0b90b7a" tvg-name="Canal TUVES" tvg-chno="206",206 - Canal TUVES
 http://181.78.79.131:8000/play/a0q8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-66f1831740d612fa" tvg-name="CANALESTRELLAS" tvg-chno="209",209 - CANALESTRELLAS
@@ -2533,6 +2535,8 @@ https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
 https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pu0BSB7.png" tvg-country="PE" group-title="Perú" tvg-id="INT-0d9831c3d636c97e" tvg-name="Exitosa TV" tvg-chno="1704",1704 - Exitosa TV
 https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iH2Lx6E.png" tvg-country="PE" group-title="Perú" tvg-id="INT-c6331b170d82ed9d" tvg-name="Genios TV" tvg-chno="1705",1705 - Genios TV
+https://sc3.wasidata.com/Genios2_1902/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yuEou9C.png" tvg-country="PE" group-title="Perú" tvg-id="INT-601b7d079b5c9081" tvg-name="Global TV" tvg-chno="1706",1706 - Global TV
 https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" group-title="Perú" tvg-id="INT-d1b2cca44f9e71b0" tvg-name="Huacho Peru TV" tvg-chno="1707",1707 - Huacho Peru TV
@@ -2571,6 +2575,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/pbo_abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KnJAqbd.png" tvg-country="PE" group-title="Perú" tvg-id="INT-651ad48f319b4ce8" tvg-name="PiuraTV" tvg-chno="1725",1725 - PiuraTV
 https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EoLhvBN.png" tvg-country="PE" group-title="Perú" tvg-id="INT-c108d5bed286d838" tvg-name="Planea TV" tvg-chno="1726",1726 - Planea TV
+https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6bi7fGB.jpeg" tvg-country="PE" group-title="Perú" tvg-id="INT-06958f9cfacdd8f6" tvg-name="Qollasuyo TV" tvg-chno="1727",1727 - Qollasuyo TV
 https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iHaFLHX.png" tvg-country="PE" group-title="Perú" tvg-id="INT-1703aa8996e2aca5" tvg-name="RadioTV Oriente" tvg-chno="1728",1728 - RadioTV Oriente
