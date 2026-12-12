@@ -2249,10 +2249,10 @@ https://v2.tustreaming.cl/catvlive/index.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PGSixH5.png" tvg-country="CL" group-title="Chile" tvg-id="INT-08b6c25e32fbe250" tvg-name="Canal 1 Nuble" tvg-chno="1524",1524 - Canal 1 Nuble
 https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
-https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="3531",3531 - Canal 13 (alternativa 3531)
+#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
 http://181.78.79.131:8000/play/a0n4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1526",1526 - Canal 13 (alternativa 1526)
+https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b203437c2d2e4c17" tvg-name="Canal 2 Quellon" tvg-chno="1530",1530 - Canal 2 Quellon
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" tvg-country="CL" group-title="Chile" tvg-id="INT-999bacc718b436a3" tvg-name="Canal 30 Loncomilla" tvg-chno="1532",1532 - Canal 30 Loncomilla
