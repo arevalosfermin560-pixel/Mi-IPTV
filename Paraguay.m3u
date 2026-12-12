@@ -483,6 +483,8 @@ http://181.78.8.199:8000/play/a0as/index.m3u8
 http://181.78.79.131:8000/play/a0se
 #EXTINF:-1 tvg-logo="https://i.imgur.com/edaAexc.png" tvg-country="CO" group-title="Desde Internet" tvg-id="INT-b6a8801f54c4ef30" tvg-name="Canal Nets" tvg-chno="204",204 - Canal Nets
 https://video.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 tvg-country="AR" group-title="Desde Internet" tvg-id="INT-48dcef04a3ca9310" tvg-name="Canal Pulpo TV" tvg-chno="205",205 - Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-edbd2cb9e0b90b7a" tvg-name="Canal TUVES" tvg-chno="206",206 - Canal TUVES
 http://181.78.79.131:8000/play/a0q8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-66f1831740d612fa" tvg-name="CANALESTRELLAS" tvg-chno="209",209 - CANALESTRELLAS
@@ -649,8 +651,6 @@ https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="Cine y series" tvg-id="INT-42e7f72f10b30bdb" tvg-name="Bhojpuri Cinema" tvg-chno="343",343 - Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="Cine y series" tvg-id="INT-42e7f72f10b30bdb" tvg-name="Bhojpuri Cinema" tvg-chno="2604",2604 - Bhojpuri Cinema (alternativa 2604)
-https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png" tvg-country="IN" group-title="Cine y series" tvg-id="INT-6f0f819f121c5b60" tvg-name="Bollygold" tvg-chno="345",345 - Bollygold
 https://jmp2.uk/stvp-IN4000600Q
 #EXTINF:-1 tvg-logo="https://bomcine.com/img/ico/logo-bom-negro.svg" tvg-country="ES" group-title="Cine y series" tvg-id="INT-58477fcc7a9ddc88" tvg-name="Bom Cine" tvg-chno="346",346 - Bom Cine
@@ -977,8 +977,6 @@ https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR" group-title="Deportes" tvg-id="INT-7f5d930c9f41e530" tvg-name="Eurosport 1 (Italy)" tvg-chno="726",726 - Eurosport 1 (Italy)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR" group-title="Deportes" tvg-id="INT-4490c43a45b43542" tvg-name="Eurosport 1 (Russia)" tvg-chno="727",727 - Eurosport 1 (Russia)
-https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR" group-title="Deportes" tvg-id="INT-ed7e21ac01297572" tvg-name="Eurosport 1 (Turkiye)" tvg-chno="728",728 - Eurosport 1 (Turkiye)
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-country="FR" group-title="Deportes" tvg-id="INT-e95f75fbdce521e7" tvg-name="Eurosport 1 (UK)" tvg-chno="729",729 - Eurosport 1 (UK)
@@ -1135,8 +1133,6 @@ https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 #EXTINF:-1 tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" tvg-country="US" group-title="Deportes" tvg-id="INT-ae22485283401ce4" tvg-name="TVS Bowling Network" tvg-chno="827",827 - TVS Bowling Network
 https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" tvg-country="AR" group-title="Deportes" tvg-id="INT-46d28329b450d7ce" tvg-name="TyC Sports" tvg-chno="829",829 - TyC Sports
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LmkNt3v.png" tvg-country="US" group-title="Deportes" tvg-id="INT-df982fb1efc943e7" tvg-name="Unbeaten" tvg-chno="840",840 - Unbeaten
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5WNBFmp.png" tvg-country="PR" group-title="Deportes" tvg-id="INT-bf94628ca0b45efe" tvg-name="WAPA-TV 4.2" tvg-chno="905",905 - WAPA-TV 4.2
@@ -1357,14 +1353,10 @@ https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK" group-title="Infantil" tvg-id="INT-8c9c9608cc264eb4" tvg-name="Cartoonito CEE (Romania)" tvg-chno="1039",1039 - Cartoonito CEE (Romania)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="DE" group-title="Infantil" tvg-id="INT-4fef667dee02ca36" tvg-name="Disney Channel" tvg-chno="1043",1043 - Disney Channel
-https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="US" group-title="Infantil" tvg-id="INT-6b6e016fb1527d94" tvg-name="Disney Junior" tvg-chno="1046",1046 - Disney Junior
 https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217" tvg-country="DE" group-title="Infantil" tvg-id="INT-eebbe5e836a28087" tvg-name="Disney TV" tvg-chno="1047",1047 - Disney TV
 https://wer.hopslan.com/disneyX/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/gXsddRK.png" tvg-country="BD" group-title="Infantil" tvg-id="INT-41445ba9739100a2" tvg-name="Duronto TV" tvg-chno="1049",1049 - Duronto TV
-https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
 #EXTINF:-1 tvg-country="KR" group-title="Infantil" tvg-id="INT-865c711091590004" tvg-name="EBS Kids" tvg-chno="1050",1050 - EBS Kids
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/211465.png" tvg-country="MX" group-title="Infantil" tvg-id="INT-0ed71300af4180af" tvg-name="El Chavo TV" tvg-chno="1051",1051 - El Chavo TV
@@ -1599,8 +1591,6 @@ https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SjTdhvJ.png" tvg-country="CA" group-title="Noticias" tvg-id="INT-66d19196a430ce56" tvg-name="CBC News Network" tvg-chno="1176",1176 - CBC News Network
 https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jy3UfCe.png" tvg-country="US" group-title="Noticias" tvg-id="INT-3e58b9ff674b35cd" tvg-name="CBS News Baltimore" tvg-chno="1177",1177 - CBS News Baltimore
-https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DExbVa9.png" tvg-country="US" group-title="Noticias" tvg-id="INT-853452d892203308" tvg-name="CBS News Miami" tvg-chno="1178",1178 - CBS News Miami
 https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0e1kSGX.png" tvg-country="US" group-title="Noticias" tvg-id="INT-ac4536e2643e5082" tvg-name="CBS News Sacramento" tvg-chno="1179",1179 - CBS News Sacramento
@@ -1647,8 +1637,6 @@ https://mumt04.tangotv.in/m18aqlK4CVRNEWS/index.m3u8
 https://d5channel.akamaized.net/D5Channel/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I5zT1DG.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-c2c40e78ec69e888" tvg-name="DD Mizoram" tvg-chno="1203",1203 - DD Mizoram
 https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/France_24_logo.svg" group-title="Noticias" tvg-id="INT-47443bac1b7a0cab" tvg-name="France 24 English" tvg-chno="1205",1205 - France 24 English
-https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ymk6j5o.png" tvg-country="CL" group-title="Música" tvg-id="INT-87f2e1c5ce55da5d" tvg-name="13 Festival" tvg-chno="1207",1207 - 13 Festival
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gNWg9tl.png" tvg-country="US" group-title="Música" tvg-id="INT-f1d643da750de033" tvg-name="30A Music" tvg-chno="1208",1208 - 30A Music
@@ -1692,9 +1680,9 @@ https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g1BFoSs.png" tvg-country="AR" group-title="Música" tvg-id="INT-f9035aa081df4eb2" tvg-name="Azahares Radiovisual Multimedia" tvg-chno="1229",1229 - Azahares Radiovisual Multimedia
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxkkWH5.png" tvg-country="IN" group-title="Música" tvg-id="INT-3d3d5d1401d70360" tvg-name="Balle Balle" tvg-chno="1230",1230 - Balle Balle
-https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oxkkWH5.png" tvg-country="IN" group-title="Música" tvg-id="INT-3d3d5d1401d70360" tvg-name="Balle Balle" tvg-chno="1231",1231 - Balle Balle (alternativa 1231)
 https://mcncdndigital.com/balleballetv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oxkkWH5.png" tvg-country="IN" group-title="Música" tvg-id="INT-3d3d5d1401d70360" tvg-name="Balle Balle" tvg-chno="3242",3242 - Balle Balle (alternativa 3242)
+https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Música" tvg-id="INT-179921d6f95fa257" tvg-name="BANDAMAX" tvg-chno="1232",1232 - BANDAMAX
 http://181.78.8.199:8000/play/a0g9/index.m3u8
 #EXTINF:-1 tvg-country="NL" group-title="Música" tvg-id="INT-9f5c0d9ee9c66e5a" tvg-name="BEATTV" tvg-chno="1233",1233 - BEATTV
@@ -1991,8 +1979,6 @@ https://cdnbarinas.tvzamora.com/space/index.m3u8
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-b4da2a9ecfa8165b" tvg-name="Telefe" tvg-chno="1419",1419 - Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Telefe_Tucum%C3%A1n_%282018%29.png/960px-Telefe_Tucum%C3%A1n_%282018%29.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-4e8048c40f2ec490" tvg-name="Telefe Tucuman" tvg-chno="1420",1420 - Telefe Tucuman
-https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-328332da18f1fd1c" tvg-name="Telemax" tvg-chno="1421",1421 - Telemax
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qcVSZvo.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-7e2032b32bee5816" tvg-name="Telpin TV Canal 2 HD" tvg-chno="1422",1422 - Telpin TV Canal 2 HD
@@ -2175,8 +2161,6 @@ https://www.latinasat.com.br/hls/live/stream/index.m3u8
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XIQr0fs.png" tvg-country="CL" group-title="Chile" tvg-id="INT-08bee6a41b5e5284" tvg-name="Antofagasta TV" tvg-chno="1519",1519 - Antofagasta TV
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DmdBf9S.png" tvg-country="CL" group-title="Chile" tvg-id="INT-3e33dc82ef13f279" tvg-name="Aysen TV" tvg-chno="1520",1520 - Aysen TV
-https://v1.tustreaming.cl/aysentv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KL6pgaL.png" tvg-country="CL" group-title="Chile" tvg-id="INT-9a5cb333d5c1e6b6" tvg-name="Campo Abierto TV" tvg-chno="1522",1522 - Campo Abierto TV
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" tvg-country="CL" group-title="Chile" tvg-id="INT-5495bfc5143300ad" tvg-name="CampusTV" tvg-chno="1523",1523 - CampusTV
@@ -2687,8 +2671,6 @@ https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3
 https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uX1S3kt.png" tvg-country="MX" group-title="México" tvg-id="INT-ec0dd82e5a51dc02" tvg-name="TVP Mazatlan" tvg-chno="1815",1815 - TVP Mazatlan
 https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uX1S3kt.png" tvg-country="MX" group-title="México" tvg-id="INT-48a7f5836293f00b" tvg-name="TVP Obregon" tvg-chno="1816",1816 - TVP Obregon
-https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/brCSiGh.png" tvg-country="MX" group-title="México" tvg-id="INT-f2394cf103deb193" tvg-name="UAA TV" tvg-chno="1817",1817 - UAA TV
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" tvg-country="MX" group-title="México" tvg-id="INT-12f5c5f5155d978b" tvg-name="Ultra TV Puebla" tvg-chno="1818",1818 - Ultra TV Puebla
@@ -3191,8 +3173,6 @@ https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-8169b44bdf66f649" tvg-name="Antena 7" tvg-chno="2116",2116 - Antena 7
 https://hls.tvabierta.net/hls/007.m3u8
-#EXTINF:-1 tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-42228de48f3e9627" tvg-name="Bani Vision" tvg-chno="2117",2117 - Bani Vision
-https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-b1f94eeb254ce185" tvg-name="Camu TV" tvg-chno="2118",2118 - Camu TV
 https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k8jxt12.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-10f7cb4d20374b9d" tvg-name="Cana TV Digital" tvg-chno="2119",2119 - Cana TV Digital
