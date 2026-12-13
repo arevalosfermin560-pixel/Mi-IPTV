@@ -621,8 +621,6 @@ http://181.78.8.199:8000/play/a0am/index.m3u8
 http://181.78.79.131:8000/play/a0q0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NwOQUDp.png" tvg-country="IN" group-title="Cine y series" tvg-id="INT-8baf917cd8ce7971" tvg-name="B4U Bhojpuri" tvg-chno="339",339 - B4U Bhojpuri
 https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540" tvg-country="IN" group-title="Cine y series" tvg-id="INT-f908c6271dc973d8" tvg-name="B4U Movies" tvg-chno="342",342 - B4U Movies
-https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="Cine y series" tvg-id="INT-42e7f72f10b30bdb" tvg-name="Bhojpuri Cinema" tvg-chno="343",343 - Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png" tvg-country="IN" group-title="Cine y series" tvg-id="INT-6f0f819f121c5b60" tvg-name="Bollygold" tvg-chno="345",345 - Bollygold
@@ -713,8 +711,6 @@ https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8
 https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BXgfOzW.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-3429063d5571aed6" tvg-name="Judge Faith" tvg-chno="411",411 - Judge Faith
 https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/S4r98AB.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-f9a54e95f45a8ade" tvg-name="Judge Nosey" tvg-chno="412",412 - Judge Nosey
-https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="Cine y series" tvg-id="INT-5ad4d03ac95713d1" tvg-name="Kairali We" tvg-chno="413",413 - Kairali We
 https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4Pn0ADQ.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-494cfd84935504ff" tvg-name="KidsFlix" tvg-chno="414",414 - KidsFlix
@@ -1813,6 +1809,8 @@ https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-c627ef437b457a5e" tvg-name="Litus TV" tvg-chno="1409",1409 - Litus TV
 https://edge.enhdtv.com/litustv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-049e31a3e3486dc8" tvg-name="NET TV" tvg-chno="1410",1410 - NET TV
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/15gMDG0.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-2e26d790a232a1c1" tvg-name="PowerHD" tvg-chno="1411",1411 - PowerHD
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXBLozl.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-c3c50ae9472f8797" tvg-name="Radio TV Neuquen" tvg-chno="1412",1412 - Radio TV Neuquen
@@ -1887,6 +1885,8 @@ https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
 https://edge.enhdtv.com/sigloxxi/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8GzjELt.jpeg" tvg-country="BO" group-title="Bolivia" tvg-id="INT-4f9de1d171d30316" tvg-name="SPC Canal 15" tvg-chno="1452",1452 - SPC Canal 15
 https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/noN0Yhe.png" tvg-country="BO" group-title="Bolivia" tvg-id="INT-0704784d8036376a" tvg-name="Sucremanta TV" tvg-chno="1453",1453 - Sucremanta TV
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JkCywl5.png" tvg-country="BO" group-title="Bolivia" tvg-id="INT-56685eca12dc5aca" tvg-name="TDT Multimedia" tvg-chno="1454",1454 - TDT Multimedia
 https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/p7tt72X.png" tvg-country="BO" group-title="Bolivia" tvg-id="INT-cbcc64e09f1777cd" tvg-name="TELE 6" tvg-chno="1455",1455 - TELE 6
@@ -1953,8 +1953,6 @@ https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rsfnv4Z.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-aa1e57b1a0917ef3" tvg-name="TV Aldeia" tvg-chno="1489",1489 - TV Aldeia
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eqmOhtP.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-fcdafb7c29bc4958" tvg-name="TV Alianca Catarinense" tvg-chno="1490",1490 - TV Alianca Catarinense
-https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-country="BR" group-title="Brasil" tvg-id="INT-458691fc4ef2998a" tvg-name="TV Alternativa" tvg-chno="1491",1491 - TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTINF:-1 tvg-country="BR" group-title="Brasil" tvg-id="INT-5a2f6014c6b0499e" tvg-name="TV Brasil" tvg-chno="1493",1493 - TV Brasil
