@@ -2103,8 +2103,6 @@ https://v2.tustreaming.cl/tevex/index.m3u8
 https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oYFto0V.png" tvg-country="CL" group-title="Chile" tvg-id="INT-dddf7d20f0f4808d" tvg-name="TV Chile" tvg-chno="1598",1598 - TV Chile
 https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tpI0WQH.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b3129591227c35a6" tvg-name="TV UCT" tvg-chno="1599",1599 - TV UCT
-https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" tvg-country="CL" group-title="Chile" tvg-id="INT-0fc39c9edb9b75f0" tvg-name="TVN" tvg-chno="1601",1601 - TVN
 https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PCVWtHd.png" tvg-country="CL" group-title="Chile" tvg-id="INT-588e195aae60251e" tvg-name="TVO San Vicente" tvg-chno="1603",1603 - TVO San Vicente
@@ -2445,6 +2443,8 @@ https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dbJKErB.png" tvg-country="MX" group-title="México" tvg-id="INT-449f9a81ef5da124" tvg-name="SICOM Television (XHPBZC-TDT)" tvg-chno="1799",1799 - SICOM Television (XHPBZC-TDT)
 https://5d0d1d7a6be9e.streamlock.net/sicom/canal2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/123P7dV.png" tvg-country="MX" group-title="México" tvg-id="INT-ac906299e63b9611" tvg-name="SIPSE TV 8.1" tvg-chno="1800",1800 - SIPSE TV 8.1
+https://webprod.sipse.com.mx:8080/show/merida.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uiTgClU.png" tvg-country="MX" group-title="México" tvg-id="INT-72f194b2aa0b84ee" tvg-name="SIPSE TVCUN 8.1" tvg-chno="1801",1801 - SIPSE TVCUN 8.1
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XkpDSmO.png" tvg-country="MX" group-title="México" tvg-id="INT-86ae153dee0d086f" tvg-name="Tele Yucatan" tvg-chno="1802",1802 - Tele Yucatan
@@ -2661,8 +2661,6 @@ https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2ChoSsi.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-0f201f0d1d29a4b2" tvg-name="City of Fort Pierce" tvg-chno="1932",1932 - City of Fort Pierce
 https://edge-f.swagit.com/live/fortpiercefl/live-1-a/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/G6h8efT.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-ab5145eb42d45216" tvg-name="City TV Carlsbad" tvg-chno="1933",1933 - City TV Carlsbad
-https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L0vaDea.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-6c503123a2c854d3" tvg-name="City TV Channel 3/41" tvg-chno="1934",1934 - City TV Channel 3/41
 https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/e1shzv9.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-7a9a7c125b58d1f5" tvg-name="CityTV Lakewood" tvg-chno="1935",1935 - CityTV Lakewood
