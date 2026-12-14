@@ -592,9 +592,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IN" group-title="Cine y series" tvg-id="INT-60b1249cd8d4ad23" tvg-name="Alankar TV" tvg-chno="319",319 - Alankar TV
 https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hbJAs8h.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-4a2e9128fb404f72" tvg-name="All Reality by WE tv" tvg-chno="320",320 - All Reality by WE tv
-https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hbJAs8h.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-4a2e9128fb404f72" tvg-name="All Reality by WE tv" tvg-chno="321",321 - All Reality by WE tv (alternativa 321)
 https://jmp2.uk/plu-5e82530945600e0007ca076c.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hbJAs8h.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-4a2e9128fb404f72" tvg-name="All Reality by WE tv" tvg-chno="2585",2585 - All Reality by WE tv (alternativa 2585)
+https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj" tvg-country="IN" group-title="Cine y series" tvg-id="INT-86fd9eb609b9374e" tvg-name="All Time Movies" tvg-chno="322",322 - All Time Movies
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vfdN5Xl.png" tvg-country="US" group-title="Cine y series" tvg-id="INT-28c76ff422718c17" tvg-name="Always Funny Videos" tvg-chno="323",323 - Always Funny Videos
@@ -1171,8 +1171,6 @@ https://cdn.pishow.tv/ott/live/14/master.m3u8
 https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hxuJXll.png" tvg-country="FR" group-title="Cultura" tvg-id="INT-a96ffffe911a92ba" tvg-name="Histoire TV" tvg-chno="984",984 - Histoire TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="US" group-title="Cultura" tvg-id="INT-4bb3ae51c03e08dc" tvg-name="History Asia" tvg-chno="986",986 - History Asia
-https://freem3u.xyz/api/live/play.m3u8?vid=9856
 #EXTINF:-1 group-title="Cultura" tvg-id="INT-00fc2137189487bc" tvg-name="History Channel" tvg-chno="987",987 - History Channel
 http://181.78.79.131:8000/play/a0st
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dRsacao.png" tvg-country="US" group-title="Cultura" tvg-id="INT-6198e9f7da480e2d" tvg-name="Hmong Star TV" tvg-chno="989",989 - Hmong Star TV
@@ -2463,6 +2461,8 @@ https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3
 https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uX1S3kt.png" tvg-country="MX" group-title="México" tvg-id="INT-ec0dd82e5a51dc02" tvg-name="TVP Mazatlan" tvg-chno="1815",1815 - TVP Mazatlan
 https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uX1S3kt.png" tvg-country="MX" group-title="México" tvg-id="INT-48a7f5836293f00b" tvg-name="TVP Obregon" tvg-chno="1816",1816 - TVP Obregon
+https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/brCSiGh.png" tvg-country="MX" group-title="México" tvg-id="INT-f2394cf103deb193" tvg-name="UAA TV" tvg-chno="1817",1817 - UAA TV
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" tvg-country="MX" group-title="México" tvg-id="INT-12f5c5f5155d978b" tvg-name="Ultra TV Puebla" tvg-chno="1818",1818 - Ultra TV Puebla
@@ -2891,6 +2891,8 @@ https://stream.haislin.com/ahoratv/index.m3u8
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KWvVLhc.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-2be0afa3dfa25b20" tvg-name="Altanto TV" tvg-chno="2115",2115 - Altanto TV
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-42228de48f3e9627" tvg-name="Bani Vision" tvg-chno="2117",2117 - Bani Vision
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-b1f94eeb254ce185" tvg-name="Camu TV" tvg-chno="2118",2118 - Camu TV
 https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k8jxt12.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-10f7cb4d20374b9d" tvg-name="Cana TV Digital" tvg-chno="2119",2119 - Cana TV Digital
