@@ -1997,10 +1997,10 @@ https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" tvg-country="CL" group-title="Chile" tvg-id="INT-5495bfc5143300ad" tvg-name="CampusTV" tvg-chno="1523",1523 - CampusTV
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
-https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="3531",3531 - Canal 13 (alternativa 3531)
+#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
 http://181.78.79.131:8000/play/a0n4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1526",1526 - Canal 13 (alternativa 1526)
+https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b203437c2d2e4c17" tvg-name="Canal 2 Quellon" tvg-chno="1530",1530 - Canal 2 Quellon
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" tvg-country="CL" group-title="Chile" tvg-id="INT-999bacc718b436a3" tvg-name="Canal 30 Loncomilla" tvg-chno="1532",1532 - Canal 30 Loncomilla
@@ -2211,8 +2211,6 @@ https://tv3ecuador.site/hls/stream/index.m3u8
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HWHeqWY.png" tvg-country="EC" group-title="Ecuador" tvg-id="INT-e5b5700c37b31dfd" tvg-name="Sono Onda TV" tvg-chno="1676",1676 - Sono Onda TV
 https://live.obslivestream.com/sonoondatv/index.m3u8
-#EXTINF:-1 tvg-country="EC" group-title="Ecuador" tvg-id="INT-d7778294db517c5c" tvg-name="TV Legislativa" tvg-chno="1678",1678 - TV Legislativa
-https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F4NZM3s.jpeg" tvg-country="PE" group-title="Perú" tvg-id="INT-3277aaf2d80c979c" tvg-name="36 TV Huacho" tvg-chno="1679",1679 - 36 TV Huacho
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tqMDscD.png" tvg-country="PE" group-title="Perú" tvg-id="INT-02aa5492848d1756" tvg-name="ABTelevision" tvg-chno="1681",1681 - ABTelevision
