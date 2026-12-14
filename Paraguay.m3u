@@ -1807,8 +1807,6 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvomix.com/Logos/Kpopmix.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-9b78580f935cd987" tvg-name="Kpop Mix" tvg-chno="1408",1408 - Kpop Mix
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-c627ef437b457a5e" tvg-name="Litus TV" tvg-chno="1409",1409 - Litus TV
-https://edge.enhdtv.com/litustv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-049e31a3e3486dc8" tvg-name="NET TV" tvg-chno="1410",1410 - NET TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/15gMDG0.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-2e26d790a232a1c1" tvg-name="PowerHD" tvg-chno="1411",1411 - PowerHD
@@ -1999,10 +1997,10 @@ https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" tvg-country="CL" group-title="Chile" tvg-id="INT-5495bfc5143300ad" tvg-name="CampusTV" tvg-chno="1523",1523 - CampusTV
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
-http://181.78.79.131:8000/play/a0n4
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1526",1526 - Canal 13 (alternativa 1526)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
 https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
+#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="3531",3531 - Canal 13 (alternativa 3531)
+http://181.78.79.131:8000/play/a0n4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b203437c2d2e4c17" tvg-name="Canal 2 Quellon" tvg-chno="1530",1530 - Canal 2 Quellon
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" tvg-country="CL" group-title="Chile" tvg-id="INT-999bacc718b436a3" tvg-name="Canal 30 Loncomilla" tvg-chno="1532",1532 - Canal 30 Loncomilla
@@ -2331,6 +2329,8 @@ https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 #EXTINF:-1 tvg-country="PE" group-title="Perú" tvg-id="INT-59558215a93a6645" tvg-name="Trivu" tvg-chno="1741",1741 - Trivu
 https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VXvbNjT.png" tvg-country="PE" group-title="Perú" tvg-id="INT-c94d1e5e28b5b297" tvg-name="TV MAR" tvg-chno="1742",1742 - TV MAR
+https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JFBpDJ1.jpeg" tvg-country="PE" group-title="Perú" tvg-id="INT-20708eed5a1cc99f" tvg-name="TV MAX" tvg-chno="1743",1743 - TV MAX
 https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6io0IrX.png" tvg-country="PE" group-title="Perú" tvg-id="INT-5e376e648d5933f4" tvg-name="TV Peru" tvg-chno="1744",1744 - TV Peru
