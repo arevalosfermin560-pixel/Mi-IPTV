@@ -2041,6 +2041,8 @@ https://v2.tustreaming.cl/frecuencia7/index.m3u8
 https://redirector.dps.live/hls/itv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png" tvg-country="CL" group-title="Chile" tvg-id="INT-bcdfbf59b790a7bf" tvg-name="La Comarca TV" tvg-chno="1562",1562 - La Comarca TV
 https://v2.tustreaming.cl/lcomarcatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" tvg-country="CL" group-title="Chile" tvg-id="INT-6893664fd14a9d9c" tvg-name="La Metro TV" tvg-chno="1563",1563 - La Metro TV
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4cg51eE.png" tvg-country="CL" group-title="Chile" tvg-id="INT-8bf254a3d819f55f" tvg-name="Marga Marga TV" tvg-chno="1565",1565 - Marga Marga TV
 https://v1.tustreaming.cl/margamargatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" tvg-country="CL" group-title="Chile" tvg-id="INT-d173cd3ee5c3ac44" tvg-name="Mas Radio TV" tvg-chno="1566",1566 - Mas Radio TV
@@ -2137,6 +2139,8 @@ http://181.78.79.131:8000/play/a0sb
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CKnf3Ua.png" tvg-country="CO" group-title="Colombia" tvg-id="INT-763acf355f8b4778" tvg-name="CANAL INSTITUCIONAL" tvg-chno="1628",1628 - CANAL INSTITUCIONAL
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ODMa27W.jpg" tvg-country="CO" group-title="Colombia" tvg-id="INT-6180575894cba512" tvg-name="Canal Mas Television" tvg-chno="1630",1630 - Canal Mas Television
+https://video.ejeserver.com/live/teledoradahd.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-id="INT-0ee3aea178c41a59" tvg-name="Canal RCN" tvg-chno="1631",1631 - Canal RCN
 http://181.78.79.131:8000/play/a0sc
 #EXTINF:-1 group-title="Colombia" tvg-id="INT-fb8a2cb8e3ea9e44" tvg-name="CARACOL" tvg-chno="1633",1633 - CARACOL
@@ -2329,6 +2333,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 https://cdnhd3.iblups.net/hls/2ee85c7a0aff45d4b0f05552d81cadb07.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jBhfcqy.png" tvg-country="PE" group-title="Perú" tvg-id="INT-020016947b290308" tvg-name="Ucayalina de Television" tvg-chno="1746",1746 - Ucayalina de Television
 https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OcDimHX.png" tvg-country="PE" group-title="Perú" tvg-id="INT-65e6f6fc923d64a2" tvg-name="Universitaria TV" tvg-chno="1747",1747 - Universitaria TV
+https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AbZYWEQ.png" tvg-country="PE" group-title="Perú" tvg-id="INT-e6448615f6019c1d" tvg-name="Vision Sur" tvg-chno="1748",1748 - Vision Sur
 https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rB7iFUF.jpg" tvg-country="UY" group-title="Uruguay" tvg-id="INT-ccd145c085b0df75" tvg-name="Canal ALMA" tvg-chno="1749",1749 - Canal ALMA
@@ -2451,8 +2457,6 @@ https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/z9iVlMn.png" tvg-country="MX" group-title="México" tvg-id="INT-22615959091f4c54" tvg-name="TV Mar La Paz" tvg-chno="1809",1809 - TV Mar La Paz
 https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z9iVlMn.png" tvg-country="MX" group-title="México" tvg-id="INT-663eaa476af32015" tvg-name="TV Mar Los Cabos" tvg-chno="1810",1810 - TV Mar Los Cabos
-https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/z9iVlMn.png" tvg-country="MX" group-title="México" tvg-id="INT-3a958e2b38f58fe1" tvg-name="TV Mar Puerto Vallarta" tvg-chno="1811",1811 - TV Mar Puerto Vallarta
 https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ayg5kRM.png" tvg-country="MX" group-title="México" tvg-id="INT-02cbf867227922b3" tvg-name="TV UNAM" tvg-chno="1812",1812 - TV UNAM
@@ -2641,6 +2645,8 @@ https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb674
 https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-238c8982189a677a" tvg-name="CBS (WCBI-TV)" tvg-chno="1920",1920 - CBS (WCBI-TV)
 https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-60c5b3f98121ce64" tvg-name="CBS (WDEF-TV)" tvg-chno="1921",1921 - CBS (WDEF-TV)
+https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-77409da793360647" tvg-name="CBS (WTKR)" tvg-chno="1926",1926 - CBS (WTKR)
 https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n36jriB.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-edb1083cb5b1affa" tvg-name="Celebrity Scene TV" tvg-chno="1928",1928 - Celebrity Scene TV
