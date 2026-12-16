@@ -1997,10 +1997,10 @@ https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" tvg-country="CL" group-title="Chile" tvg-id="INT-5495bfc5143300ad" tvg-name="CampusTV" tvg-chno="1523",1523 - CampusTV
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
-http://181.78.79.131:8000/play/a0n4
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1526",1526 - Canal 13 (alternativa 1526)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
 https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
+#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="3531",3531 - Canal 13 (alternativa 3531)
+http://181.78.79.131:8000/play/a0n4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b203437c2d2e4c17" tvg-name="Canal 2 Quellon" tvg-chno="1530",1530 - Canal 2 Quellon
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" tvg-country="CL" group-title="Chile" tvg-id="INT-999bacc718b436a3" tvg-name="Canal 30 Loncomilla" tvg-chno="1532",1532 - Canal 30 Loncomilla
