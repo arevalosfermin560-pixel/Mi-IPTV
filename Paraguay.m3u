@@ -90,9 +90,9 @@ https://nanduti.b-cdn.net/Source.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-054" tvg-name="Ñandutí TV" tvg-chno="2357",2357 - Ñandutí TV (alternativa 2357)
 https://nanduti.b-cdn.net/720p.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="58",058 - Next HD
-https://edge.enhdtv.com/nexthd/index.m3u8
-#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="59",059 - Next HD (alternativa 59)
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="2358",2358 - Next HD (alternativa 2358)
+https://edge.enhdtv.com/nexthd/index.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-058" tvg-name="NPY" tvg-chno="60",060 - NPY
 https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-059" tvg-name="Oasis TV" tvg-chno="62",062 - Oasis TV
@@ -375,6 +375,8 @@ https://live1.ottlive.co.in/aagaaztimes/index.m3u8
 https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9C7UsOe.png" tvg-country="FR" group-title="Desde Internet" tvg-id="INT-1e73516fcde521d7" tvg-name="AB1" tvg-chno="142",142 - AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png" tvg-country="AU" group-title="Desde Internet" tvg-id="INT-0faaeeb798600d45" tvg-name="ABC TV Plus" tvg-chno="143",143 - ABC TV Plus
+https://c.mjh.nz/abc-tv-plus.m3u8
 #EXTINF:-1 tvg-country="KR" group-title="Desde Internet" tvg-id="INT-7fdfa88b9a9537aa" tvg-name="ABN" tvg-chno="145",145 - ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Gtwk8ic.png" tvg-country="US" group-title="Desde Internet" tvg-id="INT-b3b9e5f78ef79c87" tvg-name="Absolute Reality by WE TV" tvg-chno="146",146 - Absolute Reality by WE TV
@@ -1003,8 +1005,6 @@ https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CurtYvn.png" tvg-country="US" group-title="Deportes" tvg-id="INT-4aa251e1be70f5a6" tvg-name="Racer Select" tvg-chno="790",790 - Racer Select
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
-#EXTINF:-1 tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" tvg-country="IT" group-title="Deportes" tvg-id="INT-0c888d58a8bdf0fe" tvg-name="Radio TV Serie A" tvg-chno="791",791 - Radio TV Serie A
-https://tinyurl.com/RadioTVSerieA
 #EXTINF:-1 tvg-country="US" group-title="Deportes" tvg-id="INT-465fffdd31b5011b" tvg-name="Rally TV" tvg-chno="792",792 - Rally TV
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xsm8mMd.png" tvg-country="US" group-title="Deportes" tvg-id="INT-8ad945f50013fe1c" tvg-name="REV'N Action" tvg-chno="795",795 - REV'N Action
@@ -1489,8 +1489,6 @@ https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8
 https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UVLWX8B.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-89343420c3bab70d" tvg-name="CVR News" tvg-chno="1201",1201 - CVR News
 https://mumt04.tangotv.in/m18aqlK4CVRNEWS/index.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/8zcsR5HWFk84RwYkA6r-OXvYzFtVBOmgnicCYMGXPAmMKEozaRQ9Idw4g2dljsIvZ5ES6r8G_lxs19IU9h-ADg" tvg-country="IN" group-title="Noticias" tvg-id="INT-118b5415d1334784" tvg-name="D5 Channel Punjabi" tvg-chno="1202",1202 - D5 Channel Punjabi
-https://d5channel.akamaized.net/D5Channel/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I5zT1DG.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-c2c40e78ec69e888" tvg-name="DD Mizoram" tvg-chno="1203",1203 - DD Mizoram
 https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ymk6j5o.png" tvg-country="CL" group-title="Música" tvg-id="INT-87f2e1c5ce55da5d" tvg-name="13 Festival" tvg-chno="1207",1207 - 13 Festival
