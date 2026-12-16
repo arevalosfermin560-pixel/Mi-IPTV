@@ -349,6 +349,8 @@ https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Desde Internet" tvg-id="INT-bbb192c19e327b3d" tvg-name="13 C" tvg-chno="124",124 - 13 C
 http://181.78.79.131:8000/play/a0pm
+#EXTINF:-1 tvg-logo="https://i.imgur.com/m0SuwMU.png" tvg-country="CL" group-title="Desde Internet" tvg-id="INT-9e3720827aefcc14" tvg-name="13 Realities" tvg-chno="125",125 - 13 Realities
+https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XfkbTrU.png" tvg-country="NL" group-title="Desde Internet" tvg-id="INT-ed2b00c740c2b1f2" tvg-name="1AlmereTV" tvg-chno="126",126 - 1AlmereTV
 https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ftiuNK3.png" tvg-country="NL" group-title="Desde Internet" tvg-id="INT-d4269779eb747b59" tvg-name="1Twente TV" tvg-chno="127",127 - 1Twente TV
@@ -1423,8 +1425,6 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 #EXTINF:-1 tvg-logo="https://bharatexpress.com/wp-content/themes/newstrackcms/images/bharat-express-new-logo.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-5a9fc33999b9d3b2" tvg-name="Bharat Express" tvg-chno="1157",1157 - Bharat Express
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e029a22c-cbd9-493b-9b37-e7f0cabe78cc/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_Samachar.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-9e3275c4833697b9" tvg-name="Bharat Samachar" tvg-chno="1158",1158 - Bharat Samachar
-https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" tvg-country="IN" group-title="Noticias" tvg-id="INT-c55f58b9eed07fc2" tvg-name="Bharat24" tvg-chno="1159",1159 - Bharat24
 https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" tvg-country="IN" group-title="Noticias" tvg-id="INT-9bf9c1f41439153f" tvg-name="BHI Channel" tvg-chno="1160",1160 - BHI Channel
@@ -2221,6 +2221,8 @@ https://live.obslivestream.com/sonoondatv/index.m3u8
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F4NZM3s.jpeg" tvg-country="PE" group-title="Perú" tvg-id="INT-3277aaf2d80c979c" tvg-name="36 TV Huacho" tvg-chno="1679",1679 - 36 TV Huacho
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cF7gJ2Q.jpeg" tvg-country="PE" group-title="Perú" tvg-id="INT-99529bb3c8ad2707" tvg-name="ABC Teleshow" tvg-chno="1680",1680 - ABC Teleshow
+https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tqMDscD.png" tvg-country="PE" group-title="Perú" tvg-id="INT-02aa5492848d1756" tvg-name="ABTelevision" tvg-chno="1681",1681 - ABTelevision
 https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1uLGa3w.png" tvg-country="PE" group-title="Perú" tvg-id="INT-63fcb4520da9daa7" tvg-name="Agro TV" tvg-chno="1682",1682 - Agro TV
