@@ -90,9 +90,9 @@ https://nanduti.b-cdn.net/Source.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-054" tvg-name="Ñandutí TV" tvg-chno="2357",2357 - Ñandutí TV (alternativa 2357)
 https://nanduti.b-cdn.net/720p.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="58",058 - Next HD
-https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="2358",2358 - Next HD (alternativa 2358)
 https://edge.enhdtv.com/nexthd/index.m3u8
+#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="59",059 - Next HD (alternativa 59)
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-058" tvg-name="NPY" tvg-chno="60",060 - NPY
 https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-059" tvg-name="Oasis TV" tvg-chno="62",062 - Oasis TV
@@ -1091,6 +1091,8 @@ https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3tqrImm.png" tvg-country="CL" group-title="Cultura" tvg-id="INT-1659c1e8779cf2ab" tvg-name="Chiloe Red 25" tvg-chno="934",934 - Chiloe Red 25
 https://v2.tustreaming.cl/chiloered/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mkf2TJ6.png" tvg-country="EC" group-title="Cultura" tvg-id="INT-f6fc6e48b2227a21" tvg-name="Ciracu TV" tvg-chno="935",935 - Ciracu TV
+https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 #EXTINF:-1 tvg-country="US" group-title="Cultura" tvg-id="INT-2bc602bb4050f0c8" tvg-name="Classic Arts Showcase" tvg-chno="936",936 - Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jOKA735.png" tvg-country="US" group-title="Cultura" tvg-id="INT-bba1cd12899a12b3" tvg-name="Court TV" tvg-chno="938",938 - Court TV
