@@ -308,8 +308,8 @@
           "url": "https://cdn.jwplayer.com/live/broadcast/aide2636.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:09:44+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:57:03+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -323,7 +323,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -760,9 +760,9 @@
         {
           "url": "https://america-live.argosworkspace.com/america/index.m3u8",
           "approved": true,
-          "state": "ok",
-          "last_check": "2026-12-17T05:10:04+00:00",
-          "failures": 0,
+          "state": "failed",
+          "last_check": "2026-12-17T06:57:18+00:00",
+          "failures": 1,
           "last_ok": "2026-12-17T05:10:04+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -776,7 +776,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 57,
-            "fail": 15
+            "fail": 16
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -790,15 +790,7 @@
           "live_header": "#EXTINF:-1 tvg-id=\"PY-008\" tvg-name=\"América Paraguay\" tvg-chno=\"11\" group-title=\"Paraguay\",011 - América Paraguay",
           "number": 2322,
           "media": {
-            "width": 1920,
-            "height": 1080,
-            "video_codec": "h264",
-            "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 368,
-            "black_seconds": 0,
-            "freeze_seconds": 0,
-            "silence_seconds": 0
+            "reason": "ffprobe no disponible o sin acceso"
           },
           "browser": {
             "state": "ok",
@@ -944,8 +936,8 @@
           "url": "https://alba-py-c9n-c9n.stream.mediatiquestream.com/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:04+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:57:18+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://www.c9n.com.py/envivo/",
@@ -959,7 +951,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -979,8 +971,8 @@
           "url": "https://d2b5h5wyivfnfl.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:04+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:57:18+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://www.c9n.com.py/envivo/",
@@ -994,7 +986,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1015,8 +1007,8 @@
           "url": "https://d2qsan2ut81n2k.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:04+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:57:18+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://www.c9n.com.py/envivo/",
@@ -1030,7 +1022,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1205,8 +1197,8 @@
           "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T05:10:04+00:00",
-          "failures": 2,
+          "last_check": "2026-12-17T06:57:18+00:00",
+          "failures": 3,
           "last_ok": "2026-12-17T02:47:47+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -1220,7 +1212,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 54,
-            "fail": 18
+            "fail": 19
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1290,10 +1282,10 @@
         {
           "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
           "approved": true,
-          "state": "suspect",
-          "last_check": "2026-12-17T05:10:28+00:00",
-          "failures": 1,
-          "last_ok": "2026-12-17T04:10:51+00:00",
+          "state": "ok",
+          "last_check": "2026-12-17T06:57:33+00:00",
+          "failures": 0,
+          "last_ok": "2026-12-17T06:57:33+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-015\" tvg-name=\"Canal 5 TV Max\" tvg-chno=\"18\" group-title=\"Paraguay\",018 - Canal 5 TV Max",
@@ -1305,7 +1297,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 64,
+            "ok": 65,
             "fail": 8
           },
           "source_urls": [
@@ -1328,8 +1320,7 @@
             "frames": 445,
             "black_seconds": 0,
             "freeze_seconds": 0,
-            "silence_seconds": 15.04,
-            "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
+            "silence_seconds": 0
           },
           "browser": {
             "state": "failed_or_unsupported",
@@ -1426,9 +1417,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:09:54+00:00",
+          "last_check": "2026-12-17T06:57:13+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:09:54+00:00",
+          "last_ok": "2026-12-17T06:57:13+00:00",
           "samsung": "failed",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-016\" tvg-name=\"Canal 8 C&C Producciones\" tvg-chno=\"20\" group-title=\"Paraguay\",020 - Canal 8 C&C Producciones — SIN SEÑAL",
@@ -1440,7 +1431,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 41,
+            "ok": 42,
             "fail": 22
           },
           "source_urls": [
@@ -1505,9 +1496,9 @@
           "url": "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:02:46+00:00",
+          "last_check": "2026-12-17T06:57:53+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:02:46+00:00",
+          "last_ok": "2026-12-17T06:57:53+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-017\" tvg-name=\"Canal 8 Visión TV\" tvg-chno=\"21\" group-title=\"Paraguay\",021 - Canal 8 Visión TV",
@@ -1519,7 +1510,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 70,
+            "ok": 71,
             "fail": 2
           },
           "source_urls": [
@@ -1539,7 +1530,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 450,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -1588,9 +1579,9 @@
         {
           "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
           "approved": true,
-          "state": "ok",
-          "last_check": "2026-12-17T06:02:46+00:00",
-          "failures": 0,
+          "state": "failed",
+          "last_check": "2026-12-17T06:57:53+00:00",
+          "failures": 1,
           "last_ok": "2026-12-17T06:02:46+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -1604,7 +1595,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 66,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1618,15 +1609,7 @@
           "live_header": "#EXTINF:-1 tvg-id=\"PY-018\" tvg-name=\"Canal Guapa\" tvg-chno=\"22\" group-title=\"Paraguay\",022 - Canal Guapa",
           "number": 2330,
           "media": {
-            "width": 1920,
-            "height": 1080,
-            "video_codec": "h264",
-            "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 371,
-            "black_seconds": 0,
-            "freeze_seconds": 0,
-            "silence_seconds": 0
+            "reason": "ffprobe no disponible o sin acceso"
           }
         }
       ],
@@ -1668,9 +1651,9 @@
           "url": "https://www.desde-paraguay.com/pro.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:02:46+00:00",
+          "last_check": "2026-12-17T06:57:53+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:02:46+00:00",
+          "last_ok": "2026-12-17T06:57:53+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-020\" tvg-name=\"Canal Pro\" tvg-chno=\"23\" group-title=\"Paraguay\",023 - Canal Pro",
@@ -1682,7 +1665,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 70,
+            "ok": 71,
             "fail": 2
           },
           "source_urls": [
@@ -1832,8 +1815,8 @@
           "url": "http://workingsolutionparaguay.store/hls/centralparaguaytv.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:58+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:57:53+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -1847,7 +1830,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1901,8 +1884,8 @@
           "url": "http://nextplayparaguay.live/hls/guajayvifm.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:58+00:00",
-          "failures": 73,
+          "last_check": "2026-12-17T06:58:02+00:00",
+          "failures": 74,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -1916,7 +1899,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 72
+            "fail": 73
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -1970,9 +1953,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:06+00:00",
+          "last_check": "2026-12-17T06:57:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:06+00:00",
+          "last_ok": "2026-12-17T06:57:22+00:00",
           "samsung": "failed",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-026\" tvg-name=\"Cosmos TV\" tvg-chno=\"27\" group-title=\"Paraguay\",027 - Cosmos TV — SIN SEÑAL",
@@ -1984,7 +1967,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 57,
+            "ok": 58,
             "fail": 6
           },
           "source_urls": [
@@ -2004,7 +1987,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 375,
+            "frames": 365,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -2049,9 +2032,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:16+00:00",
+          "last_check": "2026-12-17T06:57:32+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:16+00:00",
+          "last_ok": "2026-12-17T06:57:32+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-028\" tvg-name=\"Del Rey TV\" tvg-chno=\"28\" group-title=\"Paraguay\",028 - Del Rey TV",
@@ -2063,7 +2046,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 55,
+            "ok": 56,
             "fail": 8
           },
           "source_urls": [
@@ -2082,7 +2065,7 @@
             "height": 720,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.01,
+            "sample_seconds": 15.0,
             "frames": 900,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -2219,8 +2202,8 @@
           "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:39+00:00",
-          "failures": 31,
+          "last_check": "2026-12-17T06:57:47+00:00",
+          "failures": 32,
           "last_ok": "2026-12-14T22:06:47+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -2234,7 +2217,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 38,
-            "fail": 33
+            "fail": 34
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -2552,9 +2535,9 @@
           "url": "http://159.203.148.226/live/farra.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:16+00:00",
+          "last_check": "2026-12-17T06:57:32+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:16+00:00",
+          "last_ok": "2026-12-17T06:57:32+00:00",
           "samsung": "failed",
           "source": "https://farra.com.py/",
           "header": "#EXTINF:-1 tvg-id=\"PY-034\" tvg-name=\"Farra Play\" tvg-chno=\"35\" group-title=\"Paraguay\",035 - Farra Play — SIN SEÑAL",
@@ -2566,7 +2549,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 32,
+            "ok": 33,
             "fail": 39
           },
           "source_urls": [
@@ -2883,8 +2866,8 @@
           "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:16+00:00",
-          "failures": 8,
+          "last_check": "2026-12-17T06:57:32+00:00",
+          "failures": 9,
           "last_ok": "2026-12-16T19:25:37+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -2898,7 +2881,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 15,
-            "fail": 52
+            "fail": 53
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -3174,8 +3157,8 @@
           "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:36+00:00",
-          "failures": 71,
+          "last_check": "2026-12-17T06:58:02+00:00",
+          "failures": 72,
           "last_ok": "2026-12-01T00:00:00+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -3189,7 +3172,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 71
+            "fail": 72
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -3203,7 +3186,11 @@
           "live_header": "#EXTINF:-1 tvg-id=\"PY-043\" tvg-name=\"Latele\" tvg-chno=\"44\" group-title=\"Paraguay\",044 - Latele",
           "number": 2348,
           "media": {
-            "reason": "ffprobe no disponible o sin acceso"
+            "width": 1280,
+            "height": 720,
+            "video_codec": "h264",
+            "audio_codec": "",
+            "reason": "sin pista de video o audio"
           },
           "local_retest": true
         },
@@ -3509,9 +3496,9 @@
           "url": "https://www.desde-paraguay.com/mega.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:09:44+00:00",
+          "last_check": "2026-12-17T06:57:09+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:09:44+00:00",
+          "last_ok": "2026-12-17T06:57:09+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-049\" tvg-name=\"Mega TV\" tvg-chno=\"48\" group-title=\"Paraguay\",048 - Mega TV",
@@ -3523,7 +3510,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 62,
+            "ok": 63,
             "fail": 9
           },
           "source_urls": [
@@ -3763,8 +3750,8 @@
           "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:20+00:00",
-          "failures": 67,
+          "last_check": "2026-12-17T06:57:34+00:00",
+          "failures": 68,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -3778,7 +3765,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 67
+            "fail": 68
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -3912,8 +3899,8 @@
           "url": "https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:20+00:00",
-          "failures": 64,
+          "last_check": "2026-12-17T06:57:34+00:00",
+          "failures": 65,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -3927,7 +3914,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 63
+            "fail": 64
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -3981,9 +3968,9 @@
           "url": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:39+00:00",
+          "last_check": "2026-12-17T06:57:48+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:39+00:00",
+          "last_ok": "2026-12-17T06:57:48+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-053\" tvg-name=\"Ñandejara Ne'e TV\" tvg-chno=\"55\" group-title=\"Paraguay\",055 - Ñandejara Ne'e TV",
@@ -3995,7 +3982,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 45,
+            "ok": 46,
             "fail": 22
           },
           "source_urls": [
@@ -4013,7 +4000,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 374,
+            "frames": 375,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -4181,8 +4168,8 @@
           "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T05:09:44+00:00",
-          "failures": 1,
+          "last_check": "2026-12-17T06:57:09+00:00",
+          "failures": 2,
           "last_ok": "2026-12-17T03:26:30+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -4196,7 +4183,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 56,
-            "fail": 15
+            "fail": 16
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -4213,7 +4200,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 14.95,
             "silence_seconds": 15.04,
@@ -4230,8 +4217,8 @@
           "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T05:09:54+00:00",
-          "failures": 1,
+          "last_check": "2026-12-17T06:57:15+00:00",
+          "failures": 2,
           "last_ok": "2026-12-17T03:26:41+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -4245,7 +4232,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 56,
-            "fail": 15
+            "fail": 16
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -4265,9 +4252,9 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 449,
+            "frames": 448,
             "black_seconds": 0,
-            "freeze_seconds": 14.73,
+            "freeze_seconds": 14.94,
             "silence_seconds": 15.04,
             "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
           },
@@ -4325,8 +4312,8 @@
           "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:41+00:00",
-          "failures": 67,
+          "last_check": "2026-12-17T06:58:02+00:00",
+          "failures": 68,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -4340,7 +4327,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 67
+            "fail": 68
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -4366,8 +4353,8 @@
           "url": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:09:54+00:00",
-          "failures": 34,
+          "last_check": "2026-12-17T06:57:13+00:00",
+          "failures": 35,
           "last_ok": "2026-12-14T14:27:11+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -4381,7 +4368,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 35,
-            "fail": 36
+            "fail": 37
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -4453,8 +4440,8 @@
           "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:36+00:00",
-          "failures": 3,
+          "last_check": "2026-12-17T06:57:47+00:00",
+          "failures": 4,
           "last_ok": "2026-12-17T00:58:52+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -4468,7 +4455,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 32,
-            "fail": 31
+            "fail": 32
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -4602,9 +4589,9 @@
           "url": "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:16+00:00",
+          "last_check": "2026-12-17T06:57:32+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:16+00:00",
+          "last_ok": "2026-12-17T06:57:32+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-060\" tvg-name=\"Occidental TV\" tvg-chno=\"64\" group-title=\"Paraguay\",064 - Occidental TV",
@@ -4616,7 +4603,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 63,
+            "ok": 64,
             "fail": 5
           },
           "source_urls": [
@@ -4636,7 +4623,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -4698,9 +4685,9 @@
           "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:34+00:00",
+          "last_check": "2026-12-17T06:57:44+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:34+00:00",
+          "last_ok": "2026-12-17T06:57:44+00:00",
           "samsung": "failed",
           "source": "https://tvonline.com.py/tv/oviedotv.html",
           "header": "#EXTINF:-1 tvg-id=\"PY-061\" tvg-name=\"Oviedo TV\" tvg-chno=\"65\" group-title=\"Paraguay\",065 - Oviedo TV — SIN SEÑAL",
@@ -4712,7 +4699,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 35,
+            "ok": 36,
             "fail": 33
           },
           "source_urls": [
@@ -4732,7 +4719,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 312,
+            "frames": 282,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -4869,9 +4856,9 @@
           "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:03:16+00:00",
+          "last_check": "2026-12-17T06:58:11+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:03:16+00:00",
+          "last_ok": "2026-12-17T06:58:11+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-062\" tvg-name=\"Paraguay TV\" tvg-chno=\"67\" group-title=\"Paraguay\",067 - Paraguay TV",
@@ -4883,7 +4870,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 68,
+            "ok": 69,
             "fail": 3
           },
           "source_urls": [
@@ -4948,9 +4935,9 @@
           "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:03:16+00:00",
+          "last_check": "2026-12-17T06:58:11+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:03:16+00:00",
+          "last_ok": "2026-12-17T06:58:11+00:00",
           "samsung": "audio_only",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-065\" tvg-name=\"Paravisión\" tvg-chno=\"68\" group-title=\"Paraguay\",068 - Paravisión — SIN SEÑAL",
@@ -4962,7 +4949,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 63,
+            "ok": 64,
             "fail": 8
           },
           "source_urls": [
@@ -4982,7 +4969,7 @@
             "video_codec": "mpeg2video",
             "audio_codec": "mp2",
             "sample_seconds": 15.0,
-            "frames": 435,
+            "frames": 433,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -5076,8 +5063,8 @@
           "url": "http://190.108.83.69:8000/play/a070/index.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:03:22+00:00",
-          "failures": 72,
+          "last_check": "2026-12-17T06:58:11+00:00",
+          "failures": 73,
           "last_ok": "",
           "samsung": "failed",
           "source": "Registro 02Dic",
@@ -5091,7 +5078,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 71
+            "fail": 72
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -5460,9 +5447,9 @@
           "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:02:34+00:00",
+          "last_check": "2026-12-17T06:57:53+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:02:34+00:00",
+          "last_ok": "2026-12-17T06:57:53+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-075\" tvg-name=\"Radio San Cristóbal TV\" tvg-chno=\"75\" group-title=\"Paraguay\",075 - Radio San Cristóbal TV",
@@ -5474,7 +5461,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 34,
+            "ok": 35,
             "fail": 34
           },
           "source_urls": [
@@ -5492,7 +5479,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -5627,8 +5614,8 @@
           "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T05:11:01+00:00",
-          "failures": 19,
+          "last_check": "2026-12-17T06:58:02+00:00",
+          "failures": 20,
           "last_ok": "2026-12-16T00:33:38+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -5642,7 +5629,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 2,
-            "fail": 61
+            "fail": 62
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -5660,10 +5647,10 @@
             "height": 720,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.02,
+            "sample_seconds": 15.01,
             "frames": 450,
             "black_seconds": 0,
-            "freeze_seconds": 15.02,
+            "freeze_seconds": 15.01,
             "silence_seconds": 0,
             "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
           },
@@ -5929,9 +5916,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:11:23+00:00",
+          "last_check": "2026-12-17T06:58:20+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:11:23+00:00",
+          "last_ok": "2026-12-17T06:58:20+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-080\" tvg-name=\"Red Digital\" tvg-chno=\"81\" group-title=\"Paraguay\",081 - Red Digital",
@@ -5943,7 +5930,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 39,
+            "ok": 40,
             "fail": 24
           },
           "source_urls": [
@@ -6094,9 +6081,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:11:35+00:00",
+          "last_check": "2026-12-17T06:58:41+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:11:35+00:00",
+          "last_ok": "2026-12-17T06:58:41+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-082\" tvg-name=\"Regional TV Yaguarón\" tvg-chno=\"83\" group-title=\"Paraguay\",083 - Regional TV Yaguarón",
@@ -6108,7 +6095,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 46,
+            "ok": 47,
             "fail": 17
           },
           "source_urls": [
@@ -6128,7 +6115,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -6869,8 +6856,8 @@
           "url": "https://live.enhdtv.com:8081/8060/index.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T05:09:44+00:00",
-          "failures": 2,
+          "last_check": "2026-12-17T06:57:09+00:00",
+          "failures": 3,
           "last_ok": "2026-12-17T01:55:02+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -6884,7 +6871,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 67,
-            "fail": 3
+            "fail": 4
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -6909,7 +6896,8 @@
             "freeze_seconds": 15.0,
             "silence_seconds": 15.04,
             "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
-          }
+          },
+          "local_retest": true
         }
       ],
       "aliases": [
@@ -6963,9 +6951,9 @@
           "url": "http://45.170.130.224:8000/play/a036/index.m3u8?hls",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T05:10:19+00:00",
+          "last_check": "2026-12-17T06:57:32+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T05:10:19+00:00",
+          "last_ok": "2026-12-17T06:57:32+00:00",
           "samsung": "audio_only",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-091\" tvg-name=\"SUR TV Itapúa\" tvg-chno=\"96\" group-title=\"Paraguay\",096 - SUR TV Itapúa — SIN SEÑAL",
@@ -6977,7 +6965,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 61,
+            "ok": 62,
             "fail": 9
           },
           "source_urls": [
@@ -6997,7 +6985,7 @@
             "video_codec": "mpeg2video",
             "audio_codec": "mp2",
             "sample_seconds": 15.0,
-            "frames": 428,
+            "frames": 418,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -7094,8 +7082,8 @@
           "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:09:44+00:00",
-          "failures": 70,
+          "last_check": "2026-12-17T06:57:09+00:00",
+          "failures": 71,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://www.telefuturo.com.py/envivo",
@@ -7109,7 +7097,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 70
+            "fail": 71
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7133,8 +7121,8 @@
           "url": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:34+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:57:44+00:00",
+          "failures": 8,
           "last_ok": "2026-12-16T20:42:50+00:00",
           "samsung": "ok",
           "source": "https://www.telefuturo.com.py/envivo",
@@ -7148,7 +7136,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 61,
-            "fail": 9
+            "fail": 10
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7344,8 +7332,8 @@
           "url": "https://streaming.trece.com.py/live/trece.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:09:54+00:00",
-          "failures": 71,
+          "last_check": "2026-12-17T06:57:13+00:00",
+          "failures": 72,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://trece.com.py/vivo",
@@ -7359,7 +7347,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 70
+            "fail": 71
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7380,8 +7368,8 @@
           "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:19+00:00",
-          "failures": 70,
+          "last_check": "2026-12-17T06:57:32+00:00",
+          "failures": 71,
           "last_ok": "2026-12-01T00:00:00+00:00",
           "samsung": "ok",
           "source": "https://trece.com.py/vivo",
@@ -7395,7 +7383,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 70
+            "fail": 71
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7565,9 +7553,9 @@
           "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-17T06:02:58+00:00",
+          "last_check": "2026-12-17T06:58:55+00:00",
           "failures": 0,
-          "last_ok": "2026-12-17T06:02:58+00:00",
+          "last_ok": "2026-12-17T06:58:55+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
           "header": "#EXTINF:-1 tvg-id=\"PY-096\" tvg-name=\"TV Aire\" tvg-chno=\"105\" group-title=\"Paraguay\",105 - TV Aire",
@@ -7579,7 +7567,7 @@
           },
           "samsung_date": "2026-12-01",
           "stats": {
-            "ok": 57,
+            "ok": 58,
             "fail": 6
           },
           "source_urls": [
@@ -7672,8 +7660,8 @@
           "url": "http://158.172.217.18:8000/play/a00m/index.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T06:02:35+00:00",
-          "failures": 2,
+          "last_check": "2026-12-17T06:57:46+00:00",
+          "failures": 3,
           "last_ok": "2026-12-17T02:48:22+00:00",
           "samsung": "audio_only",
           "source": "https://diputados.gov.py/",
@@ -7687,7 +7675,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 55,
-            "fail": 15
+            "fail": 16
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7704,7 +7692,7 @@
             "video_codec": "mpeg2video",
             "audio_codec": "mp2",
             "sample_seconds": 15.0,
-            "frames": 428,
+            "frames": 414,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 15.02,
@@ -7715,8 +7703,8 @@
           "url": "http://45.170.130.224:8000/play/a03x/index.m3u8?hls",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-17T06:02:36+00:00",
-          "failures": 2,
+          "last_check": "2026-12-17T06:57:46+00:00",
+          "failures": 3,
           "last_ok": "2026-12-17T02:48:22+00:00",
           "samsung": "audio_only",
           "source": "https://diputados.gov.py/",
@@ -7730,7 +7718,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 48,
-            "fail": 22
+            "fail": 23
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -7748,7 +7736,7 @@
             "video_codec": "mpeg2video",
             "audio_codec": "mp2",
             "sample_seconds": 15.0,
-            "frames": 428,
+            "frames": 418,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 15.02,
@@ -8103,8 +8091,8 @@
           "url": "http://45.55.127.106/live/unicanal_mid.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:36+00:00",
-          "failures": 71,
+          "last_check": "2026-12-17T06:57:46+00:00",
+          "failures": 72,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://unicanal.com.py/vivo/",
@@ -8118,7 +8106,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 70
+            "fail": 71
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -8139,8 +8127,8 @@
           "url": "http://strm.unicanal.com.py/live/unicanal.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T06:02:41+00:00",
-          "failures": 71,
+          "last_check": "2026-12-17T06:57:46+00:00",
+          "failures": 72,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://unicanal.com.py/vivo/",
@@ -8154,7 +8142,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 70
+            "fail": 71
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -8574,8 +8562,8 @@
           "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:06+00:00",
-          "failures": 66,
+          "last_check": "2026-12-17T06:57:22+00:00",
+          "failures": 67,
           "last_ok": "2026-12-01T00:00:00+00:00",
           "samsung": "ok",
           "source": "Registro 02Dic",
@@ -8589,7 +8577,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 66
+            "fail": 67
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -8652,8 +8640,8 @@
           "url": "http://inliveserver.com:1935/8312/8312/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-17T05:10:13+00:00",
-          "failures": 70,
+          "last_check": "2026-12-17T06:57:23+00:00",
+          "failures": 71,
           "last_ok": "",
           "samsung": "failed",
           "source": "https://www.visioncomunicaciones.com.py/",
@@ -8667,7 +8655,7 @@
           "samsung_date": "2026-12-01",
           "stats": {
             "ok": 0,
-            "fail": 69
+            "fail": 70
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -12565,8 +12553,8 @@
           "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:29:52+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:59:26+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -12574,7 +12562,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 7
+            "fail": 8
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -23862,8 +23850,8 @@
           "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:28:52+00:00",
-          "failures": 6,
+          "last_check": "2026-12-17T06:58:25+00:00",
+          "failures": 7,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -23871,7 +23859,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -24320,15 +24308,15 @@
           "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:10+00:00",
+          "last_check": "2026-12-17T06:58:44+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:10+00:00",
+          "last_ok": "2026-12-17T06:58:44+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Charge.us@SD\" tvg-name=\"CHARGE!\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"350\" group-title=\"Cine y series\",350 - CHARGE!",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -24350,7 +24338,7 @@
             "height": 1080,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.02,
+            "sample_seconds": 15.01,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -28148,8 +28136,8 @@
           "url": "https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:28:55+00:00",
-          "failures": 6,
+          "last_check": "2026-12-17T06:58:41+00:00",
+          "failures": 7,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -28157,7 +28145,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -29732,8 +29720,8 @@
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:28:33+00:00",
-          "failures": 6,
+          "last_check": "2026-12-17T06:58:20+00:00",
+          "failures": 7,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -29741,7 +29729,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -33719,15 +33707,15 @@
           "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:26+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"TVSeries.br@SD\" tvg-name=\"TV Series\" tvg-logo=\"https://i.imgur.com/Ff5mj0o.png\" tvg-country=\"BR\" tvg-chno=\"505\" group-title=\"Cine y series\",505 - TV Series",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -33744,7 +33732,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 405,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -35144,15 +35132,15 @@
           "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:52+00:00",
+          "last_check": "2026-12-17T06:58:25+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:52+00:00",
+          "last_ok": "2026-12-17T06:58:25+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"ACISportTV.it@SD\" tvg-name=\"ACI Sport TV\" tvg-logo=\"https://i.imgur.com/U8cHMOt.png\" tvg-country=\"IT\" tvg-chno=\"534\" group-title=\"Deportes\",534 - ACI Sport TV",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -36583,15 +36571,15 @@
           "url": "https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:26+00:00",
+          "last_check": "2026-12-17T06:59:07+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:26+00:00",
+          "last_ok": "2026-12-17T06:59:07+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"CricketGold.au@SD\" tvg-name=\"Cricket Gold\" tvg-logo=\"https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png\" tvg-country=\"AU\" tvg-chno=\"567\" group-title=\"Deportes\",567 - Cricket Gold",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -46895,15 +46883,15 @@
           "url": "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:54+00:00",
+          "last_check": "2026-12-17T06:58:31+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:54+00:00",
+          "last_ok": "2026-12-17T06:58:31+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"TurfMovil.cl@SD\" tvg-name=\"Turf Movil\" tvg-logo=\"https://i.imgur.com/TwIe4lK.png\" tvg-country=\"CL\" tvg-chno=\"826\" group-title=\"Deportes\",826 - Turf Movil",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -46916,12 +46904,12 @@
           "live_header": "#EXTINF:-1 tvg-id=\"TurfMovil.cl@SD\" tvg-name=\"Turf Movil\" tvg-logo=\"https://i.imgur.com/TwIe4lK.png\" tvg-country=\"CL\" tvg-chno=\"826\" group-title=\"Deportes\",826 - Turf Movil",
           "number": 2927,
           "media": {
-            "width": 0,
-            "height": 0,
+            "width": 1280,
+            "height": 720,
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 446,
+            "frames": 447,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -53933,8 +53921,8 @@
           "url": "https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:30:01+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:59:35+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -53942,7 +53930,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 7
+            "fail": 8
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -54246,15 +54234,15 @@
           "url": "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:41+00:00",
+          "last_check": "2026-12-17T06:59:09+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:41+00:00",
+          "last_ok": "2026-12-17T06:59:09+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"KIIOLD104.us@SD\" tvg-name=\"KIIO-LD 10.4\" tvg-logo=\"https://i.imgur.com/Spu4s89.png\" tvg-country=\"US\" tvg-chno=\"1001\" group-title=\"Cultura\",1001 - KIIO-LD 10.4",
           "options": [],
           "stats": {
-            "ok": 4,
+            "ok": 5,
             "fail": 2
           },
           "source_urls": [
@@ -54271,7 +54259,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 450,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -57752,15 +57740,15 @@
           "url": "https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:40+00:00",
+          "last_check": "2026-12-17T06:59:07+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:40+00:00",
+          "last_ok": "2026-12-17T06:59:07+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"KnowledgeNetwork.ca@SD\" tvg-name=\"Knowledge Network\" tvg-logo=\"https://i.imgur.com/VfofmZZ.png\" tvg-country=\"CA\" tvg-chno=\"1062\" group-title=\"Infantil\",1062 - Knowledge Network",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -57782,7 +57770,7 @@
             "height": 720,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.0,
+            "sample_seconds": 15.01,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -61043,15 +61031,15 @@
           "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:26+00:00",
+          "last_check": "2026-12-17T06:58:55+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:26+00:00",
+          "last_ok": "2026-12-17T06:58:55+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"ABPAnanda.in@SD\" tvg-name=\"ABP Ananda\" tvg-logo=\"https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-chno=\"1118\" group-title=\"Noticias\",1118 - ABP Ananda",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -61468,8 +61456,8 @@
           "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:28:55+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:58:41+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -61477,7 +61465,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -64383,15 +64371,15 @@
           "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Canal26.ar@SD\" tvg-name=\"Canal 26\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png\" tvg-country=\"AR\" tvg-chno=\"1171\" group-title=\"Noticias\",1171 - Canal 26",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -67770,15 +67758,15 @@
           "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:33+00:00",
+          "last_check": "2026-12-17T06:58:11+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:33+00:00",
+          "last_ok": "2026-12-17T06:58:11+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Audiokiss.bo@SD\" tvg-name=\"Audiokiss\" tvg-logo=\"https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/Audio_kiss800-768x405.png\" tvg-country=\"BO\" tvg-chno=\"1226\" group-title=\"Música\",1226 - Audiokiss",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -67800,7 +67788,7 @@
             "height": 1080,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.01,
+            "sample_seconds": 15.0,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -67948,15 +67936,15 @@
           "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:52+00:00",
+          "last_check": "2026-12-17T06:58:25+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:52+00:00",
+          "last_ok": "2026-12-17T06:58:25+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AzaharesRadiovisualMultimedia.ar@SD\" tvg-name=\"Azahares Radiovisual Multimedia\" tvg-logo=\"https://i.imgur.com/g1BFoSs.png\" tvg-country=\"AR\" tvg-chno=\"1229\" group-title=\"Música\",1229 - Azahares Radiovisual Multimedia",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 1
           },
           "source_urls": [
@@ -67979,7 +67967,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 450,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -68291,15 +68279,15 @@
           "url": "https://hls.botflix.tv/radioo/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:41+00:00",
+          "last_check": "2026-12-17T06:59:16+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:41+00:00",
+          "last_ok": "2026-12-17T06:59:16+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"BotflixRadioo.us@HD\" tvg-name=\"Botflix Radioo\" tvg-logo=\"\" tvg-country=\"US\" tvg-chno=\"1235\" group-title=\"Música\",1235 - Botflix Radioo",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -77134,15 +77122,15 @@
           "url": "https://online.coopmorteros.coop/canal50/vivo.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:36+00:00",
+          "last_check": "2026-12-17T06:58:23+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:36+00:00",
+          "last_ok": "2026-12-17T06:58:23+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Canal50Morteros.ar@SD\" tvg-name=\"Canal 50 Morteros\" tvg-logo=\"https://i.imgur.com/IDhgBav.png\" tvg-country=\"AR\" tvg-chno=\"1388\" group-title=\"Argentina\",1388 - Canal 50 Morteros",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -77165,7 +77153,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 372,
+            "frames": 373,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -77506,15 +77494,15 @@
           "url": "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:26+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"ChacraTV.ar@SD\" tvg-name=\"Chacra TV\" tvg-logo=\"https://i.imgur.com/gy7AEfO.png\" tvg-country=\"AR\" tvg-chno=\"1394\" group-title=\"Argentina\",1394 - Chacra TV",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -77756,15 +77744,15 @@
           "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:59+00:00",
+          "last_check": "2026-12-17T06:59:26+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:59+00:00",
+          "last_ok": "2026-12-17T06:59:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"EcoTV.ar@SD\" tvg-name=\"Eco TV\" tvg-logo=\"https://i.imgur.com/V2ldYVd.jpg\" tvg-country=\"AR\" tvg-chno=\"1398\" group-title=\"Argentina\",1398 - Eco TV",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 1
           },
           "source_urls": [
@@ -77787,7 +77775,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 374,
+            "frames": 375,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -78156,15 +78144,15 @@
           "url": "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:01+00:00",
+          "last_check": "2026-12-17T06:58:41+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:01+00:00",
+          "last_ok": "2026-12-17T06:58:41+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"FilmArts.ar@Panregional\" tvg-name=\"Film & Arts\" tvg-logo=\"https://i.imgur.com/ukdmEKD.png\" tvg-country=\"AR\" tvg-chno=\"1404\" group-title=\"Argentina\",1404 - Film & Arts",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -78987,15 +78975,15 @@
           "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:28:52+00:00",
+          "last_check": "2026-12-17T06:58:25+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:28:52+00:00",
+          "last_ok": "2026-12-17T06:58:25+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Space.ar@Panregional\" tvg-name=\"Space\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png\" tvg-country=\"AR\" tvg-chno=\"1417\" group-title=\"Argentina\",1417 - Space",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -79517,16 +79505,16 @@
         {
           "url": "https://cloud.tvomix.com/URBANMIX/index.m3u8",
           "approved": true,
-          "state": "failed",
-          "last_check": "2026-12-16T12:29:26+00:00",
-          "failures": 1,
-          "last_ok": "2026-12-15T19:39:43+00:00",
+          "state": "ok",
+          "last_check": "2026-12-17T06:58:55+00:00",
+          "failures": 0,
+          "last_ok": "2026-12-17T06:58:55+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"UrbanMix.ar@SD\" tvg-name=\"Urban Mix\" tvg-logo=\"https://tvomix.com/Logos/Urbanmix.png\" tvg-country=\"AR\" tvg-chno=\"1425\" group-title=\"Argentina\",1425 - Urban Mix",
           "options": [],
           "stats": {
-            "ok": 4,
+            "ok": 5,
             "fail": 2
           },
           "source_urls": [
@@ -79544,7 +79532,15 @@
           },
           "number": 3431,
           "media": {
-            "reason": "ffprobe no disponible o sin acceso"
+            "width": 1280,
+            "height": 720,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "sample_seconds": 15.0,
+            "frames": 375,
+            "black_seconds": 0,
+            "freeze_seconds": 0,
+            "silence_seconds": 0
           }
         }
       ],
@@ -79696,15 +79692,15 @@
           "url": "https://master.tucableip.com/ascontenido/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AsContenidos.bo@SD\" tvg-name=\"As Contenidos\" tvg-logo=\"https://ascontenidos.com.bo/wp-content/uploads/2023/07/cropped-logo512.png\" tvg-country=\"BO\" tvg-chno=\"1428\" group-title=\"Bolivia\",1428 - As Contenidos",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 2
           },
           "source_urls": [
@@ -83641,8 +83637,8 @@
           "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-16T12:29:41+00:00",
-          "failures": 6,
+          "last_check": "2026-12-17T06:59:09+00:00",
+          "failures": 7,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -83650,7 +83646,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -83672,9 +83668,9 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 446,
+            "frames": 440,
             "black_seconds": 0,
-            "freeze_seconds": 15.0,
+            "freeze_seconds": 14.66,
             "silence_seconds": 15.04,
             "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
           }
@@ -84348,15 +84344,15 @@
           "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:41+00:00",
+          "last_check": "2026-12-17T06:59:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:41+00:00",
+          "last_ok": "2026-12-17T06:59:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"TVCultura.br@SD\" tvg-name=\"TV Cultura\" tvg-logo=\"\" tvg-country=\"BR\" tvg-chno=\"1501\" group-title=\"Brasil\",1501 - TV Cultura",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 1
           },
           "source_urls": [
@@ -84607,8 +84603,8 @@
           "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:28:54+00:00",
-          "failures": 1,
+          "last_check": "2026-12-17T06:58:41+00:00",
+          "failures": 2,
           "last_ok": "2026-12-15T19:39:21+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -84616,7 +84612,7 @@
           "options": [],
           "stats": {
             "ok": 5,
-            "fail": 1
+            "fail": 2
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -86382,8 +86378,8 @@
           "url": "http://181.78.8.199:8000/play/a0d3/index.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:29:26+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:58:55+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -86393,7 +86389,7 @@
           ],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -92022,9 +92018,9 @@
           "url": "http://181.78.8.199:8000/play/a0b0/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:40+00:00",
+          "last_check": "2026-12-17T06:59:07+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:40+00:00",
+          "last_ok": "2026-12-17T06:59:07+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:0 group-title=\"Colombia\" tvg-name=\"CARACOL\" tvg-chno=\"1633\",1633 - CARACOL",
@@ -92032,7 +92028,7 @@
             "#EXTVLCOPT:network-caching=1000"
           ],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -92054,7 +92050,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 426,
+            "frames": 417,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -92482,15 +92478,15 @@
           "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:10+00:00",
+          "last_check": "2026-12-17T06:58:45+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:10+00:00",
+          "last_ok": "2026-12-17T06:58:45+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"KaluTV.co@SD\" tvg-name=\"Kalu TV\" tvg-logo=\"\" tvg-country=\"CO\" tvg-chno=\"1640\" group-title=\"Colombia\",1640 - Kalu TV",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 1
           },
           "source_urls": [
@@ -92512,7 +92508,7 @@
             "height": 720,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.01,
+            "sample_seconds": 15.02,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -93913,15 +93909,15 @@
           "url": "https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:57+00:00",
+          "last_check": "2026-12-17T06:59:26+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:57+00:00",
+          "last_ok": "2026-12-17T06:59:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AmericaEstereoQuito.ec@SD\" tvg-name=\"America Estereo Quito\" tvg-logo=\"https://i.imgur.com/gUqKymM.png\" tvg-country=\"EC\" tvg-chno=\"1663\" group-title=\"Ecuador\",1663 - America Estereo Quito",
           "options": [],
           "stats": {
-            "ok": 7,
+            "ok": 8,
             "fail": 0
           },
           "source_urls": [
@@ -93944,7 +93940,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 448,
+            "frames": 449,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -94470,15 +94466,15 @@
           "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"OromarTV.ec@SD\" tvg-name=\"Oromar TV\" tvg-logo=\"https://oromartv.com/images/OTV400.png\" tvg-country=\"EC\" tvg-chno=\"1672\" group-title=\"Ecuador\",1672 - Oromar TV",
           "options": [],
           "stats": {
-            "ok": 7,
+            "ok": 8,
             "fail": 0
           },
           "source_urls": [
@@ -94500,11 +94496,11 @@
             "height": 1080,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 446,
+            "sample_seconds": 14.98,
+            "frames": 445,
             "black_seconds": 0,
             "freeze_seconds": 0,
-            "silence_seconds": 5.66
+            "silence_seconds": 0
           }
         }
       ],
@@ -94531,9 +94527,9 @@
         {
           "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
           "approved": true,
-          "state": "ok",
-          "last_check": "2026-12-16T12:29:26+00:00",
-          "failures": 0,
+          "state": "failed",
+          "last_check": "2026-12-17T06:59:07+00:00",
+          "failures": 1,
           "last_ok": "2026-12-16T12:29:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -94541,7 +94537,7 @@
           "options": [],
           "stats": {
             "ok": 5,
-            "fail": 1
+            "fail": 2
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -94553,15 +94549,7 @@
           "live_header": "#EXTINF:-1 tvg-id=\"PlanetaChannel.ec@SD\" tvg-name=\"Planeta Channel\" tvg-logo=\"https://i.imgur.com/XyBKaXI.png\" tvg-country=\"EC\" tvg-chno=\"1673\" group-title=\"Ecuador\",1673 - Planeta Channel",
           "number": 3667,
           "media": {
-            "width": 1280,
-            "height": 720,
-            "video_codec": "h264",
-            "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 356,
-            "black_seconds": 0,
-            "freeze_seconds": 0,
-            "silence_seconds": 0
+            "reason": "ffprobe no disponible o sin acceso"
           }
         }
       ],
@@ -95000,9 +94988,9 @@
         {
           "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
           "approved": true,
-          "state": "ok",
-          "last_check": "2026-12-16T12:30:09+00:00",
-          "failures": 0,
+          "state": "failed",
+          "last_check": "2026-12-17T06:59:35+00:00",
+          "failures": 1,
           "last_ok": "2026-12-16T12:30:09+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -95010,7 +94998,7 @@
           "options": [],
           "stats": {
             "ok": 6,
-            "fail": 1
+            "fail": 2
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -95027,15 +95015,7 @@
           },
           "number": 3675,
           "media": {
-            "width": 1920,
-            "height": 1080,
-            "video_codec": "h264",
-            "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 450,
-            "black_seconds": 0,
-            "freeze_seconds": 0,
-            "silence_seconds": 0
+            "reason": "ffprobe no disponible o sin acceso"
           }
         }
       ],
@@ -95775,9 +95755,9 @@
         {
           "url": "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8",
           "approved": true,
-          "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
-          "failures": 0,
+          "state": "failed",
+          "last_check": "2026-12-17T06:59:22+00:00",
+          "failures": 1,
           "last_ok": "2026-12-16T12:29:51+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -95785,7 +95765,7 @@
           "options": [],
           "stats": {
             "ok": 7,
-            "fail": 0
+            "fail": 1
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -95797,15 +95777,7 @@
           "live_header": "#EXTINF:-1 tvg-id=\"Canal25Ayacucho.pe@SD\" tvg-name=\"Canal 25 Ayacucho\" tvg-logo=\"https://i.imgur.com/lU02cWc.png\" tvg-country=\"PE\" tvg-chno=\"1693\" group-title=\"Perú\",1693 - Canal 25 Ayacucho",
           "number": 3687,
           "media": {
-            "width": 1280,
-            "height": 720,
-            "video_codec": "h264",
-            "audio_codec": "aac",
-            "sample_seconds": 15.0,
-            "frames": 446,
-            "black_seconds": 0,
-            "freeze_seconds": 0,
-            "silence_seconds": 0
+            "reason": "ffprobe no disponible o sin acceso"
           }
         }
       ],
@@ -99143,15 +99115,15 @@
           "url": "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:30:01+00:00",
+          "last_check": "2026-12-17T06:59:35+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:30:01+00:00",
+          "last_ok": "2026-12-17T06:59:35+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"UcayalinadeTelevision.pe@SD\" tvg-name=\"Ucayalina de Television\" tvg-logo=\"https://i.imgur.com/jBhfcqy.png\" tvg-country=\"PE\" tvg-chno=\"1746\" group-title=\"Perú\",1746 - Ucayalina de Television",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 2
           },
           "source_urls": [
@@ -99167,7 +99139,7 @@
             "height": 1080,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.01,
+            "sample_seconds": 15.02,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -100877,15 +100849,15 @@
           "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:26+00:00",
+          "last_check": "2026-12-17T06:58:55+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:26+00:00",
+          "last_ok": "2026-12-17T06:58:55+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"VepacoTV.ve@SD\" tvg-name=\"Vepaco TV\" tvg-logo=\"https://i.imgur.com/0bqJksL.png\" tvg-country=\"VE\" tvg-chno=\"1774\" group-title=\"Venezuela\",1774 - Vepaco TV",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -106038,8 +106010,8 @@
           "url": "https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
           "approved": true,
           "state": "suspect",
-          "last_check": "2026-12-16T12:29:57+00:00",
-          "failures": 1,
+          "last_check": "2026-12-17T06:59:26+00:00",
+          "failures": 2,
           "last_ok": "2026-12-15T19:40:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -106047,7 +106019,7 @@
           "options": [],
           "stats": {
             "ok": 5,
-            "fail": 2
+            "fail": 3
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -106069,7 +106041,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 447,
+            "frames": 448,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 15.02,
@@ -107245,15 +107217,15 @@
           "url": "https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:51+00:00",
+          "last_check": "2026-12-17T06:59:26+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:51+00:00",
+          "last_ok": "2026-12-17T06:59:26+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AMGTV.us@SD\" tvg-name=\"AMG TV\" tvg-logo=\"https://i.imgur.com/m5Anun9.png\" tvg-country=\"US\" tvg-chno=\"1876\" group-title=\"Estados Unidos\",1876 - AMG TV",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -107431,15 +107403,15 @@
           "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:41+00:00",
+          "last_check": "2026-12-17T06:59:07+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:41+00:00",
+          "last_ok": "2026-12-17T06:59:07+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AnimationPlus.us@SD\" tvg-name=\"Animation+\" tvg-logo=\"https://i.imgur.com/OIFK6JB.png\" tvg-country=\"US\" tvg-chno=\"1879\" group-title=\"Estados Unidos\",1879 - Animation+",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 1
           },
           "source_urls": [
@@ -107461,7 +107433,7 @@
             "height": 1080,
             "video_codec": "h264",
             "audio_codec": "aac",
-            "sample_seconds": 15.01,
+            "sample_seconds": 15.0,
             "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
@@ -110504,15 +110476,15 @@
           "url": "https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:10+00:00",
+          "last_check": "2026-12-17T06:58:55+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:10+00:00",
+          "last_ok": "2026-12-17T06:58:55+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"ChefChampion.us@SD\" tvg-name=\"Chef Champion\" tvg-logo=\"https://i.imgur.com/15a9pG9.png\" tvg-country=\"US\" tvg-chno=\"1929\" group-title=\"Estados Unidos\",1929 - Chef Champion",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -113221,15 +113193,15 @@
           "url": "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:41+00:00",
+          "last_check": "2026-12-17T06:59:16+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:41+00:00",
+          "last_ok": "2026-12-17T06:59:16+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Tooncast.us@Panregional\" tvg-name=\"Tooncast\" tvg-logo=\"https://i.imgur.com/3yXRbQy.png\" tvg-country=\"US\" tvg-chno=\"1974\" group-title=\"Estados Unidos\",1974 - Tooncast",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -113251,7 +113223,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 449,
+            "frames": 450,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -114135,8 +114107,8 @@
           "url": "https://bcovlive-a.akamaihd.net/469e448f034b4d46afa4bcac53297d60/eu-central-1/6057955885001/playlist_dvr.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:29:10+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:58:55+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -114146,7 +114118,7 @@
           ],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -114788,15 +114760,15 @@
           "url": "https://avantstreaming.es/hls/canal3.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:26+00:00",
+          "last_check": "2026-12-17T06:59:07+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:26+00:00",
+          "last_ok": "2026-12-17T06:59:07+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"Canal3TVBiar.es@SD\" tvg-name=\"Canal 3 TV Biar\" tvg-logo=\"https://i.imgur.com/cnKCZkK.png\" tvg-country=\"ES\" tvg-chno=\"2000\" group-title=\"España\",2000 - Canal 3 TV Biar",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -114819,7 +114791,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 371,
+            "frames": 373,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -115797,8 +115769,8 @@
           "url": "https://fast-channels.atresmedia.com/648f47f7a2ffb0e40aeff3ad/648f47f7a2ffb0e40aeff3ad.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:29:11+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:58:55+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -115808,7 +115780,7 @@
           ],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -115849,8 +115821,8 @@
           "url": "https://daqnsnf5phf17.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sde7fypd1420w-prod/fast-channel-elconfidencial/fast-channel-elconfidencial.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:29:57+00:00",
-          "failures": 8,
+          "last_check": "2026-12-17T06:59:26+00:00",
+          "failures": 9,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -115860,7 +115832,7 @@
           ],
           "stats": {
             "ok": 0,
-            "fail": 7
+            "fail": 8
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -116747,15 +116719,15 @@
           "url": "https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:30:01+00:00",
+          "last_check": "2026-12-17T06:59:35+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:30:01+00:00",
+          "last_ok": "2026-12-17T06:59:35+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"FuerteventuraTV.es@SD\" tvg-name=\"Fuerteventura TV\" tvg-logo=\"https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png\" tvg-country=\"ES\" tvg-chno=\"2033\" group-title=\"España\",2033 - Fuerteventura TV",
           "options": [],
           "stats": {
-            "ok": 7,
+            "ok": 8,
             "fail": 0
           },
           "source_urls": [
@@ -118486,15 +118458,15 @@
           "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:10+00:00",
+          "last_check": "2026-12-17T06:58:44+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:10+00:00",
+          "last_ok": "2026-12-17T06:58:44+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"RealMadridTVEnglish.es@SD\" tvg-name=\"Real Madrid TV English\" tvg-logo=\"https://i.imgur.com/5pMo7dL.png\" tvg-country=\"ES\" tvg-chno=\"2065\" group-title=\"España\",2065 - Real Madrid TV English",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -118516,7 +118488,7 @@
             "video_codec": "h264",
             "audio_codec": "aac",
             "sample_seconds": 15.0,
-            "frames": 366,
+            "frames": 359,
             "black_seconds": 0,
             "freeze_seconds": 0,
             "silence_seconds": 0
@@ -121945,15 +121917,15 @@
           "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:29:47+00:00",
+          "last_check": "2026-12-17T06:59:22+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:29:47+00:00",
+          "last_ok": "2026-12-17T06:59:22+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"CanalMultivision.do@SD\" tvg-name=\"Canal Multivision\" tvg-logo=\"https://i.imgur.com/puOrL7B.jpg\" tvg-country=\"DO\" tvg-chno=\"2123\" group-title=\"República Dominicana\",2123 - Canal Multivision",
           "options": [],
           "stats": {
-            "ok": 6,
+            "ok": 7,
             "fail": 0
           },
           "source_urls": [
@@ -123040,15 +123012,15 @@
           "url": "https://novacasthd.com/hls/azatvhn/index.m3u8",
           "approved": true,
           "state": "ok",
-          "last_check": "2026-12-16T12:30:12+00:00",
+          "last_check": "2026-12-17T06:59:38+00:00",
           "failures": 0,
-          "last_ok": "2026-12-16T12:30:12+00:00",
+          "last_ok": "2026-12-17T06:59:38+00:00",
           "samsung": "",
           "source": "Paraguay.m3u existente",
           "header": "#EXTINF:-1 tvg-id=\"AZATVHD.hn@SD\" tvg-name=\"AZA TV HD\" tvg-logo=\"https://i.imgur.com/Jytpy32.png\" tvg-country=\"HN\" tvg-chno=\"2142\" group-title=\"Honduras\",2142 - AZA TV HD",
           "options": [],
           "stats": {
-            "ok": 5,
+            "ok": 6,
             "fail": 1
           },
           "source_urls": [
@@ -123076,8 +123048,8 @@
           "url": "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8",
           "approved": true,
           "state": "failed",
-          "last_check": "2026-12-16T12:30:12+00:00",
-          "failures": 7,
+          "last_check": "2026-12-17T06:59:38+00:00",
+          "failures": 8,
           "last_ok": "",
           "samsung": "",
           "source": "Paraguay.m3u existente",
@@ -123085,7 +123057,7 @@
           "options": [],
           "stats": {
             "ok": 0,
-            "fail": 6
+            "fail": 7
           },
           "source_urls": [
             "Paraguay.m3u existente",
@@ -129059,15 +129031,15 @@
   "source_stats": {
     "https://iptv-org.github.io/iptv/countries/py.m3u": {
       "discoveries": 8,
-      "ok": 2105,
-      "fail": 1459,
+      "ok": 2119,
+      "fail": 1472,
       "last": "2026-12-17T00:57:31+00:00",
       "errors": 0
     },
     "https://iptv-org.github.io/iptv/index.m3u": {
       "discoveries": 252,
-      "ok": 8755,
-      "fail": 3008,
+      "ok": 8797,
+      "fail": 3031,
       "last": "2026-12-17T00:57:27+00:00",
       "errors": 0
     },
@@ -129929,7 +129901,7 @@
       "until": 0
     },
     "cdn.jwplayer.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 1797487754
     },
     "d2e809bgs49c6y.cloudfront.net": {
@@ -129941,15 +129913,15 @@
       "until": 1797490942
     },
     "video.wilohosting.com": {
-      "streak": 1,
+      "streak": 0,
       "until": 0
     },
     "video.hostingcaaguazu.com": {
-      "streak": 2,
+      "streak": 0,
       "until": 0
     },
     "america-live.argosworkspace.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "alba-py-c9n-c9n.stream.mediatiquestream.com": {
@@ -129981,7 +129953,7 @@
       "until": 0
     },
     "guapa-live.argosworkspace.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "www.desde-paraguay.com": {
@@ -130065,8 +130037,8 @@
       "until": 0
     },
     "190.108.83.69": {
-      "streak": 2,
-      "until": 1797479231
+      "streak": 0,
+      "until": 1797494223
     },
     "copacoradios.desdeparaguay.net": {
       "streak": 0,
@@ -130093,11 +130065,11 @@
       "until": 1797490942
     },
     "live-evg10.tv360.bitel.com.pe": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "app.ncare.live": {
-      "streak": 1,
+      "streak": 2,
       "until": 1797367012
     },
     "livestream.telvue.com": {
@@ -130113,7 +130085,7 @@
       "until": 0
     },
     "stream.arcast.com.ar": {
-      "streak": 1,
+      "streak": 0,
       "until": 0
     },
     "5c0956165db0b.streamlock.net": {
@@ -130129,7 +130101,7 @@
       "until": 0
     },
     "live-evg8.tv360.bitel.com.pe": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "5fc584f3f19c9.streamlock.net": {
@@ -130413,7 +130385,7 @@
       "until": 1797431368
     },
     "vs20.live.opencaster.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "redirector.rudo.video": {
@@ -130545,7 +130517,7 @@
       "until": 0
     },
     "fast-channels.atresmedia.com": {
-      "streak": 1,
+      "streak": 2,
       "until": 1797484226
     },
     "amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv": {
@@ -130585,7 +130557,7 @@
       "until": 0
     },
     "streaming.trece.com.py": {
-      "streak": 1,
+      "streak": 2,
       "until": 1797481556
     },
     "tv.mitvparaguay.com": {
@@ -130597,7 +130569,7 @@
       "until": 0
     },
     "45.55.127.106": {
-      "streak": 1,
+      "streak": 2,
       "until": 1797484226
     },
     "strm.unicanal.com.py": {
@@ -130605,7 +130577,7 @@
       "until": 0
     },
     "inliveserver.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 1797487754
     },
     "avm.ecuamedia.net": {
@@ -132121,7 +132093,7 @@
       "until": 0
     },
     "5ad482a77183d.streamlock.net": {
-      "streak": 0,
+      "streak": 1,
       "until": 0
     },
     "amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv": {
@@ -133285,7 +133257,7 @@
       "until": 0
     },
     "tv.webmedialive.com": {
-      "streak": 1,
+      "streak": 2,
       "until": 1797427604
     },
     "cdnlive.codev8.net": {
@@ -133609,7 +133581,7 @@
       "until": 0
     },
     "acentotv01.streamprolive.com": {
-      "streak": 0,
+      "streak": 1,
       "until": 1797427604
     },
     "tv.kaludecolombia.com": {
@@ -133617,7 +133589,7 @@
       "until": 0
     },
     "bcovlive-a.akamaihd.net": {
-      "streak": 0,
+      "streak": 1,
       "until": 1797427604
     },
     "avantstreaming.es": {
@@ -133644,22 +133616,22 @@
   "last_browser": 1797469361,
   "publication_version": "b40abcc2675377c4dc0c612c3992a4e74b49589e6bd41299a22a93eec920d450",
   "last_summary": {
-    "checked": 118,
-    "recovered": 3,
+    "checked": 102,
+    "recovered": 2,
     "new_candidates": 0,
     "browser_tests": 0,
     "waiting": 115,
     "published": 1404,
     "samsung_ok": 56,
     "py_signals": 56,
-    "checker_ok": 1254,
-    "legacy_or_grace": 94,
+    "checker_ok": 1252,
+    "legacy_or_grace": 96,
     "events_excluded": 120,
     "py_channels": 168,
     "py_with_signal": 53,
     "visible_total": 1519,
     "pending_approval": 320,
-    "local_retest": 46,
+    "local_retest": 47,
     "espn_published": 8,
     "groups_configured": 29,
     "groups_visible": 28,
@@ -133696,8 +133668,8 @@
       "Puerto Rico": 9,
       "Centroamérica": 6
     },
-    "previous_total": 1518,
-    "drop_fraction": -0.001,
+    "previous_total": 1519,
+    "drop_fraction": 0.0,
     "number_conflicts": 79,
     "identity_flags": 0,
     "epg_programmes": 0,
