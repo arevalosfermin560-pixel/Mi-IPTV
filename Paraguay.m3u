@@ -90,9 +90,9 @@ https://nanduti.b-cdn.net/Source.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-054" tvg-name="Ñandutí TV" tvg-chno="2357",2357 - Ñandutí TV (alternativa 2357)
 https://nanduti.b-cdn.net/720p.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="58",058 - Next HD
-https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="2358",2358 - Next HD (alternativa 2358)
 https://edge.enhdtv.com/nexthd/index.m3u8
+#EXTINF:-1 group-title="Paraguay" tvg-id="PY-056" tvg-name="Next HD" tvg-chno="59",059 - Next HD (alternativa 59)
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-058" tvg-name="NPY" tvg-chno="60",060 - NPY
 https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 group-title="Paraguay" tvg-id="PY-059" tvg-name="Oasis TV" tvg-chno="62",062 - Oasis TV
@@ -2971,6 +2971,8 @@ https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8
 https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QghtwMB.jpeg" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-cdd3db4c9c090c7a" tvg-name="OEPM TV" tvg-chno="2140",2140 - OEPM TV
 https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RUIyD9a.png" tvg-country="DO" group-title="República Dominicana" tvg-id="INT-6aba774f222e8a22" tvg-name="Onda TV" tvg-chno="2141",2141 - Onda TV
+https://cnn.hostlagarto.com/ondatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jytpy32.png" tvg-country="HN" group-title="Honduras" tvg-id="INT-ff7931c6e1164c60" tvg-name="AZA TV HD" tvg-chno="2142",2142 - AZA TV HD
 https://novacasthd.com/hls/azatvhn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sxFh1dw.png" tvg-country="HN" group-title="Honduras" tvg-id="INT-e308d76c871d811f" tvg-name="Azteca Honduras" tvg-chno="2144",2144 - Azteca Honduras
