@@ -2001,10 +2001,10 @@ https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5
 https://v2.tustreaming.cl/catvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" tvg-country="CL" group-title="Chile" tvg-id="INT-5495bfc5143300ad" tvg-name="CampusTV" tvg-chno="1523",1523 - CampusTV
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
-http://181.78.79.131:8000/play/a0n4
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1526",1526 - Canal 13 (alternativa 1526)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" tvg-country="CL" group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="1525",1525 - Canal 13
 https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
+#EXTINF:-1 group-title="Chile" tvg-id="INT-c9567866c1a9c139" tvg-name="Canal 13" tvg-chno="3531",3531 - Canal 13 (alternativa 3531)
+http://181.78.79.131:8000/play/a0n4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL" group-title="Chile" tvg-id="INT-b203437c2d2e4c17" tvg-name="Canal 2 Quellon" tvg-chno="1530",1530 - Canal 2 Quellon
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dgUHqrQ.png" tvg-country="CL" group-title="Chile" tvg-id="INT-999bacc718b436a3" tvg-name="Canal 30 Loncomilla" tvg-chno="1532",1532 - Canal 30 Loncomilla
@@ -2973,6 +2973,8 @@ https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 https://viewhn.com/chtv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hxGvZ77.png" tvg-country="HN" group-title="Honduras" tvg-id="INT-9e3013e305d36d66" tvg-name="Globo TV" tvg-chno="2148",2148 - Globo TV
 https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cteBdAJ.jpg" tvg-country="HN" group-title="Honduras" tvg-id="INT-c4a18dd21e2934b6" tvg-name="Guayape TV" tvg-chno="2149",2149 - Guayape TV
+https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-country="HN" group-title="Honduras" tvg-id="INT-1256b65d3356a049" tvg-name="Multicable TV Las Vegas" tvg-chno="2150",2150 - Multicable TV Las Vegas
 https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-country="HN" group-title="Honduras" tvg-id="INT-0c2e4030b180f019" tvg-name="Multicable TV Morazan" tvg-chno="2151",2151 - Multicable TV Morazan
