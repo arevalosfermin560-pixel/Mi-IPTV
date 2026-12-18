@@ -583,6 +583,8 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master
 http://181.78.79.131:8000/play/a0su
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FJBL6zI.png" tvg-country="GE" group-title="Desde Internet" tvg-id="INT-0371034e1d327fdc" tvg-name="2 TV" tvg-chno="4503",4503 - 2 TV
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8qQouTW.jpg" tvg-country="IQ" group-title="Desde Internet" tvg-id="INT-2cfaddcc876c7d76" tvg-name="Al Iraqia" tvg-chno="4511",4511 - Al Iraqia
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/otAHLRo.png" tvg-country="AE" group-title="Desde Internet" tvg-id="INT-06015be8f8622278" tvg-name="Al Shallal TV" tvg-chno="4515",4515 - Al Shallal TV
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9fWY09U.png" tvg-country="AW" group-title="Desde Internet" tvg-id="INT-1ce90ef5ae243d14" tvg-name="Aruba.TV" tvg-chno="4522",4522 - Aruba.TV
@@ -595,6 +597,8 @@ https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 https://stream.it-innov.com/cam10tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QQSSMZx.png" tvg-country="GR" group-title="Desde Internet" tvg-id="INT-219d5f6dc8c9a186" tvg-name="Ecclesia TV" tvg-chno="4567",4567 - Ecclesia TV
 https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4ClnG0x.png" tvg-country="BJ" group-title="Desde Internet" tvg-id="INT-2a2db5d77b7ea8c1" tvg-name="Eden TV" tvg-chno="4569",4569 - Eden TV
+https://rtmp.edentv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-country="CZ" group-title="Desde Internet" tvg-id="INT-2101c16b70cd10ec" tvg-name="Elektrika TV" tvg-chno="4571" tvg-logo="",4571 - Elektrika TV
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3g3yjAq.png" tvg-country="GR" group-title="Desde Internet" tvg-id="INT-01de7ed004c8ba41" tvg-name="ENA Channel" tvg-chno="4572",4572 - ENA Channel
@@ -607,6 +611,8 @@ https://stream.moranettv.hu/live/index.m3u8
 https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SVJiXxh.png" tvg-country="AT" group-title="Desde Internet" tvg-id="INT-1ed725bc2ef2c2d8" tvg-name="R9" tvg-chno="4622",4622 - R9
 https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" tvg-country="AF" group-title="Desde Internet" tvg-id="INT-27f591302d92072b" tvg-name="RTA Education" tvg-chno="4631",4631 - RTA Education
+https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MIampxZ.png" tvg-country="HR" group-title="Desde Internet" tvg-id="INT-01fa330d03f6b8cd" tvg-name="SBTV" tvg-chno="4640",4640 - SBTV
 https://live.leveex.hr/hls/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3CNvYUN.png" tvg-country="NZ" group-title="Desde Internet" tvg-id="INT-03d054ff006044f5" tvg-name="Te Reo" tvg-chno="4648",4648 - Te Reo
@@ -617,6 +623,8 @@ https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QpWjbMq.png" group-title="Desde Internet" tvg-id="INT-09c68476c32c0e8f" tvg-name="SSBC TV" tvg-chno="13542",13542 - SSBC TV
 http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8CtrYVb.png" tvg-country="TR" tvg-language="Turkish" group-title="Desde Internet" tvg-id="INT-2ba527e04a54c90b" tvg-name="TV 1 (Turkiye)" tvg-chno="14185",14185 - TV 1 (Turkiye)
+https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/csBNi2L.png" tvg-country="CL" group-title="Cine y series" tvg-id="INT-5b8f684f96b1e846" tvg-name="13T" tvg-chno="315",315 - 13T
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-country="US" group-title="Cine y series" tvg-id="INT-e9df6bf6924d48cf" tvg-name="30A TV Classic Movies" tvg-chno="316" tvg-logo="",316 - 30A TV Classic Movies
@@ -2801,6 +2809,8 @@ https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
 https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-country="US" group-title="Estados Unidos" tvg-id="INT-351c5158fa71aedb" tvg-name="TUDN" tvg-chno="1975",1975 - TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-logo="https://teleonline.org/wp-content/uploads/2019/02/miamitv.png" group-title="Estados Unidos" tvg-id="INT-29b62bba040f958b" tvg-name="Miami TV" tvg-chno="8286",8286 - Miami TV
+https://59ec5453559f0.streamlock.net/LIVE1/LIVE/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VSTgXsh.png" tvg-country="ES" group-title="España" tvg-id="INT-24660169dfce30fa" tvg-name="12tv" tvg-chno="1976",1976 - 12tv
 https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
 #EXTINF:-1 tvg-country="ES" group-title="España" tvg-id="INT-8023e84ec20e7e05" tvg-name="28 kanala" tvg-chno="1977" tvg-logo="",1977 - 28 kanala
@@ -2965,10 +2975,14 @@ https://5f71743aa95e4.streamlock.net:1936/Condavision/_definst_/endirecto/playli
 https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/radiotelevisionmogan/picture?width=200&amp;height=200" group-title="España" tvg-id="INT-271606f153750b75" tvg-name="RTV Mogán" tvg-chno="8141",8141 - RTV Mogán
 https://cloudvideo.servers10.com:8081/8028/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/calimafm/picture?width=200&amp;height=200" group-title="España" tvg-id="INT-297a5833a1bcc8d2" tvg-name="Radio Calima TV" tvg-chno="8148",8148 - Radio Calima TV
+https://nrvideo1.newradio.it:443/calimafm/calimafm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/tvhellin/picture?width=200&amp;height=200" group-title="España" tvg-id="INT-1d8bb36cff10d774" tvg-name="TV Hellín" tvg-chno="8153",8153 - TV Hellín
 https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/104927246235553/picture?width=200&amp;height=200" group-title="España" tvg-id="INT-0176858f91cd84b4" tvg-name="Visión 6 TV" tvg-chno="8155",8155 - Visión 6 TV
 https://streaming.proceso.info:8888/vision6-web/stream.m3u8
+#EXTINF:-1 tvg-logo="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/7b1fb076dbeb487ebc107950baeaa583/Images/30706a728c58462a92dc464334a0cd9b" group-title="España" tvg-id="INT-2cf5beec5ade2ef7" tvg-name="Canal Terrassa" tvg-chno="8171",8171 - Canal Terrassa
+https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/liratvlive/picture?width=200&amp;height=200" group-title="España" tvg-id="INT-130734fef199f515" tvg-name="LIRA TV" tvg-chno="8202",8202 - LIRA TV
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://teleonline.org/wp-content/uploads/tlo-logos/telemadrid-int-ee2c9075.png" group-title="España" tvg-id="INT-1cd82ea14bc11055" tvg-name="Telemadrid INT" tvg-chno="8203",8203 - Telemadrid INT
@@ -3149,10 +3163,18 @@ https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/mast
 https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-country="CM" tvg-language="English" group-title="Todos los países" tvg-id="INT-18a35f193eec589f" tvg-name="ACN TV" tvg-chno="5036" tvg-logo="",5036 - ACN TV
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2d1263fdbf5e2d8d" tvg-name="DW Español" tvg-chno="5066" tvg-logo="",5066 - DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-2835fde43a9f56ca" tvg-name="NDR Fernsehen Schleswig-Holstein" tvg-chno="5073" tvg-logo="",5073 - NDR Fernsehen Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 tvg-country="DK" tvg-language="Danish" group-title="Todos los países" tvg-id="INT-2a64c8073270bbb7" tvg-name="Folketinget TV" tvg-chno="5087" tvg-logo="https://i.imgur.com/RqQDUzX.png",5087 - Folketinget TV
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-country="EE" tvg-language="Russian;Estonian" group-title="Todos los países" tvg-id="INT-02e465d7846ac010" tvg-name="ETV+" tvg-chno="5090" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png",5090 - ETV+
 https://sb.err.ee/live/etvpluss.m3u8
 #EXTINF:-1 tvg-country="ES" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-1fa9a367cd78c2bd" tvg-name="Oizmendi Telebista" tvg-chno="5106" tvg-logo="",5106 - Oizmendi Telebista
 https://zuzenean.oizmendi.eus/hls/z.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-284fc8e51ef030d4" tvg-name="Euronews Russian" tvg-chno="5128" tvg-logo="",5128 - Euronews Russian
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-country="IL" tvg-language="Hebrew" group-title="Todos los países" tvg-id="INT-19a316bd0cce0044" tvg-name="Kan 11" tvg-chno="5155" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png",5155 - Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="IN" tvg-language="Assamese" group-title="Todos los países" tvg-id="INT-25e7cec1b6fc10dd" tvg-name="Prag News" tvg-chno="5165" tvg-logo="",5165 - Prag News
@@ -3161,16 +3183,26 @@ https://hls.pragnews.com/master.m3u8
 https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-country="IQ" tvg-language="Kurdish" group-title="Todos los países" tvg-id="INT-20800a00722f2732" tvg-name="Rudaw TV" tvg-chno="5177" tvg-logo="",5177 - Rudaw TV
 https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-country="IR" tvg-language="Persian" group-title="Todos los países" tvg-id="INT-2bcc2635c49e5a38" tvg-name="AVA Family" tvg-chno="5181" tvg-logo="",5181 - AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-language="Persian" group-title="Todos los países" tvg-id="INT-01e573e6a409b5ca" tvg-name="AVA Series" tvg-chno="5182" tvg-logo="",5182 - AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-country="IR" tvg-language="Persian" group-title="Todos los países" tvg-id="INT-2b3feea47d325429" tvg-name="Meta Film TV" tvg-chno="5184" tvg-logo="",5184 - Meta Film TV
+https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="IS" tvg-language="Icelandic" group-title="Todos los países" tvg-id="INT-20c72cbdd5d5acda" tvg-name="Visir" tvg-chno="5188" tvg-logo="",5188 - Visir
 https://live.visir.is/hls-live/visir.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-2100775b02855c5e" tvg-name="TeleMia" tvg-chno="5202" tvg-logo="",5202 - TeleMia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
 #EXTINF:-1 tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-08eb114d27fd4590" tvg-name="TV2000" tvg-chno="5205" tvg-logo="",5205 - TV2000
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-country="KE" tvg-language="English" group-title="Todos los países" tvg-id="INT-2a0a8835349c0d19" tvg-name="Kameme TV" tvg-chno="5208" tvg-logo="",5208 - Kameme TV
+https://kamemetv.co.ke/hls/ktv.m3u8
+#EXTINF:-1 tvg-country="KH" tvg-language="Khmer" group-title="Todos los países" tvg-id="INT-2977f0d0bf1c4db5" tvg-name="ARDB TV" tvg-chno="5210" tvg-logo="",5210 - ARDB TV
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-1758f8f68f16e5b2" tvg-name="HLAN-DTV" tvg-chno="5216" tvg-logo="",5216 - HLAN-DTV
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-country="LT" tvg-language="Lithuanian" group-title="Todos los países" tvg-id="INT-27fad4131124322c" tvg-name="LRT Lituanica" tvg-chno="5231" tvg-logo="",5231 - LRT Lituanica
+https://stream-live.lrt.lt/lituanica/master.m3u8
 #EXTINF:-1 tvg-country="LU" tvg-language="English" group-title="Todos los países" tvg-id="INT-216a2f7b7bfd23c9" tvg-name="Today Radio" tvg-chno="5241" tvg-logo="",5241 - Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
 #EXTINF:-1 tvg-country="MD" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-1e930f2a94340c9a" tvg-name="Busuioc TV" tvg-chno="5245" tvg-logo="",5245 - Busuioc TV
@@ -3199,6 +3231,8 @@ https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.sm
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-1ec2f9c398a76e74" tvg-name="ANTENNA Action Comedy" tvg-chno="5344" tvg-logo="",5344 - ANTENNA Action Comedy
 https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-29f5200b0cfb09fc" tvg-name="ANTENNA Crime" tvg-chno="5351" tvg-logo="",5351 - ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-1445183d706087e9" tvg-name="Istoki" tvg-chno="5374" tvg-logo="",5374 - Istoki
 https://istoki.tv/live/stream1/playlist.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-language="Thai;English" group-title="Todos los países" tvg-id="INT-104922396fb3cdfd" tvg-name="DLTV 10" tvg-chno="5394" tvg-logo="",5394 - DLTV 10
@@ -3229,6 +3263,8 @@ http://video.ct-n.com/live/ctnstream/playlist_DVR.m3u8
 https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-26c7ef07b8182512" tvg-name="Sound View Community Media" tvg-chno="5489" tvg-logo="",5489 - Sound View Community Media
 https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-2c73fe85fb4ff725" tvg-name="WCOT" tvg-chno="5492" tvg-logo="",5492 - WCOT
+https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-096210a725bd3122" tvg-name="Whiplash" tvg-chno="5493" tvg-logo="",5493 - Whiplash
 https://cdn.whiplash.cc/whiplash/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-0cc694fe96f80460" tvg-name="World Channel" tvg-chno="5497" tvg-logo="",5497 - World Channel
@@ -3251,6 +3287,8 @@ https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u
 https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AJrUPze.png" tvg-country="AT" tvg-language="German" group-title="Todos los países" tvg-id="INT-05ae1eaba84605db" tvg-name="Steiermark TV" tvg-chno="5560",5560 - Steiermark TV
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd4/playlist.m3u8?ref=
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/TIROL_TV_Logo_2019.png/960px-TIROL_TV_Logo_2019.png" tvg-country="AT" tvg-language="German" group-title="Todos los países" tvg-id="INT-2a7c6947ca61bb92" tvg-name="Tirol TV" tvg-chno="5561",5561 - Tirol TV
+https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.dg.church/media/objects/tile-dgradio.jpg" tvg-country="AU" tvg-language="English" group-title="Todos los países" tvg-id="INT-1ca7df44625273de" tvg-name="DG:Radio" tvg-chno="5564",5564 - DG:Radio
 https://mdn.dg.church/683c0cb036885-1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bkQrXjB.png" tvg-country="AW" tvg-language="Dutch;English" group-title="Todos los países" tvg-id="INT-056588d12ac47b61" tvg-name="Power 101.7 FM" tvg-chno="5571",5571 - Power 101.7 FM
@@ -3277,6 +3315,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u
 https://api.albayane.ci/streams/tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oo5vDBv.png" tvg-country="CL" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-07eac1b20a5523af" tvg-name="NCTV" tvg-chno="5690",5690 - NCTV
 https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" tvg-country="CL" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2baf607e6185b84c" tvg-name="Thema Television" tvg-chno="5706",5706 - Thema Television
+https://unlimited6-cl.dps.live/thema/thema.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0bFVvKj.png" tvg-country="CL" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0e9a7f5f801faa10" tvg-name="VTV Valle de Aconcagua" tvg-chno="5715",5715 - VTV Valle de Aconcagua
 https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="CM" tvg-language="English" group-title="Todos los países" tvg-id="INT-26e2f8e961c58577" tvg-name="Allo Cine" tvg-chno="5716" tvg-logo="",5716 - Allo Cine
@@ -3285,6 +3325,8 @@ https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XCTZkoq.png" tvg-country="CN" tvg-language="Chinese" group-title="Todos los países" tvg-id="INT-1e3a7b6fd3d2851b" tvg-name="VoA TV China" tvg-chno="5724",5724 - VoA TV China
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" tvg-country="CN" tvg-language="Chinese" group-title="Todos los países" tvg-id="INT-28bb188f219a9cd7" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-chno="5730",5730 - Yichang Sanxia Travel & Life Channel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zAYtbYi.png" tvg-country="CO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-178f520fd5248527" tvg-name="Canal Capital" tvg-chno="5735",5735 - Canal Capital
 https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rfnFqU3.png" tvg-country="CO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0eb510e3c556caeb" tvg-name="Canal Oracion Con Son" tvg-chno="5736",5736 - Canal Oracion Con Son
@@ -3303,6 +3345,8 @@ https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png" tvg-country="CZ" tvg-language="Czech" group-title="Todos los países" tvg-id="INT-23ef9e80be137d54" tvg-name="TV Noe" tvg-chno="17086",17086 - TV Noe (alternativa 1)
 https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6FHl9B1.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-2a6b9c8219137ba6" tvg-name="Erz-TV Stollberg" tvg-chno="5787",5787 - Erz-TV Stollberg
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/io7cJ1Z.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-1282f769c8e3ce6c" tvg-name="KulturMD" tvg-chno="5795",5795 - KulturMD
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lt7xNWW.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-1239b3ae84e71bd5" tvg-name="Munchen TV" tvg-chno="5801",5801 - Munchen TV
@@ -3313,6 +3357,8 @@ https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3
 https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/easmJUw.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-125bebda11cc32a7" tvg-name="Sachsen Fernsehen Leipzig" tvg-chno="5824",5824 - Sachsen Fernsehen Leipzig
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3TgBg9v.jpg" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-2c234e9519ac129e" tvg-name="Seenluft24" tvg-chno="5825",5825 - Seenluft24
+https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g4QeXwF.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-0a892285f61116e8" tvg-name="Sonnenklar TV" tvg-chno="5826",5826 - Sonnenklar TV
 http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G0cImlU.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-0e42bf70d51e0e48" tvg-name="teltOwkanal" tvg-chno="5829",5829 - teltOwkanal
@@ -3321,6 +3367,8 @@ https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/
 https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" tvg-country="DE" tvg-language="German" group-title="Todos los países" tvg-id="INT-1f81ab5344246f5f" tvg-name="WDR Fernsehen (Munster)" tvg-chno="5844",5844 - WDR Fernsehen (Munster)
 https://wdrlokalzeit.akamaized.net/hls/live/2018025-b/wdrlz_muensterland/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cEOpXU6.png" tvg-country="DK" tvg-language="Danish" group-title="Todos los países" tvg-id="INT-2bf54179b9054fb7" tvg-name="TV 2/Bornholm" tvg-chno="5850",5850 - TV 2/Bornholm
+https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
 #EXTINF:-1 tvg-logo="https://lahoratv.org/imagen/lahora.jpeg" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0aabf493901ea43a" tvg-name="La Hora TV" tvg-chno="5861",5861 - La Hora TV
 https://edge.enhdtv.com/8206/index.m3u8
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/navarrete.png" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-02d49504c198b899" tvg-name="Navarrete Television" tvg-chno="5872",5872 - Navarrete Television
@@ -3337,6 +3385,8 @@ https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0d45a39e031bec26" tvg-name="TVN" tvg-chno="5912",5912 - TVN
 https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RvfNxIw.png" tvg-country="DZ" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-287c43a233cfdfeb" tvg-name="Bahia TV" tvg-chno="5921",5921 - Bahia TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/33rf7KV.png" tvg-country="DZ" tvg-language="Arabic;French" group-title="Todos los países" tvg-id="INT-0b2d0592d9283aa1" tvg-name="Echorouk TV" tvg-chno="5923",5923 - Echorouk TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/C0TCA1s.png" tvg-country="DZ" tvg-language="Arabic;French" group-title="Todos los países" tvg-id="INT-0211e914c55410a3" tvg-name="Ennahar TV" tvg-chno="5925",5925 - Ennahar TV
@@ -3345,12 +3395,16 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ligysaM.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0d162b01e52cd789" tvg-name="UCSG TV" tvg-chno="5939",5939 - UCSG TV
 https://webcato.laouy.win/canal/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" tvg-country="EG" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-2857aa414086dfe7" tvg-name="Aghapy TV" tvg-chno="5945",5945 - Aghapy TV
+https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vortgm7.png" tvg-country="ES" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-156abf161c52f558" tvg-name="Dejate de Historias TV" tvg-chno="5955",5955 - Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-country="ES" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0e2a13a64fec1ce7" tvg-name="EWTN Espana" tvg-chno="5958",5958 - EWTN Espana
 https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-country="ES" tvg-language="English" group-title="Todos los países" tvg-id="INT-0b9b15799b6ea555" tvg-name="Real Madrid TV English" tvg-chno="5964",5964 - Real Madrid TV English
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-country="ES" tvg-language="Galician" group-title="Todos los países" tvg-id="INT-29877b0f4a2a34bf" tvg-name="TVG Cativos" tvg-chno="5971",5971 - TVG Cativos
+https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BFbCyfY.png" tvg-country="FI" tvg-language="Finnish" group-title="Todos los países" tvg-id="INT-1d6b5829206d04cb" tvg-name="Nelonen" tvg-chno="5980",5980 - Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JyJNiXy.png" tvg-country="FI" tvg-language="Finnish" group-title="Todos los países" tvg-id="INT-0b2dea13fbf4b77d" tvg-name="Taivas TV7" tvg-chno="5982",5982 - Taivas TV7
@@ -3359,6 +3413,8 @@ https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lA9UFMG.png" tvg-country="FR" tvg-language="French" group-title="Todos los países" tvg-id="INT-05804d193de24391" tvg-name="Gong" tvg-chno="5994",5994 - Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kqYssbW.png" tvg-country="FR" tvg-language="French" group-title="Todos los países" tvg-id="INT-2a57b2c7257a50e7" tvg-name="Gulli" tvg-chno="5995",5995 - Gulli
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wmmEOza.png" tvg-country="FR" tvg-language="French" group-title="Todos los países" tvg-id="INT-18e5af7368e003eb" tvg-name="Mangas" tvg-chno="6001",6001 - Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" tvg-country="FR" tvg-language="French" group-title="Todos los países" tvg-id="INT-16727328dbe356c4" tvg-name="RT France" tvg-chno="6020",6020 - RT France
@@ -3371,12 +3427,16 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hQ0Q6nE.png" tvg-country="GP" tvg-language="French" group-title="Todos los países" tvg-id="INT-1cf285ddd0d7fef6" tvg-name="RHT Guadeloupe" tvg-chno="6058",6058 - RHT Guadeloupe
 https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xqa87lG.png" tvg-country="GR" tvg-language="Greek" group-title="Todos los países" tvg-id="INT-2bf4941955647246" tvg-name="Alert TV" tvg-chno="6060",6060 - Alert TV
+https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AeeeDUc.png" tvg-country="GR" tvg-language="Greek" group-title="Todos los países" tvg-id="INT-0b666a5c928ca8c2" tvg-name="Best TV" tvg-chno="6063",6063 - Best TV
 http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXbsPfB.png" tvg-country="GR" tvg-language="Greek" group-title="Todos los países" tvg-id="INT-23bca79b83ea746a" tvg-name="ERT News" tvg-chno="6064",6064 - ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/g0jPOcC.png" tvg-country="GR" tvg-language="Greek" group-title="Todos los países" tvg-id="INT-0e9a0c68599c037b" tvg-name="TRT" tvg-chno="6069",6069 - TRT
 https://av.hellasnet.tv/rst/trt/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4EbHIvf.png" tvg-country="HN" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2ac6ba40f3efa39f" tvg-name="JBN TV" tvg-chno="6085",6085 - JBN TV
+https://viewhn.com/jbn_live/enlace/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CnR2m66.png" tvg-country="HN" tvg-language="Spanish;English" group-title="Todos los países" tvg-id="INT-005535c4ada565d8" tvg-name="JEMR TV" tvg-chno="6086",6086 - JEMR TV
 https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I7GuToz.png" tvg-country="HN" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-1dc0a85c176b1351" tvg-name="Suyapa TV" tvg-chno="6093",6093 - Suyapa TV
@@ -3399,6 +3459,8 @@ https://v3.siar.us/ficomchannel/live/playlist.m3u8
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tfJo0SO.png" tvg-country="ID" tvg-language="Indonesian" group-title="Todos los países" tvg-id="INT-06be8ed55548868a" tvg-name="Magna Channel" tvg-chno="6110",6110 - Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1f0EC7t.png" tvg-country="ID" tvg-language="Indonesian" group-title="Todos los países" tvg-id="INT-2825b1d6121eba3e" tvg-name="TATV" tvg-chno="6115",6115 - TATV
+https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L3RA9Lv.png" tvg-country="IL" tvg-language="Hebrew" group-title="Todos los países" tvg-id="INT-06e4a788ea3a7a25" tvg-name="5Plus" tvg-chno="6123",6123 - 5Plus
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tTVOc31.png" tvg-country="IL" tvg-language="Hebrew" group-title="Todos los países" tvg-id="INT-105a9cc23fc2a4c0" tvg-name="Music IL" tvg-chno="6147",6147 - Music IL
@@ -3409,10 +3471,16 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil" group-title="Todos los países" tvg-id="INT-1471fe32d4631463" tvg-name="Angel TV" tvg-chno="6163",6163 - Angel TV
 https://cdn.pishow.tv/ott/live/453/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qKLEGU7.png" tvg-country="IN" tvg-language="Tamil;English" group-title="Todos los países" tvg-id="INT-2a0edc6330b4dd79" tvg-name="Angel TV (Indo-China)" tvg-chno="6171",6171 - Angel TV (Indo-China)
+https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-09303232406e22ee" tvg-name="Channel Divya" tvg-chno="6181",6181 - Channel Divya
 https://vg-pitaaratvlive.akamaized.net/v1/vglive-sk-906482/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k0WTQKi.png" tvg-country="IN" tvg-language="English" group-title="Todos los países" tvg-id="INT-0d012394e859c466" tvg-name="CVR English" tvg-chno="6189",6189 - CVR English
 https://cdn.pishow.tv/ott/live/425/master.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-2beb7038697c904d" tvg-name="DD Jharkhand" tvg-chno="6199",6199 - DD Jharkhand
+https://cdn.pishow.tv/ott/live/1617/master.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142790_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-2d6b47ec6eec4fa6" tvg-name="DD Madhya Pradesh" tvg-chno="6201",6201 - DD Madhya Pradesh
+https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142808_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Urdu;Hindi;English" group-title="Todos los países" tvg-id="INT-0efb863047b42fa3" tvg-name="DD Urdu" tvg-chno="6206",6206 - DD Urdu
 https://cdn.pishow.tv/ott/live/8/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jSedjXf.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-1967247fe657564d" tvg-name="Dheeran TV" tvg-chno="6208",6208 - Dheeran TV
@@ -3443,14 +3511,20 @@ https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8
 https://samitaorigin.tangotv.in/KHABARFAST/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NYXN8.png?lock=720x540" tvg-country="IN" tvg-language="Punjabi" group-title="Todos los países" tvg-id="INT-0221b6cf530c5503" tvg-name="Living India News" tvg-chno="6294",6294 - Living India News
 https://stream.ottlive.co.in/livingindia/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lxgXHx4.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-2bb27f14cc778318" tvg-name="Mastiii" tvg-chno="6308",6308 - Mastiii
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10" tvg-country="IN" group-title="Todos los países" tvg-id="INT-1d8164dc7c35963a" tvg-name="Media Today News HD" tvg-chno="6312",6312 - Media Today News HD
 https://live.skystream.in/live/mediatday/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s157588_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-0205f60b0b5fea33" tvg-name="NDTV India" tvg-chno="6335",6335 - NDTV India
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NE_Bharat24.png" tvg-country="IN" tvg-language="Assamese" group-title="Todos los países" tvg-id="INT-2c78cf90c6919e1c" tvg-name="NE Bharat24" tvg-chno="6337",6337 - NE Bharat24
+https://stream.ottlive.co.in/nebharat24/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lT8rihP.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-24b6d38f3749ebb1" tvg-name="News Daily 24" tvg-chno="6347",6347 - News Daily 24
 https://mumt01.tangotv.in/O5aw8Zn3NEWSDAILY24/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" tvg-country="IN" tvg-language="Marathi" group-title="Todos los países" tvg-id="INT-0649d20bd1e49833" tvg-name="News Marathi 24x7" tvg-chno="6353",6353 - News Marathi 24x7
 https://stream.ottlive.co.in/newsmarathi/index.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143606_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Assamese;English" group-title="Todos los países" tvg-id="INT-2c935f7432cc8f01" tvg-name="News18 Assam North-East" tvg-chno="6362",6362 - News18 Assam North-East
+https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143608_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-1599add9143d9109" tvg-name="News18 Bihar Jharkhand" tvg-chno="6364",6364 - News18 Bihar Jharkhand
 https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143613_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Todos los países" tvg-id="INT-1b116f84eebc5790" tvg-name="News18 Kerala" tvg-chno="6368",6368 - News18 Kerala
@@ -3463,12 +3537,20 @@ https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/mast
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/News9_Transparent_0ebbb3fe-a786-401a-957d-2c37168aaa22.png" tvg-country="IN" tvg-language="English" group-title="Todos los países" tvg-id="INT-0a6879dc3f05904c" tvg-name="News9Live" tvg-chno="6377",6377 - News9Live
 https://d2s9bukq38y039.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/news9_live/amg01106c3/hls.m3u8
+#EXTINF:-1 tvg-logo="https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg" tvg-country="IN" tvg-language="Bengali" group-title="Todos los países" tvg-id="INT-2ce2d4aabf8720e3" tvg-name="NK TV Bangla" tvg-chno="6382",6382 - NK TV Bangla
+https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" tvg-country="IN" tvg-language="Kannada" group-title="Todos los países" tvg-id="INT-03fb874086f8af85" tvg-name="NKR TV Kannada" tvg-chno="6383",6383 - NKR TV Kannada
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-2ccbaaf4de192bd4" tvg-name="Non Stop Bharat" tvg-chno="6385",6385 - Non Stop Bharat
+https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Todos los países" tvg-id="INT-29e88cec351167b8" tvg-name="NTC TV" tvg-chno="6387",6387 - NTC TV
+https://galaxyott.live/hls/ntv.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NFYY1.png?lock=720x540" tvg-country="IN" group-title="Todos los países" tvg-id="INT-1fea9aa366d6c34f" tvg-name="Pasand TV" tvg-chno="6395",6395 - Pasand TV
 https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Assamese" group-title="Todos los países" tvg-id="INT-17310168eb0018f6" tvg-name="Pear TV" tvg-chno="6397",6397 - Pear TV
 https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143681_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Punjabi" group-title="Todos los países" tvg-id="INT-27a007efaa311451" tvg-name="PTC Chakde" tvg-chno="6412",6412 - PTC Chakde
+https://cdn.pishow.tv/ott/live/449/master.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-1608a6c44d89fa5f" tvg-name="Pulse 24" tvg-chno="6418",6418 - Pulse 24
 https://stream.ottlive.co.in/pulse24news/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/05B5USY.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-1ad5741decad4f86" tvg-name="Raftaar Media" tvg-chno="6425",6425 - Raftaar Media
@@ -3485,6 +3567,8 @@ https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 https://streams.tangotv.in/RANG/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9gImDY5.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-18a7c2671dae1ca0" tvg-name="Rongeen TV" tvg-chno="6440",6440 - Rongeen TV
 https://stream.ottlive.co.in/rongeentv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cXPzpGp/SADA-CHANNEL-HBN-global-Punjabi-Satellite-TV.png" tvg-country="IN" tvg-language="Punjabi" group-title="Todos los países" tvg-id="INT-275c11e81aceaace" tvg-name="SADA TV" tvg-chno="6445",6445 - SADA TV
+http://cdn12.henico.net:8080/live/sadatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadvidya_TV.png" tvg-country="IN" tvg-language="Gujarati" group-title="Todos los países" tvg-id="INT-00a8297ed9ec2d21" tvg-name="Sadvidya TV" tvg-chno="6449",6449 - Sadvidya TV
 https://stream.ottlive.co.in/sadvidya/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Gujarati" group-title="Todos los países" tvg-id="INT-2645d2625f25c137" tvg-name="Sandesh News" tvg-chno="6458",6458 - Sandesh News
@@ -3499,6 +3583,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 https://stream.ottlive.co.in/sristitv/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143821_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Telugu" group-title="Todos los países" tvg-id="INT-15382d35bd2ec306" tvg-name="Star Maa" tvg-chno="6483",6483 - Star Maa
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Egijzx3.png" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-29096244975930e9" tvg-name="Steelbird Music" tvg-chno="6486",6486 - Steelbird Music
+https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BOhgz2T.png" tvg-country="IN" tvg-language="Telugu" group-title="Todos los países" tvg-id="INT-003888849281c855" tvg-name="Studio Yuva" tvg-chno="6488",6488 - Studio Yuva
 https://mumt01.tangotv.in/O5aw8Zn3STUDIOYUVA/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png" tvg-country="IN" tvg-language="Tamil" group-title="Todos los países" tvg-id="INT-112e2e18630d18ad" tvg-name="Tamil Janam" tvg-chno="6503",6503 - Tamil Janam
@@ -3535,8 +3621,14 @@ https://zedhls.wns.live/hls/stream.m3u8
 http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fOluzuE.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-22ff18ea84a6c990" tvg-name="Cusano Italia TV" tvg-chno="6625",6625 - Cusano Italia TV
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NbsGekl.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-2b074735c897aad9" tvg-name="Deluxe 139" tvg-chno="6628",6628 - Deluxe 139
+https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NZJi7mm.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-2a6045f9a197e958" tvg-name="Espansione TV" tvg-chno="6634",6634 - Espansione TV
+https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nWBWzNy.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-1b1dc69d31a78fa5" tvg-name="Icaro TV" tvg-chno="6643",6643 - Icaro TV
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/05YWVCq.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-2d72377cb1c6ee6c" tvg-name="L'altro Corriere TV" tvg-chno="6646",6646 - L'altro Corriere TV
+https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.omnys.com/media/news/lac-news24-icona.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-1eab9d25ef25f855" tvg-name="LaC News 24" tvg-chno="6649",6649 - LaC News 24
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-1b784c124113f701" tvg-name="Onda TV" tvg-chno="6657",6657 - Onda TV
@@ -3559,10 +3651,14 @@ https://streamcdne1-845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_
 https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OxgSGUW.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-18ac512e57563527" tvg-name="Tele Liguria Sud" tvg-chno="6702",6702 - Tele Liguria Sud
 https://5f22d76e220e1.streamlock.net/tls/tls/playlist.m3u8
+#EXTINF:-1 tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-2836d11cb20e9ce3" tvg-name="Tele One 16" tvg-chno="6703" tvg-logo="",6703 - Tele One 16
+https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JKHEL1H.png" tvg-country="IT" tvg-language="Italian;French;English" group-title="Todos los países" tvg-id="INT-183f80a88e19d041" tvg-name="Telepace 4" tvg-chno="6717",6717 - Telepace 4
 https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc262697203d47d8f.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FdEyI96.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-05424334c986776c" tvg-name="Value 24 TV" tvg-chno="6725",6725 - Value 24 TV
 https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpeIoU9.png" tvg-country="JO" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-294109d60c833f06" tvg-name="Jordan Tourism" tvg-chno="6736",6736 - Jordan Tourism
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/A8uRSTS.png" tvg-country="JP" tvg-language="Japanese" group-title="Todos los países" tvg-id="INT-048b27a32faea3ca" tvg-name="Weathernews" tvg-chno="6740",6740 - Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OYmOL20.png" tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-06d2f7cc8cb72e85" tvg-name="CJ OnStyle+" tvg-chno="6753",6753 - CJ OnStyle+
@@ -3599,6 +3695,8 @@ https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.mpd
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" tvg-country="MA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-23ba505a60dc7d29" tvg-name="Medi1TV Arabic" tvg-chno="6829",6829 - Medi1TV Arabic
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XvYqpqG.png" tvg-country="MD" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-2a8e81181fac9b91" tvg-name="Noroc TV" tvg-chno="6834",6834 - Noroc TV
+https://media.noroc.tv/noroc/bitrate_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/f4PWvrW.jpg" tvg-country="MM" tvg-language="Burmese" group-title="Todos los países" tvg-id="INT-046fd69f57a31099" tvg-name="MRTV Farmer" tvg-chno="6844",6844 - MRTV Farmer
 https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5aLFslk.jpg" tvg-country="MM" tvg-language="Burmese" group-title="Todos los países" tvg-id="INT-05f264ff6187b684" tvg-name="MRTV NRC" tvg-chno="6845",6845 - MRTV NRC
@@ -3615,8 +3713,12 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_019/Stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ORKcnzr.png" tvg-country="NG" tvg-language="English" group-title="Todos los países" tvg-id="INT-254ab562fe6cb7c6" tvg-name="Flame TV" tvg-chno="6877",6877 - Flame TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FkMNcj1.jpeg" tvg-country="NG" tvg-language="English" group-title="Todos los países" tvg-id="INT-2be532fa47f97f8c" tvg-name="Rapid TV" tvg-chno="6882",6882 - Rapid TV
+https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9jcV9oG.png" tvg-country="NG" tvg-language="English" group-title="Todos los países" tvg-id="INT-0fad7ca81124f1b7" tvg-name="Silverbird News 24" tvg-chno="6885",6885 - Silverbird News 24
 https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZiPL9ar.png" tvg-country="NL" tvg-language="Dutch" group-title="Todos los países" tvg-id="INT-2c0323e277474379" tvg-name="KempenTV" tvg-chno="6898",6898 - KempenTV
+https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SPkK4md.png" tvg-country="NL" tvg-language="Dutch" group-title="Todos los países" tvg-id="INT-1ae8d4a72b1548f6" tvg-name="NH" tvg-chno="6902",6902 - NH
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pgMwNGV.png" tvg-country="NL" tvg-language="Dutch" group-title="Todos los países" tvg-id="INT-214e0e7d0a9eb54f" tvg-name="Omroep Hoeksche Waard" tvg-chno="6905",6905 - Omroep Hoeksche Waard
@@ -3625,14 +3727,22 @@ https://ms2.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8
 https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-09d78c967b338271" tvg-name="Latina Noticias 24/7" tvg-chno="6942",6942 - Latina Noticias 24/7
 https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bS5JtYX.jpeg" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2aa7ea653a7920cf" tvg-name="Neo TV" tvg-chno="6945",6945 - Neo TV
+https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ug6XNIU.png" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2dbcd6787fa2e55b" tvg-name="Telecolor Yurimaguas" tvg-chno="6953",6953 - Telecolor Yurimaguas
+https://live.obslivestream.com/telecolormux/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CI4CNgL.jpeg" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-19897c2717ca0c73" tvg-name="Telesystem TV" tvg-chno="6954",6954 - Telesystem TV
 https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AsdBQa3.png" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-03a7e09b14e6f122" tvg-name="Turbo Mix Radio TV" tvg-chno="6957",6957 - Turbo Mix Radio TV
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0fg6m2L.png" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-28379f6ababa61c5" tvg-name="TV Norte Chiclayo" tvg-chno="6958",6958 - TV Norte Chiclayo
+https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VhWuaER.jpeg" tvg-country="PE" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-261dde5ba1fc497e" tvg-name="Yurivision" tvg-chno="6967",6967 - Yurivision
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QSaZPJ4.png" tvg-country="PK" tvg-language="Urdu;English" group-title="Todos los países" tvg-id="INT-246db67d44f59231" tvg-name="Grace Network" tvg-chno="6978",6978 - Grace Network
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MitLeCJ.png" tvg-country="PK" tvg-language="Urdu" group-title="Todos los países" tvg-id="INT-27e7b54eb26c4301" tvg-name="Madani Channel Urdu" tvg-chno="6987",6987 - Madani Channel Urdu
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yYMh3JJ.png" tvg-country="PK" tvg-language="Urdu" group-title="Todos los países" tvg-id="INT-270bec92a422af01" tvg-name="Such TV" tvg-chno="6991",6991 - Such TV
 https://video.primexsports.com/suchnews/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fH8rKs3.png" tvg-country="PL" tvg-language="Polish" group-title="Todos los países" tvg-id="INT-1ce95e4d4f79ea11" tvg-name="NewTV" tvg-chno="6996",6996 - NewTV
@@ -3667,8 +3777,12 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" tvg-country="QA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-259fdb93f02e2d25" tvg-name="beIN Series 1" tvg-chno="7070",7070 - beIN Series 1
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/65/Antena_3_Suceava_slogan.svg/revision/latest/scale-to-width-down/1000?cb=20240522203102" tvg-country="RO" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-2a896593be869e42" tvg-name="Antena 3 Suceava" tvg-chno="7096",7096 - Antena 3 Suceava
+https://livestream.a3sv.ro/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/C5dIgsc.png" tvg-country="RO" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-105bcf4986c32b6c" tvg-name="Columna TV" tvg-chno="7101",7101 - Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.radio3net.ro/img/logos/logo_3.png" tvg-country="RO" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-28e32f49de4dd76a" tvg-name="Radio Romania 3Net" tvg-chno="7117",7117 - Radio Romania 3Net
+https://media.3netmedia.ro/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Kxkihds.png" tvg-country="RO" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-128545c775c9968b" tvg-name="TVR Iasi" tvg-chno="7134",7134 - TVR Iasi
 https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" tvg-country="RO" tvg-language="Romanian" group-title="Todos los países" tvg-id="INT-1e647f8034b75045" tvg-name="TVR Sport" tvg-chno="7135",7135 - TVR Sport
@@ -3677,6 +3791,8 @@ https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9WcnjQN.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-16e5a00f1f9d4169" tvg-name="Astrahan 24" tvg-chno="7155",7155 - Astrahan 24
 https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/s34Wtz6.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-2c9e09a6364715f2" tvg-name="Bashkortostan 24" tvg-chno="7156",7156 - Bashkortostan 24
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ah6VnFJ.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-1b40ebd58477d189" tvg-name="Hope Channel Russia" tvg-chno="7185",7185 - Hope Channel Russia
 https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZbOqfy4.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-0b1d6ee7477763f1" tvg-name="Horoshee Kino" tvg-chno="7186",7186 - Horoshee Kino
@@ -3691,14 +3807,20 @@ https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/skkDR7q.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-0d4aa16f7e86852d" tvg-name="NTS" tvg-chno="7208",7208 - NTS
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/33XGMch.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-2b9e967b08b25dbe" tvg-name="Prima" tvg-chno="7213",7213 - Prima
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" tvg-country="RU" tvg-language="English" group-title="Todos los países" tvg-id="INT-076bbeb40872d84c" tvg-name="RT" tvg-chno="7218",7218 - RT
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" tvg-country="RU" tvg-language="English" group-title="Todos los países" tvg-id="INT-076bbeb40872d84c" tvg-name="RT" tvg-chno="18821",18821 - RT (alternativa 1)
 https://rumble.com/live-hls-dvr/33aw1a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YUe3Dwd.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-296184f8ff936e19" tvg-name="Samara 24" tvg-chno="7220",7220 - Samara 24
+https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sTOQLYl.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-11209a7e605f0fed" tvg-name="Sever" tvg-chno="7222",7222 - Sever
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WsPlKJJ.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-0351391d65ba64e5" tvg-name="Strana FM" tvg-chno="7236",7236 - Strana FM
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OxvqXMt.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-28a395d38df99829" tvg-name="Surgut 24" tvg-chno="7238",7238 - Surgut 24
+https://sitv.ru/vgtrk/stv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l7JZ79P.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-0586d388fb4d89f2" tvg-name="Tolk" tvg-chno="7246",7246 - Tolk
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YEXDsMn.png" tvg-country="RU" tvg-language="Russian" group-title="Todos los países" tvg-id="INT-21027a8ab9f5f303" tvg-name="Vostok 24" tvg-chno="7258",7258 - Vostok 24
@@ -3713,8 +3835,12 @@ https://m3u8-byte.alwaysdata.net/live/7.m3u8
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 #EXTINF:-1 tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" tvg-country="SA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-2751d1df3e5cf03a" tvg-name="Holy Quran Radio" tvg-chno="7279",7279 - Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HPVsIa4.png" tvg-country="SA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-2dc7d70602e6d9ad" tvg-name="Iqraa Arabic" tvg-chno="7281",7281 - Iqraa Arabic
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nhREk0o.png" tvg-country="SA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-1ef9b04ca2386d56" tvg-name="Rotana Clip" tvg-chno="7296",7296 - Rotana Clip
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D6KBLB8.png" tvg-country="SE" tvg-language="Kurdish" group-title="Todos los países" tvg-id="INT-29467f4f63be5c77" tvg-name="Komala TV" tvg-chno="7307",7307 - Komala TV
+https://komhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rc68GZJ.png" tvg-country="SE" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-069ff78300007cb7" tvg-name="Miracle Channel" tvg-chno="7308",7308 - Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg" tvg-country="SG" tvg-language="English" group-title="Todos los países" tvg-id="INT-2077a83450a3156c" tvg-name="CNBC Asia" tvg-chno="7314",7314 - CNBC Asia
@@ -3755,12 +3881,18 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jw0gB8L.png" tvg-country="TR" tvg-language="Turkish" group-title="Todos los países" tvg-id="INT-1cdb38b6bce0fb31" tvg-name="Vav TV" tvg-chno="7442",7442 - Vav TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rHHz94D.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Todos los países" tvg-id="INT-2a233951abdcd8f3" tvg-name="Avers" tvg-chno="7455",7455 - Avers
+https://avers.pp.ua/hls/efir.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NZdT9yJ.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Todos los países" tvg-id="INT-17b4a08b04ab2776" tvg-name="ITV" tvg-chno="7457",7457 - ITV
 https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NMhydr5.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Todos los países" tvg-id="INT-02301218ef561fcc" tvg-name="K2" tvg-chno="7459",7459 - K2
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AmyCNJv.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Todos los países" tvg-id="INT-218222168e41b7c6" tvg-name="NTN" tvg-chno="7464",7464 - NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VnAgQA4.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Todos los países" tvg-id="INT-2c5ec5615f951059" tvg-name="Svarozhychy" tvg-chno="7468",7468 - Svarozhychy
+http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tbnOtUZ.jpeg" tvg-country="UG" tvg-language="Ganda" group-title="Todos los países" tvg-id="INT-2abc19e4ae07365b" tvg-name="Tayari West TV" tvg-chno="7475",7475 - Tayari West TV
+https://stream.hydeinnovations.com/tarari-west/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UjOxwdd.png" tvg-country="UK" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-0b9e53d8eab6ab9c" tvg-name="Al Hiwar TV" tvg-chno="7481",7481 - Al Hiwar TV
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-country="UK" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-21f191cadbc0d561" tvg-name="BabyTV (Latin America)" tvg-chno="7482",7482 - BabyTV (Latin America)
@@ -3771,6 +3903,8 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png" tvg-country="UK" tvg-language="English" group-title="Todos los países" tvg-id="INT-059cd2719fd3141c" tvg-name="CNBC Europe" tvg-chno="7498",7498 - CNBC Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/entf.png" tvg-country="UK" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2c09f68087bae5ae" tvg-name="ENT Family" tvg-chno="7501",7501 - ENT Family
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NE7ddhC.png" tvg-country="UK" tvg-language="Greek" group-title="Todos los países" tvg-id="INT-00bc887f93932413" tvg-name="Hellenic TV" tvg-chno="7505",7505 - Hellenic TV
 https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uVt9vBa.png" tvg-country="UK" tvg-language="Tamil" group-title="Todos los países" tvg-id="INT-078dd0cbf52465c0" tvg-name="IBC Tamil" tvg-chno="7509",7509 - IBC Tamil
@@ -3789,6 +3923,8 @@ https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-09a5e94ec6c7a2a1" tvg-name="Cinecanal" tvg-chno="7555",7555 - Cinecanal
 https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/loGNYCc.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-2b1b4a7fd3e4a23a" tvg-name="CVTV Channel 192" tvg-chno="7560",7560 - CVTV Channel 192
+https://livestream.telvue.com/cvtv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IZxjnyp.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-0f134bd720f63bde" tvg-name="Estrella TV" tvg-chno="7571",7571 - Estrella TV
 https://estrellatv-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="English;Czech;Bulgarian;Portuguese;Hungarian;Russian" group-title="Todos los países" tvg-id="INT-237fb9924d4fec8e" tvg-name="Food Network EMEA" tvg-chno="7577",7577 - Food Network EMEA
@@ -3833,6 +3969,10 @@ https://afghantv.app/hls2/muslimnetwork/index.m3u8
 https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MfyRQCs.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-1b713e92c98c1dff" tvg-name="News of the World (USA)" tvg-chno="7712",7712 - News of the World (USA)
 https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-2becff9cff257073" tvg-name="Pasiones Latin America" tvg-chno="7737",7737 - Pasiones Latin America
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DWwequ0.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-2ad3a3eec361981d" tvg-name="RCTV" tvg-chno="7762",7762 - RCTV
+https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676133370_91639_20154.png" tvg-country="US" tvg-language="English;Spanish" group-title="Todos los países" tvg-id="INT-0a6bb60c2093763d" tvg-name="Revry LatinX" tvg-chno="7771",7771 - Revry LatinX
 https://linear-142.frequency.stream/dist/24i/142/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://iili.io/FxYNwOB.md.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-095756dc23e434d6" tvg-name="Roar" tvg-chno="7774",7774 - Roar
@@ -3847,8 +3987,12 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 https://broadcaster-1.cclouds.in/srt-2/channel2_abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uUrTto3.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-19776eb7257c216f" tvg-name="Shalom World Prayer" tvg-chno="7792",7792 - Shalom World Prayer
 https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-29fa9b2fd1ecc3fc" tvg-name="Sony Movies Latin America" tvg-chno="7802",7802 - Sony Movies Latin America
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3CTudqH.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-16565e7eba4e42f8" tvg-name="SPEEDVISION" tvg-chno="7804",7804 - SPEEDVISION
 https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3QupOVusAJypnFOHgU1M0n11iajO5wq5lvg&s" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-2be35fb4acf6eed1" tvg-name="Story Television (WCIU-TV)" tvg-chno="7808",7808 - Story Television (WCIU-TV)
+https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png" tvg-country="US" tvg-language="English;Spanish" group-title="Todos los países" tvg-id="INT-18d19a34187094e9" tvg-name="TBS" tvg-chno="7818",7818 - TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QpDkrmT.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-1bab326e1d4d4e54" tvg-name="TCM Latin America (Chile)" tvg-chno="7822",7822 - TCM Latin America (Chile)
@@ -3863,6 +4007,8 @@ https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/st1xMsw.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-0f403d2c322441ad" tvg-name="TVS Classic Movies" tvg-chno="7865",7865 - TVS Classic Movies
 https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OR9APjb.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-283427587d623838" tvg-name="TVS Drive In Movie" tvg-chno="7869",7869 - TVS Drive In Movie
+https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Y3EV3DL.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-16c41346de7f2bb6" tvg-name="TVS Family Channel" tvg-chno="7870",7870 - TVS Family Channel
 https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RiWg1IA.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-13eafb3c2eb822a3" tvg-name="TVS Hi Tops" tvg-chno="7872",7872 - TVS Hi Tops
@@ -3923,8 +4069,12 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u
 https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/televisionsaharaui/picture?width=200&amp;height=200" group-title="Todos los países" tvg-id="INT-1c5981fd434be93d" tvg-name="RASD TV" tvg-chno="8337",8337 - RASD TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830&live=1
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/Number1FM/picture?width=200&amp;height=200" group-title="Todos los países" tvg-id="INT-27a146da0284f7f7" tvg-name="Number1 FM Turquía" tvg-chno="8352",8352 - Number1 FM Turquía
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AAUvwnj90kC8kqjZ69oiVT718JUs9iedB5o1w9cKfApo=s200" group-title="Todos los países" tvg-id="INT-09c20c7dc72a06d4" tvg-name="Portal Foxmix Chile" tvg-chno="8388",8388 - Portal Foxmix Chile
 https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZDHBfdI.png" tvg-country="IT" tvg-language="Italian" group-title="Todos los países" tvg-id="INT-294cc0864d668545" tvg-name="Radio Radio Tv" tvg-chno="15421",15421 - Radio Radio Tv
+https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" tvg-country="BR" tvg-language="Portuguese" group-title="Todos los países" tvg-id="INT-1a735f360b6f2a82" tvg-name="RecordTV Sao Paulo" tvg-chno="27962",27962 - RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BXfCvez.png" tvg-country="SA" tvg-language="Arabic" group-title="Todos los países" tvg-id="INT-200c34ef09746c5d" tvg-name="KSA Sports 3" tvg-chno="27966",27966 - KSA Sports 3
