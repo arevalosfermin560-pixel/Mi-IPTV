@@ -1,11 +1,11 @@
-name: Mi-IPTV - mantenimiento y publicación
+name: Mi-IPTV 2.0 - mantenimiento y publicación
 on:
   schedule:
     - cron: '7,27,47 * * * *'
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Primero preview; luego activate; cleanup solo tras probar'
+        description: 'Rama de prueba: preview; main: activate/maintain; cleanup tras probar'
         type: choice
         options: [preview, activate, maintain, cleanup]
         default: preview
@@ -45,9 +45,9 @@ jobs:
           CONFIRM: ${{ inputs.confirmar_limpieza || false }}
           BROWSER: ${{ inputs.probar_navegador || false }}
         run: |
-          test "$GITHUB_REF_NAME" = main
+          if [ "$GITHUB_REF_NAME" != main ]; then test "$MODE" = preview; fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
-          if [ "$MODE" = maintain ] && ! python3 -c 'import json,sys;sys.exit(not json.load(open("Catalogo.json")).get("active"))'; then
+          if [ "$MODE" = maintain ] && ! python3 -c 'import json,sys;d=json.load(open("Catalogo.json"));sys.exit(not (d.get("active") and not d.get("publication_paused")))'; then
             echo 'skip=true' >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -68,7 +68,7 @@ jobs:
             fi
           fi
       - name: Instalar herramientas multimedia
-        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'maintain')
+        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'maintain' || steps.mode.outputs.mode == 'preview')
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
             sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
@@ -95,6 +95,7 @@ jobs:
           args=()
           py=python3
           if [ "$MODE" = cleanup ] && [ "$CONFIRM" = true ]; then args+=(--confirm-cleanup); fi
+          if [ "$MODE" = preview ]; then args+=(--refresh-preview); fi
           if [ "$MASS" = true ]; then args+=(--allow-mass-drop); fi
           if [ "$BROWSER_READY" = true ]; then py=/tmp/miiptv-venv/bin/python; args+=(--browser); fi
           "$py" Actualizar.py "$MODE" "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -103,7 +104,16 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: Vista-previa-Mi-IPTV
-          path: _preview/
+          path: |
+            _preview/
+            _review/
+          retention-days: 7
+      - name: Informes temporales de revisión
+        if: steps.mode.outputs.skip != 'true' && (steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'maintain')
+        uses: actions/upload-artifact@v6
+        with:
+          name: Revision-Mi-IPTV
+          path: _review/
           retention-days: 7
       - name: Guardar catálogo e historial
         if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.mode != 'preview'
