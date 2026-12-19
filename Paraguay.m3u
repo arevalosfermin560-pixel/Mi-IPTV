@@ -2251,6 +2251,8 @@ https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-c627ef437b457a5e" tvg-name="Litus TV" tvg-chno="1409",1409 - Litus TV
 https://edge.enhdtv.com/litustv/index.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalNetAr/picture?width=200&amp;height=200" group-title="Argentina" tvg-id="INT-049e31a3e3486dc8" tvg-name="NET TV" tvg-chno="1410",1410 - NET TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/15gMDG0.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-2e26d790a232a1c1" tvg-name="PowerHD" tvg-chno="1411",1411 - PowerHD
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXBLozl.png" tvg-country="AR" group-title="Argentina" tvg-id="INT-c3c50ae9472f8797" tvg-name="Radio TV Neuquen" tvg-chno="1412",1412 - Radio TV Neuquen
@@ -4141,6 +4143,8 @@ https://live.msjtv.com/live/streams/playlist.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-1758f8f68f16e5b2" tvg-name="HLAN-DTV" tvg-chno="5216" tvg-logo="",5216 - HLAN-DTV
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-042fbb6bf9991fe7" tvg-name="HLCQ-DTV" tvg-chno="5218" tvg-logo="",5218 - HLCQ-DTV
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-e45377fd319bd85c" tvg-name="HLDH-DTV" tvg-chno="5219" tvg-logo="",5219 - HLDH-DTV
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-language="Korean" group-title="Todos los países" tvg-id="INT-58cd64db96ebfe0f" tvg-name="HLDP-DTV" tvg-chno="5220" tvg-logo="",5220 - HLDP-DTV
@@ -5309,8 +5313,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-ef5815a6e92ab9c2" tvg-name="Turismo RDTV" tvg-chno="5906",5906 - Turismo RDTV
 https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/e2BXUdH.png" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-04301f1567e18236" tvg-name="TV 10 San Juan" tvg-chno="5907",5907 - TV 10 San Juan
-https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sMF7JDm.png" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-009f5addbde68bb6" tvg-name="TV Cotui Canal 31" tvg-chno="5908",5908 - TV Cotui Canal 31
 https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ptQyOMi.png" tvg-country="DO" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-73c5f2a877592080" tvg-name="TV Higuey Digital" tvg-chno="5909",5909 - TV Higuey Digital
@@ -5955,6 +5957,8 @@ https://cdn.pishow.tv/ott/live/1467/master.m3u8
 https://cdn.pishow.tv/ott/live/989/master.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="Todos los países" tvg-id="INT-53bfa40fef7c8116" tvg-name="JK 24x7 News" tvg-chno="6270",6270 - JK 24x7 News
 https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143238_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Assamese" group-title="Todos los países" tvg-id="INT-03902c9f7ddf8847" tvg-name="Jonack" tvg-chno="6271",6271 - Jonack
+https://samitaorigin.tangotv.in/JONAKTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png" tvg-country="IN" tvg-language="Tamil" group-title="Todos los países" tvg-id="INT-71d827f4be7506ae" tvg-name="Joy TV" tvg-chno="6272",6272 - Joy TV
 https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://jtbsclassic.dpdns.org/logo.png" tvg-country="IN" tvg-language="Bengali;English" group-title="Todos los países" tvg-id="INT-59788750d5755e84" tvg-name="JTBS Classic" tvg-chno="6273",6273 - JTBS Classic
@@ -6979,8 +6983,6 @@ https://meietv.eglisemeiemali.org/hls/meie.m3u8
 https://mrtvott.com/cache/MRTV-HD/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/f4PWvrW.jpg" tvg-country="MM" tvg-language="Burmese" group-title="Todos los países" tvg-id="INT-046fd69f57a31099" tvg-name="MRTV Farmer" tvg-chno="6844",6844 - MRTV Farmer
 https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5aLFslk.jpg" tvg-country="MM" tvg-language="Burmese" group-title="Todos los países" tvg-id="INT-05f264ff6187b684" tvg-name="MRTV NRC" tvg-chno="6845",6845 - MRTV NRC
-https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cFTR4kC.png" tvg-country="MM" tvg-language="Burmese" group-title="Todos los países" tvg-id="INT-598298e1cfee6534" tvg-name="MRTV Sports" tvg-chno="6846",6846 - MRTV Sports
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ClmWqE5.png" tvg-country="MM" tvg-language="English" group-title="Todos los países" tvg-id="INT-9717ee0ea8dc4a27" tvg-name="Myanmar International TV" tvg-chno="6847",6847 - Myanmar International TV
