@@ -837,6 +837,8 @@ http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" tvg-country="TR" tvg-language="Turkish" group-title="Desde Internet" tvg-id="INT-34d3e3cf0cceffb9" tvg-name="ETV Manisa" tvg-chno="10212",10212 - ETV Manisa
 https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7xtz1Jo.png" group-title="Desde Internet" tvg-id="INT-8821f2d7a5cb82c5" tvg-name="Faros TV2" tvg-chno="10305",10305 - Faros TV2
+https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/11V0QSp.png" group-title="Desde Internet" tvg-id="INT-2b97aa7b73c0bb99" tvg-name="GO-TV Canale 163" tvg-chno="10548",10548 - GO-TV Canale 163
 https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xyOVVZ0.png" group-title="Desde Internet" tvg-id="INT-32c26d864a4325ce" tvg-name="Haarlem105 TV" tvg-chno="10618",10618 - Haarlem105 TV
@@ -2203,6 +2205,8 @@ http://181.78.79.131:8000/play/a0pi
 http://181.78.79.131:8000/play/a0nc
 #EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-d1d3bdb6ef7201e5" tvg-name="Nickelodeon HD" tvg-chno="1358" tvg-logo="",1358 - Nickelodeon HD
 http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png" group-title="Entretenimiento" tvg-id="INT-bb221bdd2d8f71df" tvg-name="Are You The One?" tvg-chno="8753",8753 - Are You The One?
+https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XeWzy7e.png" group-title="Entretenimiento" tvg-id="INT-c614be2b7030d47e" tvg-name="CG Entertainment" tvg-chno="9519",9519 - CG Entertainment
 https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a5fw83n.jpg" group-title="Entretenimiento" tvg-id="INT-6fb0cc99ace114f4" tvg-name="MHZ" tvg-chno="11537",11537 - MHZ
@@ -3321,6 +3325,8 @@ https://cdn.jwplayer.com/live/broadcast/0rrJ3kkM.m3u8
 https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kTh2jgF.png" group-title="Estados Unidos" tvg-id="INT-b3ec714b7f11e457" tvg-name="KRGV-TV 5.2" tvg-chno="11177",11177 - KRGV-TV 5.2
 https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png" group-title="Estados Unidos" tvg-id="INT-79c348eca1644c17" tvg-name="Matlock CA" tvg-chno="11445",11445 - Matlock CA
+https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RPJiolQ.png" group-title="Estados Unidos" tvg-id="INT-82ee4a7f4e172b6f" tvg-name="Midpen Media Center Channel 28" tvg-chno="11545",11545 - Midpen Media Center Channel 28
 https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RPJiolQ.png" group-title="Estados Unidos" tvg-id="INT-8ea7e95018661769" tvg-name="Midpen Media Center Channel 30" tvg-chno="11546",11546 - Midpen Media Center Channel 30
@@ -9139,3 +9145,5 @@ http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Todos los países" tvg-id="INT-cb54105b3d064209" tvg-name="Paramount Network (Poland)" tvg-chno="28208",28208 - Paramount Network (Poland)
 http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://direct.animationvideophoto.fr/logo/logo-webtv.png" group-title="Todos los países" tvg-id="INT-2bc8d79b60a3f84d" tvg-name="AnimationVideoPhoto WebTV" tvg-chno="28331",28331 - AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
