@@ -2184,9 +2184,9 @@ http://181.78.79.131:8000/play/a0mt
 #EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-e2018874d2d20a2f" tvg-name="Adult Swim" tvg-chno="1333" tvg-logo="",1333 - Adult Swim
 http://181.78.79.131:8000/play/a0pk
 #EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-0ba0d75a2779ad51" tvg-name="AE" tvg-chno="1334" tvg-logo="",1334 - AE
-http://181.78.8.199:8000/play/a0al/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-0ba0d75a2779ad51" tvg-name="AE" tvg-chno="1335" tvg-logo="",1335 - AE (alternativa 1)
 http://181.78.8.199:8000/play/a0ct/index.m3u8
+#EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-0ba0d75a2779ad51" tvg-name="AE" tvg-chno="3344" tvg-logo="",3344 - AE (alternativa 1)
+http://181.78.8.199:8000/play/a0al/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-8b10fd605fc871e2" tvg-name="Baby First" tvg-chno="1339" tvg-logo="",1339 - Baby First
 http://181.78.79.131:8000/play/a0sw
 #EXTINF:-1 group-title="Entretenimiento" tvg-id="INT-e48757c81e1c9e65" tvg-name="BABYTV ENVIADO" tvg-chno="1340" tvg-logo="",1340 - BABYTV ENVIADO
@@ -2685,8 +2685,6 @@ https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JoGQqmP.png" tvg-country="CO" group-title="Colombia" tvg-id="INT-044bcb7345e38b31" tvg-name="Nuestra Tele Internacional" tvg-chno="1645",1645 - Nuestra Tele Internacional
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BJVlOVA.jpeg" tvg-country="CO" group-title="Colombia" tvg-id="INT-0c904cc080e42182" tvg-name="Panche Television" tvg-chno="1646",1646 - Panche Television
-https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-id="INT-345fdbd83e55e558" tvg-name="RCN Novelas" tvg-chno="1648" tvg-logo="",1648 - RCN Novelas
 http://181.78.79.131:8000/play/a0sk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DCBjzd6.png" tvg-country="CO" group-title="Colombia" tvg-id="INT-8a042284a1799c3a" tvg-name="Satel Canal 4" tvg-chno="1649",1649 - Satel Canal 4
