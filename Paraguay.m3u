@@ -3997,6 +3997,8 @@ https://stream.beninwebtv.bj/2/live/stream.m3u8
 https://tv.daabaaru.bj/hls/live.m3u8
 #EXTINF:-1 tvg-country="BJ" tvg-language="French" group-title="Todos los países" tvg-id="INT-8f0fba35fc88b921" tvg-name="ICONE TV" tvg-chno="5016" tvg-logo="",5016 - ICONE TV
 https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-language="Korean;Portuguese" group-title="Todos los países" tvg-id="INT-69f553597edda25e" tvg-name="KpopTV Play" tvg-chno="5017" tvg-logo="",5017 - KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 tvg-country="BR" tvg-language="Portuguese" group-title="Todos los países" tvg-id="INT-c750b0b8f90ff048" tvg-name="TVE RS" tvg-chno="5018" tvg-logo="",5018 - TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-language="Punjabi" group-title="Todos los países" tvg-id="INT-a47ecf9b39b7830f" tvg-name="Hamdard TV" tvg-chno="5020" tvg-logo="",5020 - Hamdard TV
@@ -8773,8 +8775,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-096599389d8e948c" tvg-name="TNT Latin America (Pacific)" tvg-chno="7854",7854 - TNT Latin America (Pacific)
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-country="US" tvg-language="Spanish" group-title="Todos los países" tvg-id="INT-6a3e29c733db1733" tvg-name="TNT Series Latin America" tvg-chno="7855",7855 - TNT Series Latin America
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LhbQ8Mr.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-a7cb947d864fdf3f" tvg-name="TODAY All Day" tvg-chno="7856",7856 - TODAY All Day
 https://d37kx062o4ii0p.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-c0b65855642f7c3c" tvg-name="Toon Time" tvg-chno="7857",7857 - Toon Time
@@ -8819,6 +8819,8 @@ https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5ljQwx2.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-6ddf1f6489b5d369" tvg-name="TVS Quiz Show Network" tvg-chno="7880",7880 - TVS Quiz Show Network
 https://rpn.bozztv.com/gusa/gusa-tvsgameshow/index.m3u8
+#EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-676f0b300e94db47" tvg-name="TVS Select Network" tvg-chno="7881" tvg-logo="",7881 - TVS Select Network
+https://rpn.bozztv.com/gusa/gusa-tvsselect/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lwwq62E.png" tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-76bdb2680f8012dc" tvg-name="TVS Sports" tvg-chno="7882",7882 - TVS Sports
 https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-language="English" group-title="Todos los países" tvg-id="INT-4223ddeea88854dc" tvg-name="TVS Sports Bureau" tvg-chno="7883" tvg-logo="",7883 - TVS Sports Bureau
