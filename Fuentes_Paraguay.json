@@ -1,0 +1,2417 @@
+{
+  "version": 1,
+  "revision": "2026-12-22",
+  "national_discovery_budget_seconds": 180,
+  "international_discovery_budget_seconds": 10,
+  "discovery_interval_hours": 6,
+  "official_pages": [
+    {
+      "id": "PY-092",
+      "url": "https://www.telefuturo.com.py/envivo",
+      "type": "official",
+      "note": "Telefuturo: página de señal en vivo"
+    },
+    {
+      "id": "PY-043",
+      "url": "https://www.latele.com.py/en-vivo",
+      "type": "official",
+      "note": "Latele: página de señal en vivo"
+    },
+    {
+      "id": "PY-088",
+      "url": "https://www.snt.com.py/envivo/",
+      "type": "official",
+      "note": "SNT: página de señal en vivo"
+    },
+    {
+      "id": "PY-094",
+      "url": "https://www.trece.com.py/vivo",
+      "type": "official",
+      "note": "Trece: enlace de emisión anunciado por el canal"
+    },
+    {
+      "id": "PY-101",
+      "url": "https://www.unicanal.com.py/vivo/",
+      "type": "official",
+      "note": "Unicanal: enlace de emisión anunciado por el canal"
+    },
+    {
+      "id": "PY-004",
+      "url": "https://www.abc.com.py/tv/",
+      "type": "official",
+      "note": "ABC TV: sección En Vivo"
+    },
+    {
+      "id": "PY-058",
+      "url": "https://npy.com.py/en-vivo/",
+      "type": "official",
+      "note": "NPY: señal anunciada por NPY oficial"
+    },
+    {
+      "id": "PY-011",
+      "url": "https://www.c9n.com.py/envivo/",
+      "type": "official",
+      "note": "C9N: señal en vivo"
+    },
+    {
+      "id": "PY-020",
+      "url": "https://www.canalpro.com.py/en-vivo",
+      "type": "official",
+      "note": "Canal Pro: señal en vivo"
+    },
+    {
+      "id": "PY-003",
+      "url": "https://a24.com.py/en-vivo/",
+      "type": "official",
+      "note": "A24 Paraguay: reproductor público (Dailymotion puede no ofrecer M3U)"
+    },
+    {
+      "id": "PY-062",
+      "url": "https://www.paraguaytv.gov.py/",
+      "type": "official",
+      "note": "Emisora estatal: permite únicamente su dominio oficial y el host de streaming ya registrado.",
+      "approved_hosts": [
+        "stream.paraguaytv.gov.py"
+      ]
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.visioncomunicaciones.com.py/",
+      "type": "reference",
+      "note": "Visión Comunicaciones: confirmar señal oficial directa, sin inferir identidad"
+    },
+    {
+      "id": "PY-107",
+      "url": "https://www.visioncomunicaciones.com.py/",
+      "type": "reference",
+      "note": "No fusionar automáticamente con otra identidad"
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "GEN: información oficial de distribución"
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.youtube.com/@SomosGEN",
+      "type": "reference",
+      "note": "Canal oficial de YouTube; no extraer HLS temporal"
+    },
+    {
+      "id": "PY-NUEVO-2068",
+      "url": "https://www.redguarani.com.py/envivo",
+      "type": "reference",
+      "note": "Página histórica; no prueba de transmisión actual"
+    },
+    {
+      "id": "PY-110",
+      "url": "https://tvonline.com.py/tv/almayatv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-032",
+      "url": "https://educanalparaguay.com.py/",
+      "type": "official",
+      "note": "Fuente oficial ya registrada en catálogo nacional anterior."
+    },
+    {
+      "id": "PY-148",
+      "url": "https://tvonline.com.py/tv/obediratv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-061",
+      "url": "https://tvonline.com.py/tv/oviedotv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-149",
+      "url": "https://tvonline.com.py/tv/panambiveratv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-078",
+      "url": "https://rcc.com.py/tv/",
+      "type": "official",
+      "note": "Fuente oficial ya registrada en catálogo nacional anterior."
+    },
+    {
+      "id": "PY-144",
+      "url": "https://tvonline.com.py/tv/cadenamastertv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-128",
+      "url": "https://tvonline.com.py/tv/canal7tvcablecaaguazu.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-131",
+      "url": "https://tvonline.com.py/tv/elobservador.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-145",
+      "url": "https://tvonline.com.py/tv/localtv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-048",
+      "url": "https://tvonline.com.py/tv/mbocayatytv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-146",
+      "url": "https://tvonline.com.py/tv/miranda.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-147",
+      "url": "https://tvonline.com.py/tv/netplaygo.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-150",
+      "url": "https://tvonline.com.py/tv/pdsradiotv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-151",
+      "url": "https://tvonline.com.py/tv/radiociudadtv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-072",
+      "url": "https://tvonline.com.py/tv/radiofenixyaguaron.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-152",
+      "url": "https://tvonline.com.py/tv/redactivaparaguay.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-153",
+      "url": "https://tvonline.com.py/tv/renuevatv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-154",
+      "url": "https://tvonline.com.py/tv/simplementecielo.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-104",
+      "url": "https://tvonline.com.py/vamoalairetv/",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-108",
+      "url": "https://tvonline.com.py/tv/paraguaritv.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-NUEVO-2072",
+      "url": "https://tvonline.com.py/tv/telequince.html",
+      "type": "provider",
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    }
+  ],
+  "reference_catalogs": [
+    {
+      "url": "https://www.tdtchannels.com/catalogo/television/",
+      "note": "Referencia, no importar automáticamente sin autorización de redistribución."
+    },
+    {
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/Servicio-de-Television-121026.pdf",
+      "note": "Registro de estaciones TDT; no contiene enlaces IPTV."
+    },
+    {
+      "url": "https://wilohosting.com.py/",
+      "note": "Proveedor paraguayo de streaming HLS; identifica TV Online Paraguay como directorio de clientes."
+    },
+    {
+      "url": "https://tvonline.com.py/",
+      "note": "Directorio de medios nacionales. Las páginas específicas se consultan como proveedor, no como prueba de autorización de redistribución."
+    },
+    {
+      "url": "https://www.desdeparaguay.com/politica/",
+      "note": "Restringe redistribución masiva sin consentimiento. No se extraen señales nuevas de esta plataforma."
+    }
+  ],
+  "preview_evidence": {
+    "source": "Vista-previa-Mi-IPTV (1).zip / ejecución 51058768533",
+    "date": "2026-12-22",
+    "checks": [
+      {
+        "id": "PY-001",
+        "url_sha256": "4262b57320c55bcadb8bfb7dbc95694bf731176e28595a9fcc2838eec55278b3",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-17T17:41:03+00:00",
+        "failures": 30,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:39+00:00",
+        "stats": {
+          "ok": 25,
+          "fail": 83
+        }
+      },
+      {
+        "id": "PY-002",
+        "url_sha256": "314d3675e6113e008244cef80771163a0beb93911d6fb89ab66b93b83ffc340a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:49+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:09+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-003",
+        "url_sha256": "547980b9c8e880e79599e2abde9636bcefab5f4624bbf2b1daf27b70f61a4881",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:00+00:00",
+        "last_ok": "2026-12-22T12:38:00+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 369,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 157,
+          "fail": 49
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-004",
+        "url_sha256": "1e393aff1857365c09745f6447fae5928785d445ef8d8d2c0975fed9d872c08a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T12:47:39+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-004",
+        "url_sha256": "1cbd0c3b014f4b3056ea56c989bd4ebc7eb7d413bd133c16b6564d5f701aa749",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "",
+        "failures": 180,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 179
+        }
+      },
+      {
+        "id": "PY-004",
+        "url_sha256": "e76988494ce0765f7da00e0d8624a75b478f96a03cbfc9509435fd7d4cc4a11e",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "",
+        "failures": 208,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:06+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 207
+        }
+      },
+      {
+        "id": "PY-005",
+        "url_sha256": "570cf086d5ddb274b8003df403f0b01c7d88fdee4f2d748fe2db987b4f43ff03",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:03+00:00",
+        "last_ok": "2026-12-22T12:37:03+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.01,
+          "frames": 450,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 81,
+          "fail": 49
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-006",
+        "url_sha256": "645059c81ea546a7c3f12473f2b896a0b7db9c853fb834c4f481f384c5a04084",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "2026-12-22T00:14:48+00:00",
+        "failures": 12,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T01:31:27+00:00",
+        "stats": {
+          "ok": 79,
+          "fail": 118
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-110",
+        "url_sha256": "21ba1d07cc0bb8a501c6c32a38141cafbbdf6615bd3e2a4b6f5fd71fbd868163",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:51+00:00",
+        "last_ok": "2026-12-22T10:49:53+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:37:51+00:00",
+        "stats": {
+          "ok": 158,
+          "fail": 18
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-007",
+        "url_sha256": "4d4014cdaa5dba7583f66aa53603185248dfbea98d058ca8ddd6f18d0a27f266",
+        "state": "failed",
+        "last_check": "2026-12-22T12:38:07+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 177,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:24+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 177
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-008",
+        "url_sha256": "8b60fb2266d3a27643889c30aafe8c459789762ea77067022fc288568ce45e2c",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:05+00:00",
+        "last_ok": "2026-12-22T12:38:05+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 369,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 156,
+          "fail": 49
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-010",
+        "url_sha256": "766b111f95937f2206435d9374f6ed583a2ba559fc92f506eb021a48af7a6ca0",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:15+00:00",
+        "last_ok": "2026-12-17T18:18:31+00:00",
+        "failures": 30,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T13:50:34+00:00",
+        "stats": {
+          "ok": 32,
+          "fail": 76
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-011",
+        "url_sha256": "a4b3820a711df1e6c7345f699ac365d88c2218161596f4884698e511db2222b6",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:04+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-011",
+        "url_sha256": "ac2f099382fc9e9b4c855b3bb7c9e3e409da8dfe853ad8d5fa15b118d27aa55e",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:17+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-011",
+        "url_sha256": "16dea25ce0e0e2c0bb08f018840f0e300f88a1bee6bceaec30b2934f4a27d57f",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:21+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-013",
+        "url_sha256": "5b0eff8831e114b707cba94e1cfbf9d8e25248b5cdb12dcabd8465465f62023a",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:00+00:00",
+        "last_ok": "2026-12-22T12:38:00+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 158,
+          "fail": 48
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-015",
+        "url_sha256": "af23236f95a0fa8217cffdd0745573f9c1a14eedf5c6cb4939d8f6d728f09c52",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:19+00:00",
+        "last_ok": "2026-12-22T12:38:19+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 446,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 149,
+          "fail": 47
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-015",
+        "url_sha256": "cb3c31e5b03e05f3f0a3f421e88b0f2e0cf781146b21f8206dd5566d49c94fc0",
+        "state": "failed",
+        "last_check": "2026-12-22T12:38:57+00:00",
+        "last_ok": "",
+        "failures": 198,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:18+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 197
+        }
+      },
+      {
+        "id": "PY-016",
+        "url_sha256": "ee15b97f99e2783d3345d677609f3d0f27b727ca5806ca40849561c0da16e663",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:51+00:00",
+        "last_ok": "2026-12-22T12:38:51+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 375,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 141,
+          "fail": 36
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-017",
+        "url_sha256": "d922f34daae1fbfe8f270cf3b9260b9e2c8dcdcdc034cd5a338073c8c2656be3",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:39+00:00",
+        "last_ok": "2026-12-17T14:50:57+00:00",
+        "failures": 101,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:40+00:00",
+        "stats": {
+          "ok": 75,
+          "fail": 104
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-018",
+        "url_sha256": "9d75f9fa796e1ba751687f4fe4b5b5130dae26e1865a6358c71847b8f0a5c81c",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:15+00:00",
+        "last_ok": "2026-12-22T12:38:15+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 351,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 167,
+          "fail": 38
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-020",
+        "url_sha256": "1494500821ad9e5f99b6d6da119b9f40d0cd4e060ffe59f8f7d6163ae0d7472d",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "2026-12-22T12:37:48+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 375,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 184,
+          "fail": 22
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-021",
+        "url_sha256": "93745ee67e824d75c345afd9a087c25eff4265988be0ccf467d2588c94a9bee8",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "2026-12-17T17:40:28+00:00",
+        "failures": 31,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:04+00:00",
+        "stats": {
+          "ok": 52,
+          "fail": 56
+        }
+      },
+      {
+        "id": "PY-023",
+        "url_sha256": "1c2c94805d9a3624b8140450b0d1661cf9cbf5e04737d3a45bdf2b68f4214c0d",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:54+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-024",
+        "url_sha256": "1b81040aacaa4b8c0f6485db5ea7848d4e87c229a309c019cc8d03b80c06d735",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:06+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-026",
+        "url_sha256": "a12291654ab5ab49b29ad466cfce54c70b108409b342554ba0ccc573cef61bd4",
+        "state": "failed",
+        "last_check": "2026-12-22T12:39:11+00:00",
+        "last_ok": "2026-12-22T10:46:32+00:00",
+        "failures": 2,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T11:25:13+00:00",
+        "stats": {
+          "ok": 167,
+          "fail": 10
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-028",
+        "url_sha256": "750cb214916325cf0b575d14fdf61cda4f258fee1cbec4850f10892b501a134b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:39:22+00:00",
+        "last_ok": "2026-12-22T09:49:09+00:00",
+        "failures": 3,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T10:46:44+00:00",
+        "stats": {
+          "ok": 162,
+          "fail": 15
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-030",
+        "url_sha256": "ba055a78482d9652b50137063be5f8bbfee1fb8cad90c95192d8436a5c99c959",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:43+00:00",
+        "last_ok": "2026-12-17T17:40:40+00:00",
+        "failures": 30,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:18+00:00",
+        "stats": {
+          "ok": 59,
+          "fail": 48
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-031",
+        "url_sha256": "f880ff2ba0c17789911678058ae0e3787fadecddc7f97f16973933f963e0af08",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-14T22:06:47+00:00",
+        "failures": 93,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:47+00:00",
+        "stats": {
+          "ok": 38,
+          "fail": 95
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-032",
+        "url_sha256": "ce0aac5e80d50eddbc80975b6224c90dcd8b46ab66e684bb8e6cc33e0449f249",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:43+00:00",
+        "last_ok": "",
+        "failures": 143,
+        "media": {
+          "reason": "HTTP 403",
+          "http_status": 403
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 142
+        }
+      },
+      {
+        "id": "PY-032",
+        "url_sha256": "dde72cc39b7ac885eb8e3e44dd8ebf5fa9e65b7c72228debed2edd8a960f2c04",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:14+00:00",
+        "last_ok": "",
+        "failures": 180,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:23+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 179
+        }
+      },
+      {
+        "id": "PY-034",
+        "url_sha256": "7c599f3095088b57e56f28e01e8a034f8de34a1e6a3d045dde9a80e23e7e0113",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "2026-12-22T12:37:36+00:00",
+        "failures": 0,
+        "media": {
+          "width": 426,
+          "height": 238,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 331,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 80,
+          "fail": 85
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-034",
+        "url_sha256": "e79a1e94a20cb0b282de22b094577cd54d9488bf63c9a418bb8b352802de2f5a",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "2026-12-22T12:37:48+00:00",
+        "failures": 0,
+        "media": {
+          "width": 426,
+          "height": 238,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 372,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 79,
+          "fail": 86
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-034",
+        "url_sha256": "587712ff52b1b20eebc1ca0c8e03329f8f55f870b05ebd87bc102bae637dd4f5",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "2026-12-22T12:37:48+00:00",
+        "failures": 0,
+        "media": {
+          "width": 426,
+          "height": 238,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 372,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 79,
+          "fail": 109
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-036",
+        "url_sha256": "e270f8c916c1c33fb380c8a496881f3825293b4e7d58705a6ccfc1e20dc5cd7a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:23+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-038",
+        "url_sha256": "4e3ff73c1388640b28c62a773b888f143fb43d693ec1bb1e74b949e77af2bfd2",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:49+00:00",
+        "last_ok": "2026-12-16T21:23:14+00:00",
+        "failures": 44,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:29+00:00",
+        "stats": {
+          "ok": 15,
+          "fail": 92
+        }
+      },
+      {
+        "id": "PY-039",
+        "url_sha256": "29f1b9705fc9cf8ba4e130184e1f32136c6e3aa9600ee7a864df9b304cc0881b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:58+00:00",
+        "last_ok": "2026-12-16T19:25:37+00:00",
+        "failures": 55,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T11:17:40+00:00",
+        "stats": {
+          "ok": 15,
+          "fail": 99
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-040",
+        "url_sha256": "d42dd9c7e87f591be8f675f47c096485f8605f06d6a44fd056902237a08d1be6",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:51+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:24+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-041",
+        "url_sha256": "3e12c61794ba675f6cc10c0e8cb81ce60dd225e28763b9b357caea9d081bf413",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "2026-12-22T02:31:06+00:00",
+        "failures": 8,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T03:31:11+00:00",
+        "stats": {
+          "ok": 155,
+          "fail": 44
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-042",
+        "url_sha256": "ca12ad869d646b4cfd08a5331e0715b3c12e95b4e7e8fdad2d3ace0b8cc76fd8",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 207,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 206
+        }
+      },
+      {
+        "id": "PY-043",
+        "url_sha256": "d023e9d329e3d1481a347f193c7d50ea767b576e88200b52677f6bb5cd74abe8",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:58+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 133,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:55+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 133
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-044",
+        "url_sha256": "4097d3be176bdc40fd9bc23a5ec4fa7ac625fa1ac2e49b643308b12bed532c0e",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:14+00:00",
+        "last_ok": "",
+        "failures": 180,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 179
+        }
+      },
+      {
+        "id": "PY-045",
+        "url_sha256": "c0a0b9b5daaa3c336766954ae92491d174f067edfc243856fd50c74e2d3f027a",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:19+00:00",
+        "last_ok": "2026-12-22T12:38:19+00:00",
+        "failures": 0,
+        "media": {
+          "width": 480,
+          "height": 360,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 450,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 204,
+          "fail": 2
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-047",
+        "url_sha256": "03c6bfcc1efa25e004db60e6eb89e17c21fd92da7d12cde2c19371d791d3c38b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:43+00:00",
+        "last_ok": "",
+        "failures": 50,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T13:50:34+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 49
+        }
+      },
+      {
+        "id": "PY-049",
+        "url_sha256": "ccef48841413abf9e31120be9bf181a413b8e9935a94ac890d4883f70e4d53e5",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:19+00:00",
+        "last_ok": "2026-12-22T12:38:19+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 372,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 195,
+          "fail": 11
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-050",
+        "url_sha256": "f9f947b9edabc3ec076c68cd833b175dc68a77a7cfd18676302eb0bb8e3c6d2d",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:33+00:00",
+        "last_ok": "",
+        "failures": 143,
+        "media": {
+          "reason": "HTTP 403",
+          "http_status": 403
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 142
+        }
+      },
+      {
+        "id": "PY-050",
+        "url_sha256": "621d2231bd3a2c82ff26e531ffadcba9a35dddb6c99c72dfa10dc577e00fec6b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "",
+        "failures": 108,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:47+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 107
+        }
+      },
+      {
+        "id": "PY-050",
+        "url_sha256": "fddea0c3091a03951f0622975bafda32aae143b67973a5c274ca01493ed23c7c",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:14+00:00",
+        "last_ok": "",
+        "failures": 131,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T12:47:42+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 130
+        }
+      },
+      {
+        "id": "PY-051",
+        "url_sha256": "2b019718af55bee86d779d302e866766607aec75831ad2124793c5df3752704c",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "",
+        "failures": 114,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:54+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 114
+        }
+      },
+      {
+        "id": "PY-051",
+        "url_sha256": "7ff35dad16fd733af01eaa800f3ef80d46488754c7e71a97ff0b42388420fff4",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "2026-12-14T14:26:54+00:00",
+        "failures": 116,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 35,
+          "fail": 118
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-052",
+        "url_sha256": "90771e314317512d3d6dcacbf0abf38237d21d65cb3f446409b934ea82d2ef5f",
+        "state": "failed",
+        "last_check": "2026-12-22T12:38:57+00:00",
+        "last_ok": "",
+        "failures": 178,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:19:38+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 177
+        }
+      },
+      {
+        "id": "PY-053",
+        "url_sha256": "2f0c12d9c683da070121050c9429d94d264489b5b79f77ae3f0d783970bb0214",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:15+00:00",
+        "last_ok": "2026-12-17T18:17:07+00:00",
+        "failures": 38,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:42+00:00",
+        "stats": {
+          "ok": 54,
+          "fail": 60
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-054",
+        "url_sha256": "dab758bc04170da8fd0065a65bc0b55084bcdd6489efb2da6c70568fc938ce65",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:35+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 141,
+        "media": {
+          "reason": "HTTP 403",
+          "http_status": 403
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 141
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-054",
+        "url_sha256": "855c7db19b2ea6ad4c8be70c64940f62168347106096bddfbd9a29684555cf8c",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:49+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 140,
+        "media": {
+          "reason": "HTTP 403",
+          "http_status": 403
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 140
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-056",
+        "url_sha256": "3f231a1d0836cdec6d53a2b641e8bfbdb481dc39dcb5cd8b5ea54b6f4159a541",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:15+00:00",
+        "last_ok": "2026-12-22T12:38:15+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 128,
+          "fail": 71
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-056",
+        "url_sha256": "d4d99894d328f8bb44a5daf5daa926e215089ae3502936e6a36964a1c1204b94",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:15+00:00",
+        "last_ok": "2026-12-22T12:38:15+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 127,
+          "fail": 74
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-058",
+        "url_sha256": "26d19f0bba5c323709ff535f9faaf5d906af6c36d7c8ec4e8674a00ed39d6d11",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "",
+        "failures": 114,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:47+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 114
+        }
+      },
+      {
+        "id": "PY-058",
+        "url_sha256": "f1653f0ffa7bc887e68726e1f7ea30d3c74bede6139f88a1f3caf4eb4bcd0c9b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:51+00:00",
+        "last_ok": "2026-12-14T14:27:11+00:00",
+        "failures": 140,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:17+00:00",
+        "stats": {
+          "ok": 35,
+          "fail": 142
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-059",
+        "url_sha256": "c17e34f3e416b8fcff07d605bddd6b025c787cb5f4f72fdf52e8a6e1e5cfda7d",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "2026-12-22T12:37:07+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 449,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 101,
+          "fail": 75
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-060",
+        "url_sha256": "d82f6cd3ecd20ea241a630084e36a14d242fa9fae2bc22481fbffaf918cf5fdd",
+        "state": "ok",
+        "last_check": "2026-12-22T12:39:21+00:00",
+        "last_ok": "2026-12-22T12:39:21+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1092,
+          "height": 614,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 189,
+          "fail": 8
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-061",
+        "url_sha256": "fdbbc6db024780ebd598d307b4019528d9e16eb678b9cdd8fb45d0febd425f24",
+        "state": "failed",
+        "last_check": "2026-12-22T12:39:22+00:00",
+        "last_ok": "2026-12-22T11:26:50+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:39:22+00:00",
+        "stats": {
+          "ok": 121,
+          "fail": 76
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-149",
+        "url_sha256": "d3b5066265ab27e29e57855639cc3ce06fb9ebe0506fa3abaa01b9ce7c323aaa",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "2026-12-14T22:06:29+00:00",
+        "failures": 142,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:09+00:00",
+        "stats": {
+          "ok": 3,
+          "fail": 173
+        }
+      },
+      {
+        "id": "PY-062",
+        "url_sha256": "7c7a245a8ac6d9e07944fb00723dfd5df236b22ba61b8d3a0e1261b5a76ee68f",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:39+00:00",
+        "last_ok": "2026-12-22T12:38:39+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1920,
+          "height": 1080,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 315,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 199,
+          "fail": 6
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-065",
+        "url_sha256": "16e551d3fef99d531c9ed4fcfedaba8b080e469e9f35355ca5adf50bb77cf54a",
+        "state": "ok",
+        "last_check": "2026-12-22T12:39:21+00:00",
+        "last_ok": "2026-12-22T12:39:21+00:00",
+        "failures": 0,
+        "media": {
+          "width": 720,
+          "height": 480,
+          "video_codec": "mpeg2video",
+          "audio_codec": "mp2",
+          "sample_seconds": 15.0,
+          "frames": 426,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 188,
+          "fail": 14
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-065",
+        "url_sha256": "f8e3ca1f96560aaca9df5a7bae97f67fe19f0f81268a249fc9667035885296fc",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:47+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-067",
+        "url_sha256": "d1a95e6f31ad264046e2c7b16424a7d9cf996f7cc6c60bcab42df8a1f2b2beab",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "",
+        "failures": 177,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 176
+        }
+      },
+      {
+        "id": "PY-067",
+        "url_sha256": "b4bcf85691943886f0a29794588df24ef19d830cc35f6e170b2eff191a6e1b55",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:49+00:00",
+        "last_ok": "",
+        "failures": 113,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T12:47:58+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 113
+        }
+      },
+      {
+        "id": "PY-068",
+        "url_sha256": "8e20d5b68a8a5efa4408fe38b81455d79beb9b3494fc9dfefba16cefc1751c23",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:14+00:00",
+        "last_ok": "2026-12-17T18:17:55+00:00",
+        "failures": 66,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:18:47+00:00",
+        "stats": {
+          "ok": 79,
+          "fail": 67
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-071",
+        "url_sha256": "9f5bfd19f77528565b36f387710d0c048a6b9c399d057b26348ace607946a24a",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:51+00:00",
+        "last_ok": "2026-12-22T12:38:51+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 205,
+          "fail": 0
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-073",
+        "url_sha256": "8da8ca8662accf6c1f83307e8980d525912c8774ffbbda653a1e520e3d45efea",
+        "state": "ok",
+        "last_check": "2026-12-22T12:39:08+00:00",
+        "last_ok": "2026-12-22T12:39:08+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 445,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 201,
+          "fail": 4
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-075",
+        "url_sha256": "866d99662725a154f83fc8cb0a035858febf54cce8710398fe33081c77cbd5fa",
+        "state": "ok",
+        "last_check": "2026-12-22T12:39:32+00:00",
+        "last_ok": "2026-12-22T12:39:32+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1092,
+          "height": 614,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 449,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 162,
+          "fail": 35
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-076",
+        "url_sha256": "4b083c1d7c60cf1fae74d2c0b27c90fe114ecb287d542e31621ae5064dd9029a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:39:33+00:00",
+        "last_ok": "2026-12-18T11:18:59+00:00",
+        "failures": 119,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:00:20+00:00",
+        "stats": {
+          "ok": 62,
+          "fail": 135
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-077",
+        "url_sha256": "09feebb8c33c97e5a5725d7764f8ada0f3dd9cfadb22bb65ea3a4cc5f4bba2b0",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-18T12:53:10+00:00",
+        "failures": 101,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T13:56:32+00:00",
+        "stats": {
+          "ok": 4,
+          "fail": 172
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-078",
+        "url_sha256": "d4af68f6ca352796751ce670786a28b0199842ac52fb92c441f7c6eee34019d0",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:49+00:00",
+        "last_ok": "",
+        "failures": 50,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T13:50:44+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 49
+        }
+      },
+      {
+        "id": "PY-078",
+        "url_sha256": "00289a661e572f12341a04af56134e2be76777f2209330f350932e7ae1ce08ec",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "2026-12-17T18:18:19+00:00",
+        "failures": 66,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:19:13+00:00",
+        "stats": {
+          "ok": 71,
+          "fail": 75
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-079",
+        "url_sha256": "07cc12d6f68088ae926451c58642647355ddd85dd32cf368eafff775bcc44477",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "",
+        "failures": 50,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T13:50:54+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 49
+        }
+      },
+      {
+        "id": "PY-080",
+        "url_sha256": "8f546fdcafb7bcda1e18205e197148295cbcda73942654f70ede5855aca4e0c5",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:14+00:00",
+        "last_ok": "2026-12-22T10:47:22+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:37:14+00:00",
+        "stats": {
+          "ok": 131,
+          "fail": 45
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-081",
+        "url_sha256": "b07f914763d0f4255c73604e046676054c6abd465bc77eb178db9724744bae63",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:56+00:00",
+        "last_ok": "2026-12-22T12:38:56+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 449,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 163,
+          "fail": 33
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-082",
+        "url_sha256": "8e17edbf84d373a889c22d4383419f2e43dcfa084739d39fd767459aa65f2d0e",
+        "state": "suspect",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "2026-12-22T10:47:53+00:00",
+        "failures": 1,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 448,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 15.04,
+          "reason": "muestra predominantemente negra, congelada o silenciosa; requiere revisión"
+        },
+        "failure_since": "2026-12-22T12:37:26+00:00",
+        "stats": {
+          "ok": 88,
+          "fail": 88
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-083",
+        "url_sha256": "b75a61b6096221051736106d01720a4fffc0fe8525019988a361e9834f6d65e6",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "2026-12-17T18:18:19+00:00",
+        "failures": 30,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T12:47:58+00:00",
+        "stats": {
+          "ok": 65,
+          "fail": 42
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-088",
+        "url_sha256": "40ad6750fee554ac54f4f6a420c368df06b4d1e7ff1bb1447472b3590d3040d3",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:07+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T12:47:55+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-088",
+        "url_sha256": "4237aa65903bac2d84b7a62b2960b66bf42e74a3e57152846b440fc83bfa139a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 206,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:19:13+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 205
+        }
+      },
+      {
+        "id": "PY-088",
+        "url_sha256": "c8c2b87791c0b46d7a87a22b142fff0d5337f8a519b491d0110d0cf49d8842b8",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:51+00:00",
+        "last_ok": "",
+        "failures": 205,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:04+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 204
+        }
+      },
+      {
+        "id": "PY-088",
+        "url_sha256": "f052b0786501e5a71c58629fab84a6d741e7c4421b1d9f0466d58ca5dd420575",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 206,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:19:13+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 205
+        }
+      },
+      {
+        "id": "PY-088",
+        "url_sha256": "4972d75bfb01ca30b99ef9e3696318335a500ce45233e138af821b45090a28ba",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 205,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:17:04+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 204
+        }
+      },
+      {
+        "id": "PY-090",
+        "url_sha256": "861c66bf06fb5976cf79ec0dd6f010e6781e95a00eec203e44d0f7b0410d3887",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:56+00:00",
+        "last_ok": "2026-12-22T12:38:56+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.0,
+          "frames": 900,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 181,
+          "fail": 19
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-091",
+        "url_sha256": "36f3e800578105b9a2d82a15a88d6c5fb50f7c899d79a8569c0bf3535cbf1042",
+        "state": "ok",
+        "last_check": "2026-12-22T12:38:56+00:00",
+        "last_ok": "2026-12-22T12:38:56+00:00",
+        "failures": 0,
+        "media": {
+          "width": 720,
+          "height": 480,
+          "video_codec": "mpeg2video",
+          "audio_codec": "mp2",
+          "sample_seconds": 15.0,
+          "frames": 424,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 187,
+          "fail": 14
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-092",
+        "url_sha256": "8b7033d56159e523ad9b8b1f2cbd4a2ff3f684ff3900c52271ac69c13a322bf9",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:39+00:00",
+        "last_ok": "",
+        "failures": 114,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T13:50:34+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 113
+        }
+      },
+      {
+        "id": "PY-092",
+        "url_sha256": "def2d6c63029e3f99743b01d2bbf966870185b98d2619a9a49035bca2efafd5a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:44+00:00",
+        "last_ok": "",
+        "failures": 132,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:17+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 132
+        }
+      },
+      {
+        "id": "PY-092",
+        "url_sha256": "49e4f8d32db8ca19f9d9412fb289030ab7ff9eb833ee7820977b7aec2ace1794",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:39+00:00",
+        "last_ok": "2026-12-16T20:42:50+00:00",
+        "failures": 68,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T12:47:39+00:00",
+        "stats": {
+          "ok": 61,
+          "fail": 70
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-094",
+        "url_sha256": "0cfef841e039096cc805fb4e9b0769a59bc3206569d8cc2a862f2870442ecd43",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:15+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T13:50:34+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-094",
+        "url_sha256": "1022657839425ddab5cb6803f886f9f991add4b7fa68db02ef1658a5b72edf8a",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "",
+        "failures": 153,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T11:17:09+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 152
+        }
+      },
+      {
+        "id": "PY-094",
+        "url_sha256": "dc6ea802be6780e782fe46ea114dc863f473508d992aefa2f5591f302a935169",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "",
+        "failures": 177,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T11:17:17+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 176
+        }
+      },
+      {
+        "id": "PY-094",
+        "url_sha256": "04ae75f97ee21f7ec5ea23120d77ac5a0f3dd8500bff2540a71bb5fef9580487",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:33+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 173,
+        "media": {
+          "width": 0,
+          "height": 0,
+          "video_codec": "",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T11:18:06+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 173
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-095",
+        "url_sha256": "ca9e24a18d45a4d18c9ff9821bcef4b489a94e07e44aa159cfc83f2036688398",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 77,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 77
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-096",
+        "url_sha256": "ca013f8df1ec8bb881a10ed1b3bc471cd853bc1585a62165ba383b45c67662ac",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:33+00:00",
+        "last_ok": "2026-12-22T10:48:14+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:37:33+00:00",
+        "stats": {
+          "ok": 159,
+          "fail": 17
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-097",
+        "url_sha256": "9d1bf7feabaeb27e258d3383d50b37be3343c962dd6b0de3eba0595ec5f423f4",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:26+00:00",
+        "last_ok": "2026-12-22T11:25:05+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:37:26+00:00",
+        "stats": {
+          "ok": 149,
+          "fail": 52
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-097",
+        "url_sha256": "91e465bb8822eba194fc09ce7d7a44dbeb8b8d63599d724285836e4fe02731c0",
+        "state": "ok",
+        "last_check": "2026-12-22T12:39:09+00:00",
+        "last_ok": "2026-12-22T12:39:09+00:00",
+        "failures": 0,
+        "media": {
+          "width": 720,
+          "height": 480,
+          "video_codec": "mpeg2video",
+          "audio_codec": "mp2",
+          "sample_seconds": 15.0,
+          "frames": 434,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 154,
+          "fail": 47
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-098",
+        "url_sha256": "4faec5cfa12dfcc620e59443387c2baf163dfc0b1512ea2f459197fc3f8dbf88",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:35+00:00",
+        "last_ok": "2026-12-22T10:48:28+00:00",
+        "failures": 1,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-22T12:37:35+00:00",
+        "stats": {
+          "ok": 113,
+          "fail": 63
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-099",
+        "url_sha256": "2ba7295ac4011991eb6e7880cc9d865d94a5ffe884a77877ac58d357154634d8",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:22+00:00",
+        "last_ok": "",
+        "failures": 131,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T12:47:50+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 130
+        }
+      },
+      {
+        "id": "PY-100",
+        "url_sha256": "b1ab362805f2e6f3faf68945fedde87825f56faf19e4bff1b6c9ae818ef25932",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:33+00:00",
+        "last_ok": "2026-12-18T15:59:28+00:00",
+        "failures": 51,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T17:52:58+00:00",
+        "stats": {
+          "ok": 42,
+          "fail": 88
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-101",
+        "url_sha256": "59475aeb6e18e3f92c7f1dfacb1a4456b6db94a1fcf42cab107db51951bcc339",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:43+00:00",
+        "last_ok": "2026-12-01T00:00:00+00:00",
+        "failures": 76,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T11:17:04+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 76
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-101",
+        "url_sha256": "64318e5347bdc9adf8e353c5bc2ab7476a81bcfaed06a565873d4f7ee369b85b",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:33+00:00",
+        "last_ok": "",
+        "failures": 177,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T11:18:19+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 176
+        }
+      },
+      {
+        "id": "PY-101",
+        "url_sha256": "9437dbf03e3b536817a5bc26a34b04912f126c87fedddec48e4d218f7fda9b06",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:50+00:00",
+        "last_ok": "",
+        "failures": 205,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:18:19+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 204
+        }
+      },
+      {
+        "id": "PY-101",
+        "url_sha256": "741725a5938c2332473071d47bd15960d0b368393d21923cbe3a923ba2a06d16",
+        "state": "failed",
+        "last_check": "2026-12-22T12:38:00+00:00",
+        "last_ok": "",
+        "failures": 204,
+        "media": {
+          "reason": "gaierror"
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 203
+        }
+      },
+      {
+        "id": "PY-101",
+        "url_sha256": "0e37b01b714c1bd3b9e69ea547decad808b48395d7a779fd339ec5680c73bb69",
+        "state": "failed",
+        "last_check": "2026-12-22T12:38:00+00:00",
+        "last_ok": "",
+        "failures": 153,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "",
+          "reason": "sin pista de video o audio"
+        },
+        "failure_since": "2026-12-18T11:18:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 152
+        }
+      },
+      {
+        "id": "PY-102",
+        "url_sha256": "e2683c19dbccace11474dc3ead911c7f2f4fbba632e0e4492bea19265f75044d",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:51+00:00",
+        "last_ok": "2026-12-20T12:44:13+00:00",
+        "failures": 24,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-20T14:31:19+00:00",
+        "stats": {
+          "ok": 97,
+          "fail": 32
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-103",
+        "url_sha256": "f7bb37f0a2122906d51c2f041f598eb46658475b548b0d9743f080c33de5eb3f",
+        "state": "ok",
+        "last_check": "2026-12-22T12:37:48+00:00",
+        "last_ok": "2026-12-22T12:37:48+00:00",
+        "failures": 0,
+        "media": {
+          "width": 1280,
+          "height": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "sample_seconds": 15.01,
+          "frames": 376,
+          "black_seconds": 0,
+          "freeze_seconds": 0,
+          "silence_seconds": 0
+        },
+        "stats": {
+          "ok": 129,
+          "fail": 47
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-105",
+        "url_sha256": "08c480aeb385d9f509a4ef0604cd78caebf5856d2689f8a77f12c50e42e8ff25",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-18T15:58:27+00:00",
+        "failures": 51,
+        "media": {
+          "reason": "HTTP 403",
+          "http_status": 403
+        },
+        "failure_since": "2026-12-18T16:35:43+00:00",
+        "stats": {
+          "ok": 69,
+          "fail": 60
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-106",
+        "url_sha256": "41bfa36d55d899b7313b56fd2dd01083a2ff192e99ac91e26ee18b6fa7548994",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:56+00:00",
+        "last_ok": "2026-12-17T15:41:40+00:00",
+        "failures": 40,
+        "media": {
+          "reason": "HTTP 404",
+          "http_status": 404
+        },
+        "failure_since": "2026-12-18T11:17:29+00:00",
+        "stats": {
+          "ok": 4,
+          "fail": 109
+        },
+        "local_retest": true
+      },
+      {
+        "id": "PY-107",
+        "url_sha256": "53a7d1de1bbf3eeaf6513954d80f50df647332b87371a13ac8f4eb2aaa6f88d5",
+        "state": "failed",
+        "last_check": "2026-12-22T12:36:43+00:00",
+        "last_ok": "",
+        "failures": 177,
+        "media": {
+          "reason": "servidor no accesible"
+        },
+        "failure_since": "2026-12-18T11:17:40+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 176
+        }
+      },
+      {
+        "id": "PY-037",
+        "url_sha256": "be1c669e127269ea890e0708e8f5f9cbc935fc7a4d236a824f1628008ae2f0ef",
+        "state": "failed",
+        "last_check": "2026-12-22T12:37:36+00:00",
+        "last_ok": "",
+        "failures": 97,
+        "media": {
+          "reason": "ffprobe sin acceso o sin decodificación"
+        },
+        "failure_since": "2026-12-18T11:16:59+00:00",
+        "stats": {
+          "ok": 0,
+          "fail": 97
+        }
+      }
+    ],
+    "samsung_reports": [
+      {
+        "id": "PY-017",
+        "url_sha256": "d922f34daae1fbfe8f270cf3b9260b9e2c8dcdcdc034cd5a338073c8c2656be3",
+        "samsung": "failed",
+        "samsung_date": "2026-12-22"
+      },
+      {
+        "id": "PY-092",
+        "url_sha256": "49e4f8d32db8ca19f9d9412fb289030ab7ff9eb833ee7820977b7aec2ace1794",
+        "samsung": "failed",
+        "samsung_date": "2026-12-22"
+      }
+    ]
+  }
+}
