@@ -41,7 +41,7 @@ jobs:
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
       - name: Validar archivos y catálogo sin modificarlo
         run: |
-          python3 -m py_compile Actualizar.py Motor_IPTV.py
+          python3 -m py_compile Actualizar.py Motor_IPTV.py Fichas_Paraguay.py
           python3 Actualizar.py selftest
       - name: Respaldo antes de instalar o restaurar
         if: steps.mode.outputs.mode == 'activate' || steps.mode.outputs.mode == 'restore'

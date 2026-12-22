@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, build_opener
 import Motor_IPTV as m
+import Fichas_Paraguay as fichas
 
 ROOT=Path(__file__).resolve().parent
 STATE=ROOT/'Estado_IPTV'
@@ -279,7 +280,7 @@ def official_scan(d,c,page,events):
    try:
     t,v=bounded(8,fetch_page,frames[0],hosts);a,_,b=parse_public_media(t,v,hosts);links|=a;embeds+=b
    except Exception:pass
-  st['last']=m.NOW();st['errors']=0;st['last_found']=len(links);st['embed_hosts']=sorted(set(embeds))
+  st['last']=m.NOW();st['errors']=0;st.pop('last_error',None);st['last_found']=len(links);st['embed_hosts']=sorted(set(embeds))
   count=0
   for u in sorted(links):
    existing=next((s for s in c['signals'] if s['url']==u),None)
@@ -307,7 +308,20 @@ def feed_scan(d,source,scope,events,deadline=None):
   if not rr:return 0
   # Cross-scope records are not allowed to approve an identity by mere URL.
   result=m.import_public_rows(d,rr,source,events)
-  st['last']=m.NOW();st['errors']=0;st['last_import']=dict(result);st['discoveries']+=result['new_signals']
+  # Narrow evidence gate for the country-specific Nexonic catalog: identity
+  # already matched by the importer, and only independently recorded owner hosts.
+  # Other candidates remain unapproved, including unreviewed provider/CDN links.
+  if scope=='Paraguay' and source.get('official_hosts_by_id'):
+   for c in d['channels']:
+    allowed=set(source['official_hosts_by_id'].get(c['id'],[]))
+    if not allowed or c.get('identity_pending') or c.get('excluded'):continue
+    for sig in c['signals']:
+     p=urlsplit(sig['url'])
+     if u not in sig.get('source_urls',[]) or sig.get('approved') or sig.get('revoked') or sig.get('options') or sig.get('identity_hold'):continue
+     if p.hostname in allowed and not p.query and not p.fragment and p.path.lower().endswith('.m3u8') and m.safe_url(sig['url']):
+      sig['approved']=True;sig['check_allowed']=True
+      sig['approval_basis']='Catálogo público con correspondencia de dominio oficial investigada; requiere dos controles multimedia'
+  st['last']=m.NOW();st['errors']=0;st.pop('last_error',None);st['last_import']=dict(result);st['discoveries']+=result['new_signals']
   events.append(['','','','fuente','ok',source['id']+': '+json.dumps(dict(result),ensure_ascii=False)])
   return result['new_signals']
  except Exception as e:
@@ -315,27 +329,31 @@ def feed_scan(d,source,scope,events,deadline=None):
 def discover_py(d,cfg,events):
  deadline=time.monotonic()+int(cfg['national_discovery_budget_seconds'])
  byid={c['id']:c for c in d['channels']};attempts=new=0
- # Store all source references, but auto-discover only individually researched
- # official pages. Generic/regional directories are not assumed to be official.
+ # Do not share changes to the source registry across partitions.
+ existing={f['id']:f for f in d.get('sources',[])}
+ for f in cfg.get('national_feeds',[]):
+  if f['id'] in existing:existing[f['id']].update(f)
+  else:d.setdefault('sources',[]).append(copy.deepcopy(f))
  for p in cfg['official_pages']:
   c=byid.get(p['id'])
-  if c:m.src(c,p['url'],'reference')
+  if c:m.src(c,p['url'],p['type'])
  pages=[(byid[p['id']],p) for p in cfg['official_pages'] if p['type'] in ('official','provider') and p['id'] in byid]
- pages.sort(key=lambda cp:(cp[1]['type']!='official',m.source_stats(d,cp[1]['url']).get('last_attempt',''),cp[0]['id'] not in ('PY-092','PY-043','PY-088','PY-094','PY-101')))
- for c,p in pages:
-  if p['type']!='official':continue
+ pages.sort(key=lambda cp:(cp[1]['type']!='official',cp[0]['id'] not in fichas.CRITICAL,m.source_stats(d,cp[1]['url']).get('last_attempt','')))
+ # Critical official pages, then national playlists, then remaining pages.
+ critical=[(c,p) for c,p in pages if p['type']=='official' and c['id'] in fichas.CRITICAL]
+ others=[(c,p) for c,p in pages if (c,p) not in critical]
+ for c,p in critical:
   if time.monotonic()>=deadline:break
   new+=official_scan(d,c,p,events);attempts+=1
- # Consult the country's public M3U after critical stations. It is review-only.
  for f in d.get('sources',[]):
   if time.monotonic()>=deadline:break
   if f.get('enabled') and f.get('type')=='m3u' and f.get('group')=='Paraguay':
    new+=feed_scan(d,f,'Paraguay',events,deadline);attempts+=1
- for c,p in pages:
-  if p['type']!='provider':continue
+ for c,p in others:
   if time.monotonic()>=deadline:break
   new+=official_scan(d,c,p,events);attempts+=1
  d['last_discovery']=clock()
+ d['national_source_revision']=cfg.get('recovery_revision','')
  return new,attempts
 def discover_int(d,cfg,events):
  feeds=[f for f in d.get('sources',[]) if f.get('enabled') and f.get('type')=='m3u' and f.get('group')!='Paraguay']
@@ -431,6 +449,7 @@ def save(cats,parts,ctl,original,events,files,all_ok):
  for s,(catfile,listfile) in SCOPES.items():
   jwrite(STATE/catfile,cats[s]);m.atomic(STATE/listfile,parts[s])
  ctl['last_publication']=sha(combined);ctl['last_run']=m.NOW();jwrite(CONTROL,ctl)
+ fichas.write(STATE/'Fichas_Paraguay.md',cats['Paraguay'],parts['Paraguay'],source_config(),ctl['last_run'])
  m.atomic(LIVE,combined)
  # History retained 30 days, counters in each catalog remain cumulative.
  if events:
@@ -446,6 +465,7 @@ def artifacts(cats,parts,report):
  REVIEW.mkdir(exist_ok=True)
  m.review_artifacts(cats['Paraguay'],REVIEW)
  jwrite(REVIEW/'Resumen.json',report)
+ fichas.write(REVIEW/'Fichas_Paraguay.md',cats['Paraguay'],parts['Paraguay'],source_config(),m.NOW())
  # Optional small list of only checker-verified national signals for local use.
  # It is not published as production, and includes previous Samsung rejections
  # only as explicit test candidates.
@@ -487,6 +507,7 @@ def run(mode,offline=False):
    reference=cats[s];baseline=parts[s]
    quota=228 if s=='Paraguay' else min(12,stats.get('Paraguay',{}).get('checked',0)//19)
    due=clock()-reference.get('last_discovery',0)>=3600*cfg['discovery_interval_hours']
+   if s=='Paraguay' and cfg.get('recovery_revision')!=reference.get('national_source_revision'):due=True
    if s=='Internacional':due=due and ctl.get('discovery_credit',0)>=19
    try:
     candidate,newlist,ev,info=mutate(reference,cats[other],baseline,parts[other],cfg,s,quota,due,files,offline)
@@ -558,6 +579,13 @@ def selftest():
  s={'url':'https://example.com/a.m3u8','approved':True,'state':'ok','consecutive_ok':1}
  assert not m.viable(s,True);s['consecutive_ok']=2;assert m.viable(s,True);s['samsung']='failed';assert not m.viable(s,True)
  assert preserve_unchecked(parts['Internacional'],'#EXTM3U\n',set(),cats['Internacional']['group_order'])==parts['Internacional']
+ report_text=fichas.render(cats['Paraguay'],parts['Paraguay'],cfg,m.NOW())
+ assert report_text.count('\n### ')==len(cats['Paraguay']['channels'])
+ assert fichas.health({}).startswith('Sin datos')
+ assert '&lt;' in fichas.safe('<script>')
+ assert m.next_probe_seconds({'published_before':False,'consecutive_ok':1,'state':'ok'},15,True)==60
+ assert m.next_probe_seconds({'published_before':True,'consecutive_ok':1,'state':'ok'},15,True)==15
+ print('PRUEBAS OK: fichas técnicas, control de calidad y recuperación nacional.')
  print('PRUEBAS OK: migración, números, identidades, guardias, aislamiento, fuentes públicas, promoción en dos pruebas.')
 def main():
  a=argparse.ArgumentParser();a.add_argument('mode',choices=['activate','maintain','preview','pause','restore','republish','site','selftest']);a.add_argument('--offline',action='store_true');a.add_argument('--force',action='store_true');args=a.parse_args()
