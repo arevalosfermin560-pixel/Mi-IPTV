@@ -314,8 +314,9 @@ def discover(d,events):
  new=0;idx=import_index(d)
  def source_rank(f):
   st=source_stats(d,f.get('url',''));return (st.get('ok',0)+1)/(st.get('ok',0)+st.get('fail',0)+2)
- for f in sorted(d.get('sources',[]),key=lambda f:(not f.get('world'),-source_rank(f))):
-  if not f.get('enabled') or f.get('type')!='m3u':continue
+ def scan_feed(f):
+  nonlocal new
+  if not f.get('enabled') or f.get('type')!='m3u':return
   u=f['url'];st=source_stats(d,u)
   try:
    text=fetch(u)
@@ -327,22 +328,40 @@ def discover(d,events):
    events.append(['','','','fuente','ok',f['id']+': '+json.dumps(dict(result),ensure_ascii=False)])
   except Exception as e:
    st['errors']+=1;st['last_error']=NOW();events.append(['','','','fuente','error',f['id']+': '+type(e).__name__])
- # per-channel official/provider pages. Only exact channel page and explicitly approved hosts.
+ # Consult national sources before all other sources. Do not consume the
+ # multimedia checking window with unbounded page discovery.
+ national=[f for f in d.get('sources',[]) if f.get('enabled') and f.get('type')=='m3u' and f.get('group')=='Paraguay']
+ remaining=[f for f in d.get('sources',[]) if f.get('enabled') and f.get('type')=='m3u' and f not in national]
+ for f in sorted(national,key=source_rank,reverse=True):scan_feed(f)
+ candidates=[]
  for c in d['channels']:
-  if c.get('excluded'):continue
-  for page in sorted(c.get('sources',[]),key=source_rank,reverse=True):
-   if page.get('kind') not in ('official_direct','provider_direct'):continue
-   u=page['url'];st=source_stats(d,u)
-   try:
-    text=html.unescape(fetch(u)).replace('\\/','/')
-    found={x for x in re.findall(r'https?://[^\s"\'<>\\]+?\.m3u8(?:\?[^\s"\'<>\\]*)?',text,re.I) if safe_url(x) and not urlsplit(x).query and urlsplit(x).hostname in page.get('approved_hosts',[])}
-    st['last']=NOW();st['errors']=0
-    for x in sorted(found):
-     if not any(s['url']==x for s in c['signals']):new+=1;st['discoveries']+=1
-     s=signal(c,x,source=u)
-     if s and len(found)==1 and page.get('kind')=='official_direct' and page.get('auto_approve') and not c.get('identity_pending') and not s.get('revoked'):
-      s['approved']=True;s.setdefault('approval_basis','Página oficial directa configurada; requiere prueba multimedia')
-   except Exception as e:st['errors']+=1;events.append([c['id'],c['name'],'','fuente','error',type(e).__name__])
+  if c.get('excluded') or c['group']!='Paraguay':continue
+  for page in c.get('sources',[]):
+   if page.get('kind') in ('official_direct','provider_direct'):
+    candidates.append((c,page))
+ # Official pages first; oldest attempt first within each class (rotating).
+ candidates.sort(key=lambda x:(x[1].get('kind')!='official_direct',source_stats(d,x[1]['url']).get('last_attempt',''),-source_rank(x[1])))
+ deadline=time.monotonic()+d['config'].get('py_discovery_seconds',180)
+ for c,page in candidates:
+  if time.monotonic()>=deadline:break
+  u=page['url'];st=source_stats(d,u);st['last_attempt']=NOW()
+  try:
+   text=html.unescape(fetch(u)).replace('\\/','/')
+   found={x for x in re.findall(r'https?://[^\s"\'<>\\]+?\.m3u8(?:\?[^\s"\'<>\\]*)?',text,re.I) if safe_url(x) and not urlsplit(x).query and urlsplit(x).hostname in page.get('approved_hosts',[])}
+   st['last']=NOW();st['errors']=0
+   for x in sorted(found):
+    if not any(s['url']==x for s in c['signals']):new+=1;st['discoveries']+=1
+    s=signal(c,x,source=u)
+    if s and len(found)==1 and page.get('kind')=='official_direct' and page.get('auto_approve') and not c.get('identity_pending') and not s.get('revoked'):
+     s['approved']=True;s.setdefault('approval_basis','Página oficial directa configurada; requiere prueba multimedia')
+  except Exception as e:st['errors']+=1;events.append([c['id'],c['name'],'','fuente','error',type(e).__name__])
+ # International discovery is lower priority; rotate feeds rather than
+ # always exhausting a cycle on the world's largest list. No deletion.
+ deadline=time.monotonic()+d['config'].get('international_discovery_seconds',25)
+ for f in sorted(remaining,key=lambda f:(source_stats(d,f['url']).get('last_attempt',''),-source_rank(f))):
+  if time.monotonic()>=deadline:break
+  source_stats(d,f['url'])['last_attempt']=NOW()
+  scan_feed(f)
  d['last_discovery']=int(time.time());return new
 
 # Decoding checks (only approved public links); sample length and measured resolution, black/freeze/silence flags.
@@ -352,7 +371,12 @@ def probe(u,seconds=15,local=False):
   common=['-hide_banner','-nostdin','-rw_timeout','7000000']
   protocols='http,https,tcp,tls,crypto' if not local else 'file,pipe,crypto'
   p=subprocess.run(['ffprobe','-hide_banner','-v','error','-rw_timeout','7000000','-protocol_whitelist',protocols,'-show_streams','-of','json',u],capture_output=True,text=True,timeout=18)
-  if p.returncode:return 'failed',{'reason':'ffprobe no disponible o sin acceso'}
+  if p.returncode:
+   # A single missing/blocked stream is not evidence that its entire host is down.
+   m=re.search(r'(?:HTTP error|Server returned|HTTP/\d(?:\.\d)?)\s*[: ]?\s*(\d{3})',p.stderr,re.I)
+   if m:return 'failed',{'reason':'HTTP '+m[1],'http_status':int(m[1])}
+   if re.search(r'connection refused|connection timed out|network is unreachable|temporary failure in name resolution|failed to resolve hostname',p.stderr,re.I):return 'failed',{'reason':'servidor no accesible'}
+   return 'failed',{'reason':'ffprobe sin acceso o sin decodificación'}
   streams=json.loads(p.stdout).get('streams',[]);v=next((s for s in streams if s.get('codec_type')=='video'),{});a=next((s for s in streams if s.get('codec_type')=='audio'),{})
   info={'width':v.get('width',0),'height':v.get('height',0),'video_codec':v.get('codec_name',''),'audio_codec':a.get('codec_name','')}
   if not v or not a:return 'failed',{**info,'reason':'sin pista de video o audio'}
@@ -374,57 +398,76 @@ def probe(u,seconds=15,local=False):
  except subprocess.TimeoutExpired:return 'failed',{'reason':'timeout'}
  except Exception as e:return 'failed',{'reason':type(e).__name__}
 
+def refresh_samsung(d,now=None):
+ now=now or dt.datetime.now(dt.timezone.utc)
+ age_days=d['config'].get('samsung_confirmation_days',7)
+ for c in d['channels']:
+  if c['group']!='Paraguay':continue
+  for s in c['signals']:
+   sam=s.get('samsung')
+   if sam=='ok':
+    try:
+     date=dt.datetime.fromisoformat(s.get('samsung_date','').replace('Z','+00:00'))
+     if date.tzinfo is None:date=date.replace(tzinfo=dt.timezone.utc)
+     stale=(now-date).total_seconds()>=age_days*86400
+    except (ValueError,TypeError,AttributeError):stale=True
+    s['samsung_stale']=stale
+    if stale:s['local_retest']=True
+   else:
+    s.pop('samsung_stale',None)
+    if s.get('approved') and s.get('state')=='ok' and sam in ('failed','audio_only','','pending',None):s['local_retest']=True
+
 def viable(s,py):
  if not s.get('approved') or s.get('revoked') or s.get('identity_hold') or not safe_url(s['url']) or s.get('samsung') in ('failed','audio_only','identity_pending'):return False
- if s.get('samsung')=='ok':return True
+ if s.get('samsung')=='ok':return True # Histórico: conservar hasta que Samsung confirme el fallo, sin contarlo como vigente.
  if s.get('state')=='ok':return True
  return bool(s.get('published_before') and s.get('failures',0)<3 and s.get('state') in ('legacy','failed','suspect') and not s.get('known_bad_initial'))
 
 def rank(s):
  st=s.get('stats',{}); total=st.get('ok',0)+st.get('fail',0)
- return (s.get('samsung')=='ok',s.get('state')=='ok',(st.get('ok',0)+1)/(total+2),s.get('media',{}).get('height',0),s.get('last_ok',''),s['url'])
+ return (s.get('samsung')=='ok' and not s.get('samsung_stale'),s.get('state')=='ok',(st.get('ok',0)+1)/(total+2),s.get('media',{}).get('height',0),s.get('last_ok',''),s['url'])
 
 def check(d,events):
- cfg=d['config']; now=int(time.time());hosts=d.setdefault('host_stats',{});checked=0;recovered=0;browser_candidates=[]
- tasks=[]
- for py,limit in [(True,cfg['py_batch']),(False,cfg['international_batch'])]:
-  rows=[(c,s) for c in d['channels'] if (c['group']=='Paraguay')==py and not c.get('excluded') for s in c['signals'] if (s.get('approved') or s.get('check_allowed')) and not s.get('revoked') and not s.get('identity_hold') and safe_url(s['url']) and s.get('samsung')!='identity_pending']
-  rows.sort(key=lambda x:(x[1].get('last_check',''),x[1].get('state')=='ok',x[0]['id'],x[1]['url']))
-  tasks+=rows[:limit]
- # Sequential waves: one stream per host per wave. A host with repeated failures goes into cooldown.
- pending=tasks[:];deadline=time.monotonic()+840
+ cfg=d['config']; now=int(time.time());hosts=d.setdefault('host_stats',{});checked=0;recovered=0;browser_candidates=[];checked_groups=Counter()
+ # National work first; no international check can consume a national slot.
+ deadline=time.monotonic()+840
  with ThreadPoolExecutor(max_workers=cfg['workers']) as pool:
-  while pending and time.monotonic()<deadline:
-   wave=[];rest=[];seen=set()
-   for c,s in pending:
-    h=urlsplit(s['url']).hostname;hs=hosts.setdefault(h,{'streak':0,'until':0})
-    if hs['until']>now:continue
-    if h in seen or len(wave)>=cfg['workers']:rest.append((c,s));continue
-    seen.add(h);wave.append((c,s))
-   if not wave:break
-   for (c,s),(state,detail) in zip(wave,pool.map(lambda t:probe(t[1]['url'],cfg['probe_seconds']),wave)):
-    old=s.get('state');s['last_check']=NOW();s['state']=state;s['media']=detail;st=s.setdefault('stats',{'ok':0,'fail':0});h=urlsplit(s['url']).hostname;hs=hosts[h]
-    if state=='ok':
-     s['failures']=0;s['last_ok']=NOW();st['ok']+=1;hs.update(streak=0,until=0);s.pop('known_bad_initial',None);s.pop('failure_since',None)
-     if s.get('samsung') in ('failed','audio_only'):s['local_retest']=True
-     elif s.get('samsung')=='ok':s.pop('local_retest',None)
-     if old in ('failed','suspect','pending'):recovered+=1
-     if viable(s,c['group']=='Paraguay'):browser_candidates.append((c,s))
-    else:
-     s['failures']=s.get('failures',0)+1;st['fail']+=1
-     # Do not treat frozen/silent content or missing tracks as host failure.
-     if detail.get('reason') in ('timeout','ffprobe no disponible o sin acceso'):
-      hs['streak']+=1
-      if hs['streak']>=cfg['host_fail_limit']:hs['until']=now+60*cfg['host_cooldown_minutes'];hs['streak']=0
-     s.setdefault('failure_since',NOW())
-     try: persistent=(dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(s['failure_since'])).total_seconds()>=7*86400
-     except ValueError:persistent=False
-     if s.get('samsung')=='ok' and persistent:s['local_retest']=True
-    for u in s.get('source_urls',[]):
-     if u.startswith(('http://','https://')):source_stats(d,u)['ok' if state=='ok' else 'fail']+=1
-    events.append([c['id'],c['name'],s['url'],'checker',state,json.dumps(detail,ensure_ascii=False)]);checked+=1
-   pending=rest
- return checked,recovered,browser_candidates
+  for py,limit in [(True,cfg['py_batch']),(False,cfg['international_batch'])]:
+   if not py:limit=min(limit,checked_groups['Paraguay']//19)
+   rows=[(c,s) for c in d['channels'] if (c['group']=='Paraguay')==py and not c.get('excluded') for s in c['signals'] if (s.get('approved') or s.get('check_allowed')) and not s.get('revoked') and not s.get('identity_hold') and safe_url(s['url']) and s.get('samsung')!='identity_pending']
+   rows.sort(key=lambda x:((0 if py and x[0]['id'] in ('PY-092','PY-017','PY-107') and x[1].get('state')!='ok' else 1),x[1].get('last_check',''),x[1].get('state')=='ok',x[0]['id'],x[1]['url']))
+   pending=rows[:limit]
+   while pending and time.monotonic()<deadline:
+    wave=[];rest=[];seen=set()
+    for c,s in pending:
+     h=urlsplit(s['url']).hostname;hs=hosts.setdefault(h,{'streak':0,'until':0})
+     if hs['until']>now:continue
+     if h in seen or len(wave)>=cfg['workers']:rest.append((c,s));continue
+     seen.add(h);wave.append((c,s))
+    if not wave:break
+    for (c,s),(state,detail) in zip(wave,pool.map(lambda t:probe(t[1]['url'],cfg['probe_seconds']),wave)):
+     old=s.get('state');s['last_check']=NOW();s['state']=state;s['media']=detail;st=s.setdefault('stats',{'ok':0,'fail':0});h=urlsplit(s['url']).hostname;hs=hosts[h]
+     if state=='ok':
+      s['failures']=0;s['last_ok']=NOW();st['ok']+=1;hs.update(streak=0,until=0);s.pop('known_bad_initial',None);s.pop('failure_since',None)
+      if s.get('samsung') in ('failed','audio_only'):s['local_retest']=True
+      elif s.get('samsung')=='ok' and not s.get('samsung_stale'):s.pop('local_retest',None)
+      if old in ('failed','suspect','pending'):recovered+=1
+      if viable(s,c['group']=='Paraguay'):browser_candidates.append((c,s))
+     else:
+      s['failures']=s.get('failures',0)+1;st['fail']+=1
+      # Do not treat frozen/silent content or missing tracks as host failure.
+      if detail.get('reason') in ('timeout','servidor no accesible'):
+       hs['streak']+=1
+       if hs['streak']>=cfg['host_fail_limit']:hs['until']=now+60*cfg['host_cooldown_minutes'];hs['streak']=0
+      s.setdefault('failure_since',NOW())
+      try: persistent=(dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(s['failure_since'])).total_seconds()>=7*86400
+      except ValueError:persistent=False
+      if s.get('samsung')=='ok' and persistent:s['local_retest']=True
+     for u in s.get('source_urls',[]):
+      if u.startswith(('http://','https://')):source_stats(d,u)['ok' if state=='ok' else 'fail']+=1
+     events.append([c['id'],c['name'],s['url'],'checker',state,json.dumps(detail,ensure_ascii=False)]);checked+=1;checked_groups['Paraguay' if c['group']=='Paraguay' else 'Internacional']+=1
+    pending=rest
+ return checked,recovered,browser_candidates,checked_groups
 
 # Optional browser check. Real browser origin is our own Pages URL (virtual route), no bypass of CORS/DRM.
 def browser_check(rows,events,limit):
@@ -520,12 +563,14 @@ def import_reports(d,events):
   for r in rows:
    for c,s in idx[r.get('url','').strip()]:
     if kind=='checker_externo':
-     state=r.get('status',r.get('estado',''));s['external_checker']={'status':state,'date':r.get('fecha') or NOW(),'note':r.get('note','')}
+     state=r.get('status',r.get('estado',''));
+     if state.strip().casefold() in ('','not tested','no probado'):continue
+     s['external_checker']={'status':state,'date':r.get('fecha') or NOW(),'note':r.get('note','')}
     else:
      state=r.get('estado_samsung','').strip().lower();state={'si':'ok','sí':'ok','funciona':'ok','no':'failed','no funciona':'failed','solo audio':'audio_only','solamente audio':'audio_only'}.get(state,state)
      if state not in ('ok','failed','audio_only','identity_pending'):continue
-     s['samsung']=state;s['samsung_date']=r.get('fecha') or NOW();s.pop('local_retest',None)
-     if state=='ok' and (s.get('approved') or r.get('autorizado','').lower() in ('si','sí','true')):s['approved']=True;s['state']='ok';s['failures']=0;s['last_ok']=NOW();s.pop('known_bad_initial',None)
+     s['samsung']=state;s['samsung_date']=r.get('fecha') or NOW();s.pop('local_retest',None);s.pop('samsung_stale',None)
+     if state=='ok' and (s.get('approved') or r.get('autorizado','').lower() in ('si','sí','true')):s['approved']=True;s['state']='ok';s['failures']=0;s['last_ok']=NOW();s.pop('known_bad_initial',None);s.pop('failure_since',None)
     events.append([c['id'],c['name'],s['url'],kind,state,'Importado por URL exacta'])
   consumed.append(p)
  return consumed
@@ -584,10 +629,17 @@ def render(d):
   if wait:waits[screen_path(c)]=c['name'];stats['waiting']+=1
   else:
    stats['published']+=1
-   if s.get('samsung')=='ok':stats['samsung_ok']+=1
+   if s.get('samsung')=='ok' and not s.get('samsung_stale'):stats['samsung_ok']+=1
    elif s.get('state')=='ok':stats['checker_ok']+=1
    else:stats['legacy_or_grace']+=1
-   if c['group']=='Paraguay':stats['py_signals']+=1
+   if c['group']=='Paraguay':
+    stats['py_signals']+=1
+    if s.get('samsung')=='ok' and not s.get('samsung_stale'):stats['py_samsung_recent']+=1
+    elif s.get('state')=='ok':stats['py_checker_only']+=1
+    else:
+     stats['py_grace']+=1
+     if s.get('samsung_stale'):stats['py_historical_needs_device_test']+=1
+    if s.get('samsung_stale'):stats['py_samsung_historical_published']+=1
    k=espn(c['name'])
    if k:espn_counts[k]+=1
   return True
@@ -603,8 +655,8 @@ def render(d):
  expected={c['id'] for c in d['channels'] if c['group']=='Paraguay' and not c.get('excluded') and not event(c['name'],c['group'])}
  if not expected<=visible:raise RuntimeError('Se perderían identidades paraguayas: '+str(expected-visible))
  if any(n>d['config']['espn_limit'] for n in espn_counts.values()):raise RuntimeError('Exceso ESPN')
- for k in ('events_excluded','published','waiting','py_signals','samsung_ok','checker_ok','legacy_or_grace'):stats.setdefault(k,0)
- stats['py_channels']=len(expected);stats['py_with_signal']=len(expected)-len(waits);stats['visible_total']=sum(counts.values());stats['pending_approval']=sum(not s.get('approved') for c in d['channels'] for s in c['signals'] if not c.get('excluded'));stats['local_retest']=sum(bool(s.get('local_retest')) for c in d['channels'] for s in c['signals']);stats['espn_published']=sum(espn_counts.values())
+ for k in ('events_excluded','published','waiting','py_signals','samsung_ok','checker_ok','legacy_or_grace','py_samsung_recent','py_checker_only','py_grace','py_samsung_historical_published','py_historical_needs_device_test'):stats.setdefault(k,0)
+ stats['py_channels']=len(expected);stats['py_with_signal']=len(expected)-len(waits);stats['py_waiting']=len(waits);stats['visible_total']=sum(counts.values());stats['pending_approval']=sum(not s.get('approved') for c in d['channels'] for s in c['signals'] if not c.get('excluded'));stats['local_retest']=sum(bool(s.get('local_retest')) for c in d['channels'] for s in c['signals']);stats['espn_published']=sum(espn_counts.values())
  return '\n'.join(out)+'\n',counts,waits,stats
 
 def append_log(d,events):
@@ -646,17 +698,23 @@ def approve_candidates(d):
   candidate['status']='identidad incorporada; enlaces por revisar'
 
 def review_artifacts(d,folder):
- folder.mkdir(parents=True,exist_ok=True);test=['#EXTM3U'];used=set();report=[]
+ folder.mkdir(parents=True,exist_ok=True);test=['#EXTM3U'];used=set();report=[];local=[]
  for c in d['channels']:
   for s in c['signals']:
    if c.get('excluded'):continue
    state=s.get('state','pending');sam=s.get('samsung','');approved=bool(s.get('approved'));check=s.get('last_check','')
    if not approved or state!='ok' or s.get('local_retest') or sam in ('failed','audio_only'):
     report.append([c['id'],c['number'],s.get('number',''),digest(s['url']),c['name'],c['group'],state,sam,approved,check,s.get('failures',0),s.get('source',''),s.get('media',{}).get('reason',''),s.get('local_retest',False)])
-   if c['group']=='Paraguay' and approved and not s.get('revoked') and not s.get('identity_hold') and safe_url(s['url']) and s['url'] not in used and ((state=='ok' and sam in ('failed','audio_only')) or s.get('local_retest')):
-    used.add(s['url']);test.extend([render_header(c,s,alt=1),s['url']])
+   if c['group']=='Paraguay' and approved and not s.get('revoked') and not s.get('identity_hold') and safe_url(s['url']) and sam!='identity_pending' and s['url'] not in used and ((state=='ok' and sam in ('failed','audio_only')) or s.get('local_retest')):
+    used.add(s['url']);local.append((c,s))
  with (folder/'Revision.csv').open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.writer(f);w.writerow(['id','numero_canal','numero_senal','huella_url','canal','grupo','checker','samsung','aprobado','ultima_prueba','fallos','fuente','detalle','repetir_local']);w.writerows(report)
+ priority={'PY-092':0,'PY-017':1,'PY-107':2}
+ local.sort(key=lambda cs:(priority.get(cs[0]['id'],3),cs[1].get('state')!='ok',cs[0]['number'],cs[1]['number']))
+ with (folder/'Prueba_Samsung.csv').open('w',encoding='utf-8-sig',newline='') as f:
+  w=csv.writer(f);w.writerow(['numero','canal','url','estado_samsung','fecha'])
+  for c,s in local:
+   h=render_header(c,s,alt=1);test.extend([h,s['url']]);w.writerow([s['number'],c['name'],s['url'],'',''])
  if len(test)>1:atomic(folder/'Prueba_Samsung.m3u','\n'.join(test)+'\n')
  atomic(folder/'Fuentes.json',json.dumps({'sources':d.get('sources',[]),'source_stats':d.get('source_stats',{}),'historical_import':d.get('historical_import',[]),'restricted':d.get('import_flags',{})},ensure_ascii=False,indent=2)+'\n')
 
@@ -676,7 +734,7 @@ def prune_log():
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('mode',choices=['preview','activate','maintain','cleanup','site']);p.add_argument('--offline',action='store_true');p.add_argument('--refresh-preview',action='store_true');p.add_argument('--browser',action='store_true');p.add_argument('--confirm-cleanup',action='store_true');p.add_argument('--allow-mass-drop',action='store_true');a=p.parse_args()
- d=json.loads(DB.read_text(encoding='utf-8-sig'));events=[];initial=not d.get('active');checked=recovered=new=browsed=0
+ d=json.loads(DB.read_text(encoding='utf-8-sig'));events=[];initial=not d.get('active');checked=recovered=new=browsed=0;checked_groups=Counter()
  if a.mode=='maintain' and (initial or d.get('publication_paused')):print('Migración no activada o publicación en pausa.');return
  if a.mode=='cleanup':
   if not a.confirm_cleanup or not d.get('active') or d.get('publication_paused') or not M3U.exists() or not d.get('migrated'):raise RuntimeError('Confirmar prueba real y respaldo antes de limpiar.')
@@ -695,21 +753,23 @@ def main():
  groups_before=tuple(d['group_order']);numbers(d);approve_candidates(d);numbers(d)
  consumed=[]
  if a.mode!='preview':consumed=import_reports(d,events)
+ refresh_samsung(d)
  if not a.offline and (a.mode!='preview' or a.refresh_preview):
   now=int(time.time());cfg=d['config']
   if a.refresh_preview or now-d.get('last_discovery',0)>=3600*cfg['discovery_hours']:new=discover(d,events)
   if now-d.get('last_metadata',0)>=3600*cfg['metadata_hours']:metadata(d,events);epg(d,events)
-  numbers(d);checked,recovered,bc=check(d,events)
+  numbers(d);checked,recovered,bc,checked_groups=check(d,events)
   if a.browser:
    browsed=browser_check(bc,events,cfg['browser_batch']);d['last_browser']=int(time.time())
  if not py_before<={c['id'] for c in d['channels'] if c['group']=='Paraguay'} or tuple(d['group_order'])!=groups_before:raise RuntimeError('Cambio inesperado de identidades/grupos')
+ refresh_samsung(d)
  identity_flags=flag_identity(d)
  text,counts,waits,stats=render(d);guide=epg_text(d);version=manifest(text,guide,waits)
  # No event entries or duplicate actual URLs in output, and every display number unique.
  rr=list(parse(text));assert len(rr)==len({r['url'] for r in rr});assert len(rr)==len({header_number(r['header']) for r in rr});assert all(not event(r['name'],r['group']) for r in rr)
  if set(counts)-set(d['group_order']):raise RuntimeError('Grupo inesperado')
  old_count=len(read_m3u(M3U));drop=1-len(rr)/max(old_count,1)
- report={'checked':checked,'recovered':recovered,'new_candidates':new,'browser_tests':browsed,**dict(stats),'groups_configured':len(d['group_order']),'groups_visible':len(counts),'groups_empty':[g for g in d['group_order'] if not counts[g]],'groups':dict(counts),'previous_total':old_count,'drop_fraction':round(drop,3),'number_conflicts':len(d.get('number_conflicts',[])),'identity_flags':identity_flags,'epg_programmes':sum(x.get('programmes',0) for x in d.get('metadata',{}).get('epg_sources',[])),'version':version}
+ report={'checked':checked,'checked_py':checked_groups['Paraguay'],'checked_international':checked_groups['Internacional'],'recovered':recovered,'new_candidates':new,'browser_tests':browsed,**dict(stats),'groups_configured':len(d['group_order']),'groups_visible':len(counts),'groups_empty':[g for g in d['group_order'] if not counts[g]],'groups':dict(counts),'previous_total':old_count,'drop_fraction':round(drop,3),'number_conflicts':len(d.get('number_conflicts',[])),'identity_flags':identity_flags,'epg_programmes':sum(x.get('programmes',0) for x in d.get('metadata',{}).get('epg_sources',[])),'version':version}
  print(json.dumps(report,ensure_ascii=False,indent=2))
  review_artifacts(d,ROOT/'_review')
  if a.mode=='preview':
