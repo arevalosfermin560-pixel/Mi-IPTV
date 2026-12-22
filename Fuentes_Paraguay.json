@@ -235,6 +235,78 @@
       "url": "https://tvonline.com.py/tv/telequince.html",
       "type": "provider",
       "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+    },
+    {
+      "id": "PY-065",
+      "url": "https://www.paravision.com.py/",
+      "type": "official",
+      "note": "Sitio oficial con reproductor; solo enlace HLS abierto expresamente publicado."
+    },
+    {
+      "id": "PY-015",
+      "url": "https://tvmaxsa.com.py/canal-5/",
+      "type": "official",
+      "note": "Sección En Vivo de Canal 5 TV Max, anunciada en la página oficial."
+    },
+    {
+      "id": "PY-054",
+      "url": "https://nanduti.com.py/nanduti-tv/",
+      "type": "official",
+      "note": "Página del medio identificada en el catálogo de evidencia Nexonic; no se autoriza CDN ajeno sin evidencia adicional."
+    },
+    {
+      "id": "PY-034",
+      "url": "https://farra.com.py/",
+      "type": "reference",
+      "note": "Dominio del medio identificado en Nexonic; confirmar que la emisión corresponde a Farra Play y no solo radio."
+    },
+    {
+      "id": "PY-094",
+      "url": "https://trece.com.py/vivo",
+      "type": "official",
+      "note": "Dirección anunciada por el propio canal, variante sin www."
+    },
+    {
+      "id": "PY-101",
+      "url": "https://unicanal.com.py/vivo/",
+      "type": "official",
+      "note": "Dirección anunciada por el propio canal, variante sin www."
+    },
+    {
+      "id": "PY-125",
+      "url": "https://tvconcepcion.com/tv",
+      "type": "official",
+      "note": "Página TV enlazada como Asistir por TV Concepción Canal 40 en su sitio oficial."
+    },
+    {
+      "id": "PY-078",
+      "url": "https://rcc.com.py/tv-envivo/",
+      "type": "reference",
+      "note": "Página oficial comparte dos reproductores (RCC TV y TV Chaqueña); confirmar identidad por separado, no aprobar por coincidencia genérica."
+    },
+    {
+      "id": "PY-NUEVO-2077",
+      "url": "https://rcc.com.py/tv-envivo/",
+      "type": "reference",
+      "note": "Segundo reproductor indicado como TV Chaqueña; confirmar identidad antes de alta."
+    },
+    {
+      "id": "PY-NUEVO-2070",
+      "url": "https://rcc.com.py/tv-envivo/",
+      "type": "reference",
+      "note": "Posible referencia al medio RCC; no fusionar con TV Chaqueña sin confirmar."
+    },
+    {
+      "id": "PY-NUEVO-2076",
+      "url": "https://web.upecde.edu.py/upe-tv-al-aire-en-tigo-tv-canal-47/",
+      "type": "reference",
+      "note": "La universidad confirma emisión por Tigo TV; no confirma un HLS abierto. No extraer señales de la operadora."
+    },
+    {
+      "id": "PY-NUEVO-2076",
+      "url": "https://www.youtube.com/channel/UCgKmfpqE_t2avRHbWtSaraw",
+      "type": "reference",
+      "note": "Canal oficial de UPE TV en YouTube, no extraer HLS temporal."
     }
   ],
   "reference_catalogs": [
@@ -2413,5 +2485,30 @@
         "samsung_date": "2026-12-22"
       }
     ]
-  }
+  },
+  "recovery_revision": "2026-12-22-fichas-1",
+  "national_feeds": [
+    {
+      "id": "nexonic-py",
+      "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u",
+      "type": "m3u",
+      "group": "Paraguay",
+      "enabled": true,
+      "approval": "review",
+      "official_hosts_by_id": {
+        "PY-015": [
+          "tvmaxsa.com.py",
+          "www.tvmaxsa.com.py"
+        ],
+        "PY-034": [
+          "stream.farra.com.py"
+        ],
+        "PY-062": [
+          "stream.paraguaytv.gov.py"
+        ]
+      },
+      "evidence": "https://github.com/nexonic-technologies/nexonic-iptv/blob/main/data/approved/auto/py.yaml",
+      "note": "Catálogo nacional separado; las señales de terceros quedan pendientes, solo dominios oficiales documentados pueden continuar a pruebas."
+    }
+  ]
 }

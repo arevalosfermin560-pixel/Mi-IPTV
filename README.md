@@ -109,3 +109,16 @@ Sobre el respaldo main del usuario y el informe de vista previa del 22/12/2026:
 - Simulaciones de activación, pausa, restauración y fallo internacional: sin arrastre hacia Paraguay. Cuota simulada 114 nacionales -> máximo 6 internacionales.
 - Generación local de 117 pantallas MP4 y comprobación de códecs H.264/AAC; verificación de los tres archivos M3U preparados para Pages.
 - Prueba estructural automática selftest en cada ejecución. Son validaciones locales y simuladas, no verificación nueva en vivo de los emisores ni un despliegue ejecutado en tu cuenta GitHub.
+
+## Recuperación nacional y fichas técnicas (22/12/2026)
+
+- [Fichas técnicas permanentes](Estado_IPTV/Fichas_Paraguay.md): informe actualizado después de cada ciclo validado, con identidad y número, estado realmente publicado, fuentes y referencias, diagnóstico de cada señal, prueba Samsung y próximo paso. No contiene URLs de señales candidatas ni credenciales.
+- El catálogo nacional consulta además la lista específica de Paraguay de [Nexonic](https://nexonic-technologies.github.io/nexonic-iptv/playlists/). La evidencia [por canal](https://github.com/nexonic-technologies/nexonic-iptv/blob/main/data/approved/auto/py.yaml) y las páginas oficiales permiten verificar la procedencia. Una coincidencia por dominio de emisor explícitamente documentado permite realizar pruebas, no publicar directamente. Los demás enlaces permanecen por revisar.
+- Las señales nuevas necesitan dos controles exitosos; el segundo decodifica 60 segundos de imagen y audio antes de promocionar cuando todavía no se publicaron y no existe confirmación Samsung. No se revive una señal rechazada en Samsung sin nueva confirmación local.
+- Los errores DNS/HTTP 404 persistentes (al menos 10 fallos) se vuelven a comprobar cada seis horas en lugar de saturar servidores; las nuevas URL y los canales prioritarios tienen preferencia. No se descarta ninguna identidad.
+- Estadísticas diarias por señal durante 30 días, porcentaje de éxito en 14 días cuando existen al menos tres muestras en dos días; no confundir indicador técnico con disponibilidad real en el televisor.
+- Si una página ofrece únicamente iframe externo, YouTube, distribución por operador o una señal protegida, se registra como referencia y no se convierte en un HLS inventado o extraído de una sesión. Para TV Samsung se necesita un stream público compatible o una alternativa autorizada.
+
+Referencias de arquitectura: [IPTV-org: flujo automatizado](https://github.com/iptv-org/iptv/blob/master/docs/workflows.md), [Nexonic: verificación](https://github.com/nexonic-technologies/nexonic-iptv/blob/main/docs/VERIFICATION.md). El sistema de Mi-IPTV mantiene la lista y sus números en caso de fallo, a diferencia de catálogos que solo muestran emisiones aprobadas.
+
+**Corrección de origen:** las listas por país de terceros pueden incluir cadenas internacionales solo por emitirse en Paraguay. Se filtran los nuevos candidatos con identificador de origen ajeno a Paraguay. Los registros autogenerados inequívocamente extranjeros que nunca tuvieron una señal aprobada ni publicada se conservan completos, con los mismos números, pero se ocultan sus marcadores de espera (no son emisoras nacionales). No se elimina ni cambia el grupo de ningún registro histórico; ninguna señal publicada o probada en Samsung queda afectada por esta corrección.

@@ -396,6 +396,7 @@ def probe(u,seconds=15,local=False):
   if max(black,frozen,silence)>=seconds*.8:return 'suspect',{**info,'reason':'muestra predominantemente negra, congelada o silenciosa; requiere revisión'}
   return 'ok',info
  except subprocess.TimeoutExpired:return 'failed',{'reason':'timeout'}
+ except socket.gaierror:return 'failed',{'reason':'DNS no resolvió'}
  except Exception as e:return 'failed',{'reason':type(e).__name__}
 
 def refresh_samsung(d,now=None):
@@ -427,7 +428,25 @@ def rank(s):
  st=s.get('stats',{}); total=st.get('ok',0)+st.get('fail',0)
  return (s.get('samsung')=='ok' and not s.get('samsung_stale'),s.get('state')=='ok',(st.get('ok',0)+1)/(total+2),s.get('media',{}).get('video_codec')=='h264' and s.get('media',{}).get('audio_codec')=='aac',s.get('media',{}).get('height',0),s.get('last_ok',''),s['url'])
 
+def next_probe_seconds(s,base,py):
+ # A newly recovered, not-yet-published signal must survive a longer second
+ # decoded sample. Published streams keep the ordinary lightweight check.
+ return max(60,base) if py and not s.get('published_before') and s.get('samsung')!='ok' and s.get('state')=='ok' and s.get('consecutive_ok',0)==1 else base
+
+def due_signal(s,now,py):
+ # Don't repeatedly hammer permanently missing/DNS-dead streams every cycle.
+ # They remain registered and are rechecked every six hours, fresh links first.
+ if not py or s.get('failures',0)<10 or s.get('state')!='failed':return True
+ detail=s.get('media',{})
+ if detail.get('http_status')!=404 and detail.get('reason') not in ('DNS no resolvió','gaierror'):return True
+ try:
+  t=dt.datetime.fromisoformat(s.get('last_check','').replace('Z','+00:00'))
+  if t.tzinfo is None:t=t.replace(tzinfo=dt.timezone.utc)
+  return now-t.timestamp()>=21600
+ except (ValueError,TypeError,AttributeError):return True
+
 def check(d,events,scope=None,limit_override=None,seconds_budget=840):
+ from Fichas_Paraguay import CRITICAL, record_daily
  cfg=d['config']; now=int(time.time());hosts=d.setdefault('host_stats',{});checked=0;recovered=0;browser_candidates=[];checked_groups=Counter()
  # National work first; no international check can consume a national slot.
  deadline=time.monotonic()+seconds_budget
@@ -437,8 +456,8 @@ def check(d,events,scope=None,limit_override=None,seconds_budget=840):
    if limit_override is not None:limit=min(limit,limit_override)
    elif not py:limit=min(limit,checked_groups['Paraguay']//19)
    rows=[(c,s) for c in d['channels'] if (c['group']=='Paraguay')==py and not c.get('excluded') for s in c['signals'] if (s.get('approved') or s.get('check_allowed')) and not s.get('revoked') and not s.get('identity_hold') and safe_url(s['url']) and s.get('samsung')!='identity_pending']
-   rows.sort(key=lambda x:((0 if py and x[0]['id'] in ('PY-092','PY-017','PY-107','PY-043','PY-088','PY-094','PY-101','PY-037','PY-058','PY-004') and x[1].get('state')!='ok' else 1),x[1].get('last_check',''),x[1].get('state')=='ok',x[0]['id'],x[1]['url']))
-   pending=[(c,s) for c,s in rows if hosts.get(urlsplit(s["url"]).hostname,{}).get("until",0)<=now][:limit]
+   rows.sort(key=lambda x:((0 if py and x[0]['id'] in CRITICAL else 1),0 if py and (x[1].get('state')=='pending' or (x[1].get('state')=='ok' and not x[1].get('published_before') and x[1].get('consecutive_ok',0)==1)) else 1,x[1].get('last_check',''),x[1].get('state')=='ok',x[0]['id'],x[1]['url']))
+   pending=[(c,s) for c,s in rows if hosts.get(urlsplit(s["url"]).hostname,{}).get("until",0)<=now and due_signal(s,now,py)][:limit]
    while pending and time.monotonic()<deadline:
     wave=[];rest=[];seen=set()
     for c,s in pending:
@@ -447,8 +466,9 @@ def check(d,events,scope=None,limit_override=None,seconds_budget=840):
      if h in seen or len(wave)>=cfg['workers']:rest.append((c,s));continue
      seen.add(h);wave.append((c,s))
     if not wave:break
-    for (c,s),(state,detail) in zip(wave,pool.map(lambda t:probe(t[1]['url'],cfg['probe_seconds']),wave)):
+    for (c,s),(state,detail) in zip(wave,pool.map(lambda t:probe(t[1]['url'],next_probe_seconds(t[1],cfg['probe_seconds'],py)),wave)):
      old=s.get('state');s['last_check']=NOW();s['state']=state;s['media']=detail;st=s.setdefault('stats',{'ok':0,'fail':0});h=urlsplit(s['url']).hostname;hs=hosts[h]
+     if py:record_daily(s,state)
      if state=='ok':
       s['consecutive_ok']=int(s.get('consecutive_ok',0))+1;s['failures']=0;s['last_ok']=NOW();st['ok']+=1;hs.update(streak=0,until=0);s.pop('known_bad_initial',None);s.pop('failure_since',None)
       if s.get('samsung') in ('failed','audio_only'):s['local_retest']=True
@@ -458,7 +478,7 @@ def check(d,events,scope=None,limit_override=None,seconds_budget=840):
      else:
       s['consecutive_ok']=0;s['failures']=s.get('failures',0)+1;st['fail']+=1
       # Do not treat frozen/silent content or missing tracks as host failure.
-      if detail.get('reason') in ('timeout','servidor no accesible'):
+      if detail.get('reason') in ('timeout','servidor no accesible','DNS no resolvió'):
        hs['streak']+=1
        if hs['streak']>=cfg['host_fail_limit']:hs['until']=now+60*cfg['host_cooldown_minutes'];hs['streak']=0
       s.setdefault('failure_since',NOW())
