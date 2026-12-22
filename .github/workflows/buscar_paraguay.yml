@@ -1,18 +1,10 @@
-name: Buscar nuevos canales Paraguay
+name: Patrimonio histórico - búsqueda antigua desactivada
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 */6 * * *'
 permissions:
   contents: read
 jobs:
-  buscar:
+  aviso:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v6
-      - run: python3 Actualizar_Individual.py buscar
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Candidatos-IPTV
-          path: Candidatos_Individuales.csv
+      - run: echo "La búsqueda nacional se ejecuta exclusivamente en actualizar.yml (Mi-IPTV 3.0). Este flujo no modifica archivos."

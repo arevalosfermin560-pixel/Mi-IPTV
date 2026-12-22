@@ -1,40 +1,111 @@
-# Mi-IPTV 2.1 — recuperación nacional 95/5 (22/12/2026)
+# Mi-IPTV 3.0 — Estable
+**22/12/2026 · Paraguay primero · Un enlace combinado, dos sistemas de mantenimiento**
 
-## Instalación y protección
+## INSTALACIÓN (una sola vez)
 
-Base exacta: main commit 2b4fcd39a3d7a063bdf529ac8ec4c5e2a06888d8. Este paquete contiene solamente Actualizar.py, Catalogo.json y README.md. No sustituye Paraguay.m3u, Historial.csv ni el workflow. Preserve el ZIP de main. Antes de subir, deshabilite temporalmente los workflows que actualicen la lista, espere a que terminen las ejecuciones en curso y verifique que main conserve el commit 2b4fcd3. Si cambió, no sobrescriba el catálogo: debe reconciliarse con el nuevo respaldo.
+1. En GitHub, Actions: si hay una ejecución antigua corriendo, deja que termine o cancélala antes de subir los archivos. No ejecutes versiones anteriores.
+2. En la rama **main**, carpeta raíz del repositorio Mi-IPTV, sube y reemplaza exclusivamente estos cuatro archivos de este paquete:
+   - `Actualizar.py`
+   - `Motor_IPTV.py`
+   - `Fuentes_Paraguay.json`
+   - `README.md`
+   No se debe reemplazar ni borrar Catalogo.json, Historial.csv o Paraguay.m3u.
+3. En **main/.github/workflows/**, sube los tres YAML de la carpeta del paquete:
+   - `actualizar.yml`
+   - `buscar_paraguay.yml`
+   - `static.yml`
+   Los últimos dos reemplazan los automatismos antiguos por avisos sin escritura ni publicación. Solo actualizar.yml mantiene y publica. Conserva los demás archivos y ramas históricos.
+4. Al instalar mediante un cambio de actualizar.yml en main, la primera ejecución se inicia automáticamente en modo activate si todavía no existe Estado_IPTV/. Si no se inicia, Actions → **Mi-IPTV 3.0 - mantenimiento estable** → Run workflow → Branch: main → modo: **activate**. El flujo crea un respaldo en una rama antes de escribir.
+5. Settings → Pages debe conservar Source: **GitHub Actions** (ya utilizado por el proyecto). No cambies el enlace existente mientras termina la primera ejecución.
 
-Suba los tres archivos en una rama de prueba (por ejemplo mi-iptv-py95) o, si se confirma el mismo commit y hay respaldo, directamente a main con las automatizaciones pausadas. Compruebe la vista previa antes de activate. El campo publication_paused=true impide un mantenimiento automático mientras se revisa; el modo activate persiste el resultado y reactiva la programación. No ejecute cleanup ni retire archivos heredados hasta probar Samsung. No cambie el enlace permanente.
+No necesitas subir los catálogos nuevos: se crean y se validan automáticamente a partir del Catalogo.json 2.x ya existente. La ejecución programada queda habilitada solo después de activar el nuevo estado. Si hay un error estructural, se mantiene el despliegue anterior.
 
-Se conservan las 13.771 identidades y 14.897 señales del catálogo, incluidos los números reservados y toda la información internacional. La simulación fuera de línea produce 4.628 entradas y las 30 categorías, las 171 entradas paraguayas (168 canales únicos), y exactamente los mismos 4.457 registros internacionales con sus números y URLs. Solo Telefuturo y Canal 8 Visión TV cambian su URL publicada por SIN SEÑAL en esta simulación: el usuario confirmó el fallo en Samsung el 22/12; ambos enlaces quedan registrados para recuperar/reprobar. No se interpreta como confirmación el estado Online del checker HTTP. No se borra ninguna identidad, señal o historial.
+## Enlaces de TV
 
-## Prioridad 95/5 y recuperación
+- Combinado (el mismo que ya usas): https://arevalosfermin560-pixel.github.io/Mi-IPTV/Paraguay.m3u
+- Solo Paraguay, liviano: https://arevalosfermin560-pixel.github.io/Mi-IPTV/Paraguay_Solo.m3u
+- Solo internacional: https://arevalosfermin560-pixel.github.io/Mi-IPTV/Internacional.m3u
+- Respaldo combinado RAW: https://raw.githubusercontent.com/arevalosfermin560-pixel/Mi-IPTV/refs/heads/main/Paraguay.m3u
 
-- Máximo 228 comprobaciones de Paraguay y 12 internacionales; primero se procesa Paraguay. El límite internacional real es el menor entre 12 y el total nacional comprobado dividido por 19 (redondeado hacia abajo), de forma que no supera el 5% de comprobaciones completadas. Si faltan candidatos nacionales o se agota el tiempo, no se rellenan los cupos con internacionales. Los máximos están sujetos a disponibilidad, tiempo y pausas de hosts.
-- Descubrimiento cada seis horas: lista nacional antes de páginas oficiales nacionales; páginas autorizadas primero, por antigüedad de consulta. Ventanas de inicio de nuevas consultas de 180 segundos para páginas nacionales y 25 segundos para rotación de listas internacionales (un acceso ya iniciado puede terminar después). Se conservan fuentes internacionales; no se eliminan ni se sustituyen por fuentes no revisadas.
-- Samsung: una confirmación de más de siete días se clasifica como histórica y requiere nueva prueba, no como funcionamiento confirmado hoy. Los enlaces confirmados históricamente se mantienen hasta una nueva prueba negativa local para no ocultar señales que aún puedan funcionar en Paraguay aunque fallen desde GitHub. El checker por sí solo no revoca esa confirmación; los reportes explícitos del usuario sí. Si no hay una alternativa viable, la entrada conserva su nombre mediante SIN SEÑAL.
-- Las cifras separan Samsung reciente, checker sin confirmación reciente, histórico pendiente de prueba y pantallas SIN SEÑAL. Una URL de pantalla de espera no se cuenta como señal de TV activa. Un HTTP 404 de una señal no pausa artificialmente todo su servidor.
-- Se importan las 56 comprobaciones reales paraguayas del CSV de IPTV Tips del 22/12/2026 como evidencia externa, sin convertirlas automáticamente en estados Samsung. Se conservan las pruebas anteriores de las dos señales rechazadas y se registran sus nuevos resultados. Se incorporan las páginas de Latele, GEN y Visión TV como referencias/consultas oficiales seguras. Una página web o aplicación no equivale a un stream HLS; solo se aprueban señales públicas directas verificadas y no se eluden controles de acceso.
-- La vista previa local genera 68 señales de prueba Samsung sin pantallas de espera: incluye alternativas recuperadas, confirmaciones antiguas y señales reportadas fallidas que deben volver a probarse. El archivo Prueba_Samsung.csv dentro del artefacto Revision-Mi-IPTV permite anotar ok, failed o audio_only por URL exacta, con fecha. Se carga temporalmente y el script lo consume. No hace falta crear ninguna lista permanente adicional. Cielo y los checkers no sustituyen la prueba en Samsung.
+Los dos enlaces separados existirán después de completar el primer despliegue de 3.0. Puedes conservar el combinado para uso habitual. Si el reproductor Samsung tiene problemas con miles de entradas, usa el nacional; ambas modalidades comparten las mismas señales revisadas. La lista combinada no se utiliza como origen de descubrimiento ni de reaprobación de señales.
 
-## Actualización
+## Arquitectura
 
-Cron `7,27,47 * * * *` UTC: cada 20 minutos (GitHub puede retrasar ejecuciones). Consultas M3U y páginas autorizadas cada seis horas; hasta 228 plazas nacionales y 12 internacionales por ejecución (95/5, limitadas al 5 % real de las completadas), sujeto a tiempo, disponibilidad y pausas por servidor. Verificación FFprobe/FFmpeg de audio, video, resolución y estabilidad, por muestras. No equivale a verificar todas las señales en cada ciclo. EPG y logotipos: cada 24 h, dependientes de fuentes disponibles; EPG inicialmente vacío. Chromium opcional, según workflow. El historial detallado se conserva 30 días, las estadísticas acumuladas y enlaces históricos quedan en Catalogo.json. La lista pública cambia solo cuando cambia contenido o hace falta reintentar Pages. No se añade otro M3U permanente. El flujo de prueba usa `python Actualizar.py preview --refresh-preview`; `--offline` permite probar sin conexión.
+```
+Catalogo.json (original 2.x, respaldo de migración, no se reescribe)
+Fuentes_Paraguay.json (fuentes, política, evidencia previa conservadora)
+Actualizar.py (orquestador, guardias, validación y publicación)
+Motor_IPTV.py (motor de catálogo, checker multimedia y generación)
+Historial.csv (últimos 30 días de observaciones; acumulados en catálogos)
+Estado_IPTV/
+  Catalogo_Paraguay.json
+  Catalogo_Internacional.json
+  Paraguay_Solo.m3u
+  Internacional.m3u
+  Control.json
+  Lista_Anterior.m3u (si cambió la publicación: última lista anterior)
+Paraguay.m3u (combinado de las dos secciones verificadas)
+.github/workflows/actualizar.yml (único escritor)
+```
 
-## Fuentes
+Los catálogos y listas de cada sección se mantienen de manera independiente. Si una sección falla durante el mantenimiento, se conserva su publicación previa y la sección sana puede seguir. Si la validación del conjunto falla, no se publica una lista incoherente. Los cambios simultáneos se serializan mediante concurrency de Actions; el push no es forzado. Un cambio manual concurrente hace fallar la transacción y el siguiente ciclo parte de main actualizado. El despliegue de Pages solo se prepara si cambió la versión o si no coincide con la publicada; si falla el despliegue, la URL anterior continúa sirviendo su última publicación exitosa y el próximo ciclo reintenta.
 
-El catálogo incluye 8 fuentes M3U (7 habilitadas, TDTChannels pendiente de revisar condiciones de automatización) y portales de referencia, incluidos los que no ofrecen listas públicas verificables. Las listas de Nexonic, Teleonline y FreeCastHub se han configurado como bloques revisados sobre la base de sus declaraciones públicas de procedencia; eso no acredita cada emisión. Las señales nuevas deben pasar el checker; marcas comerciales, direcciones restringidas, credenciales, opciones especiales y fuentes no revisadas requieren comprobación específica de autorización. No se elude autenticación, DRM ni restricciones geográficas. Para autorizar otro bloque, revisar su procedencia y condiciones, cambiar `approval` de `review` a `reviewed` en su entrada `sources`, y programar una nueva consulta. Candidatos no aprobados quedan en el catálogo, sin publicarse. `new_channel_candidates` conserva candidatos históricos.
+## Reglas definitivas
 
-Nexonic `all.m3u`: https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u . La primera vista previa ya descargó esta fuente (4.538 filas) y registró 3.120 señales nuevas; los candidatos se conservan. Nuevas señales de la lista mundial van a `Todos los países`, excepto Paraguay y coincidencias con canales ya existentes, que conservan su grupo. Si la misma URL aparece en varias listas, se conserva una sola entrada y se añaden las procedencias al catálogo. No se duplica la lista mundial íntegra dentro de otro grupo. El número de nuevas señales dependerá de descarga, coincidencias, revisión y pruebas. No se interpretan listas anidadas como canales ni se publican eventos temporales ESPN+. Las alternativas funcionales se presentan como entradas separadas, con números permanentes y rótulos alternativos. Las opciones de reproductor que puedan incluir acceso restringido no se copian a la lista pública.
+- 95% o más de las comprobaciones completadas para Paraguay. Internacional no puede superar floor(comprobaciones PY / 19), con tope 12 por ciclo. Si Paraguay no puede ser comprobado, no se utiliza el tiempo libre para probar cientos de internacionales.
+- Comprobaciones programadas cada 20 min (minutos 07, 27, 47 UTC; pueden retrasarse en GitHub). Búsqueda de fuentes cada 6 h; 180 s de ventana nacional y una consulta internacional de máximo 10 s por cada 19 consultas nacionales acumuladas. Si se agota tiempo de una fuente, se pasa a las demás en el siguiente turno.
+- Cada canal conserva identidad, grupo y números históricos. Los 30 group-title definidos se mantienen. No se renumera el catálogo; las señales nuevas reciben números libres reservando los del otro catálogo.
+- Principal histórica confirmada en Samsung protegida frente a fallos del checker remoto. Una confirmación vieja tiene su propia categoría de diagnóstico, no se presenta como reciente; tras 7 días pide retest en artefacto opcional. Una alternativa más sana puede ocupar la principal si la anterior está degradada, sin borrar la histórica. Se conservan orden y números de alternativas existentes cuando sea viable.
+- Una señal publicada que solo tenía confirmación automática se conserva durante hasta dos fallos consecutivos; al tercero deja de publicarse si no tiene confirmación Samsung protegida. Las identidades paraguayas permanecen y reciben una pantalla SIN SEÑAL si no tienen señal elegible. Si una fuente fue rechazada explícitamente en Samsung, queda para prueba local aunque el checker vuelva a dar OK.
+- Solo enlaces nuevos aprobados (emisor oficial directo único o bloque previamente revisado), con dos comprobaciones multimedia consecutivas antes de publicar. Sin credenciales, tokens, modificación de referer, extracción de reproductores protegidos, DRM ni restricciones geográficas. Candidatos de directorios se registran para revisión sin convertir las páginas web en streams inventados. La lista de fuentes incluye las referencias de investigación, sin habilitar la redistribución de catálogos que la restringen.
+- Checker propio con FFprobe/FFmpeg: pistas de audio/vídeo, resolución, códecs, muestra decodificada de 15 segundos, imagen negra/congelación y silencio prolongados. Preferencia H.264/AAC en alternativas. Repositorio distingue checker, confirmación Samsung, historial antiguo y espera. Un HTTP 200 o 206 no es prueba de reproducción.
+- Se evita saturar un servidor caído: máximo una consulta concurrente por host durante comprobaciones y descanso por fallos de conexión repetidos, sin castigar todo un servidor por un 404 individual.
+- No duplicados visibles por URL ni números, máximo 3 ESPN por identidad normalizada, no eventos deportivos temporales. Si una señal nueva compartiera URL con una identidad publicada en la otra sección, se retiene como conflicto y no desplaza el canal ya publicado.
+- Bloqueo de caída masiva: nacional si pierde más de max(3, 15% de señales reales previas); internacional si pierde más de max(3, 3%). No se cuentan pantallas SIN SEÑAL como señales reales. Se acepta el diagnóstico si es estructuralmente coherente, pero queda la última lista publicada. Se vuelve a evaluar en próximos ciclos.
+- Conservación de resultados de checker 30 días y estadísticas acumuladas. No se elimina ningún archivo histórico por automatización. EPG/logotipos cada 24 h cuando corresponda, con coincidencia exacta de IDs; si no hay datos fiables, no se inventan programas.
+- Se mantienen las 30 categorías configuradas. Una categoría sin entradas disponibles no aparece en el reproductor. VOD queda pendiente.
+- La automatización revisa fuentes registradas y nuevas entradas de catálogos públicos; no ejecuta una búsqueda global en Internet sin API. Los nuevos sitios pueden incorporarse actualizando Fuentes_Paraguay.json con identidad exacta y origen verificado.
 
-Los datos de Nexonic se ofrecen bajo CC0 1.0 según su repositorio; Teleonline y FreeCastHub declaran fuentes públicas autorizadas. Los derechos de las emisiones siguen siendo de sus respectivos propietarios.
+## Operación normal y recuperación
 
-## Revisiones y pruebas locales
+No hacen falta más ejecuciones manuales.
+- `maintain`: mismo mantenimiento programado.
+- `preview`: no modifica archivos persistentes ni despliega.
+- `pause`: pausa el mantenimiento futuro, conserva las listas.
+- `restore`: recupera la última lista anterior estructuralmente válida, conserva el catálogo y pausa el mantenimiento para no sobrescribirla. Si se añadieron identidades PY desde el respaldo, se agregan como SIN SEÑAL. La lista anterior no garantiza reproducción actual.
+- `republish`: vuelve a desplegar el estado validado sin hacer búsquedas ni comprobaciones.
+- `activate`: instala o reactiva.
+- Si hay un archivo dañado, inconsistencias de catálogo o modificación manual simultánea, el sistema no reimporta ni sobrescribe a ciegas. Recupera el commit anterior en GitHub o la rama de respaldo. No borres Estado_IPTV.
 
-Cada mantenimiento genera el artefacto temporal Revision-Mi-IPTV. Revision.csv identifica cada señal por número/huella y estado; Fuentes.json registra importaciones y restricciones; Prueba_Samsung.m3u contiene señales paraguayas recuperadas o con necesidad de repetir prueba. Un estado favorable antiguo no demuestra reproducción actual. Para cargar resultados nuevos, usar temporalmente `Prueba_Samsung.csv` con columnas `url,estado_samsung,fecha` (estados ok, failed, audio_only; autorización adicional solo si verificada). El programa consume el CSV al guardar. Para el checker externo, `Reporte_Checker.csv` con `url,status,fecha,note`. No se confunden resultados por posición. Las señales paraguayas con prueba negativa anterior no se reactivan automáticamente aunque el checker se recupere. Las positivas antiguas requieren nueva prueba tras fallos persistentes; se mantienen hasta prueba local contraria. Las señales ya marcadas para prueba se conservan. Los estados históricos y la procedencia se mantienen.
+Informes descargables en el artefacto Revision-Mi-IPTV durante 7 días: Resumen.json, Revision.csv, Fuentes.json, el archivo Prueba_Samsung.m3u/CSV y Paraguay_Checker_OK.m3u. Pruebas locales son **opcionales**; no impiden instalar y usar el mantenimiento automático. Si se quiere informar una reproducción, subir Prueba_Samsung.csv con columnas numero, canal, url, estado_samsung, fecha; valores ok, failed, audio_only. Se relaciona por URL exacta y número, no por posición visible. Reporte_Checker.csv es evidencia externa y no reemplaza confirmación de TV. Se consumen informes después de una transacción coherente.
 
-## Límites y pruebas actuales
+## Investigación y límites
 
-Se validaron sin conexión la sintaxis Python, los IDs, URLs y números permanentes de las 13.771 identidades y 14.897 señales, las 4.628 entradas previstas, la integridad internacional, las cuotas (228/12, 38/2 y 10/0 en pruebas sintéticas), la clasificación de confirmaciones antiguas, el orden de fuentes y la pausa de publicación. No se han comprobado nuevas señales en vivo ni el despliegue de esta versión. No se garantiza la recuperación de todos los canales, ni que el checker reproduzca igual que Samsung. No se añaden enlaces no autorizados ni direcciones inventadas.
+Fuentes oficiales revisadas: Telefuturo, Latele, SNT, Trece, Unicanal, ABC TV, NPY, C9N, Canal Pro, A24 Paraguay, Paraguay TV y otras fuentes ya registradas. Muchas páginas enlazan un reproductor de navegador, no una URL M3U estable. Por ejemplo, Telefuturo y Latele muestran iframe; el catálogo de TDTChannels indica que NPY tiene reproducción web pero no M3U. El proveedor Wilohosting vincula TV Online Paraguay como directorio de sus clientes; sus páginas se tratan como referencias/candidatos y no se asume permiso de redistribución. DesdeParaguay restringe redistribución masiva sin consentimiento. No se activa su extracción. La ficha de GEN y el registro CONATEL son referencias, no streams.
 
-Enlace permanente: https://arevalosfermin560-pixel.github.io/Mi-IPTV/Paraguay.m3u
+Referencias:
+- https://www.telefuturo.com.py/envivo
+- https://www.latele.com.py/en-vivo
+- https://www.snt.com.py/envivo/
+- https://www.abc.com.py/tv/
+- https://www.canalpro.com.py/en-vivo
+- https://a24.com.py/en-vivo/
+- https://www.tdtchannels.com/catalogo/television/NoticiasNPYParaguay/
+- https://wilohosting.com.py/
+- https://tvonline.com.py/
+- https://www.desdeparaguay.com/politica/
+- https://www.tdtchannels.com/aviso-legal/
+- https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency
+- https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+GitHub Pages sirve los archivos M3U y pantallas MP4 (8 segundos, no son emisiones reales; el reproductor puede terminar el vídeo). No aloja/retransmite las señales de TV externas ni garantiza su disponibilidad. Los emisores pueden cambiar URL, bloquear ubicaciones, cambiar códecs o apagar servidores; una imagen de espera es justamente un pendiente y no se presenta como canal recuperado. La reproducción Samsung solo puede confirmarse desde ese dispositivo. Cielo/otros checkers y GitHub pueden tener resultados distintos por conectividad, códecs o CORS. No se depende de la interfaz de esos servicios ni se promete que tengan API.
+
+## Pruebas previas realizadas
+
+Sobre el respaldo main del usuario y el informe de vista previa del 22/12/2026:
+- Conservados 13.771 registros de canal (168 nacionales) y 14.897 enlaces registrados con sus números.
+- 4.628 entradas combinadas: 171 nacionales, 4.457 internacionales. La lista nacional incluye alternativas y pantallas. En la simulación: 51 identidades nacionales con enlace, 117 pendientes; 0 verificaciones recientes de Samsung, 19 señales publicadas que pasaron checker sin confirmación reciente y 35 históricas/en gracia.
+- Comparada la sección internacional byte a byte con las entradas previas: misma URL, grupo y número.
+- Simulaciones de activación, pausa, restauración y fallo internacional: sin arrastre hacia Paraguay. Cuota simulada 114 nacionales -> máximo 6 internacionales.
+- Generación local de 117 pantallas MP4 y comprobación de códecs H.264/AAC; verificación de los tres archivos M3U preparados para Pages.
+- Prueba estructural automática selftest en cada ejecución. Son validaciones locales y simuladas, no verificación nueva en vivo de los emisores ni un despliegue ejecutado en tu cuenta GitHub.
