@@ -49,6 +49,7 @@ def reason(s):
 
 def next_action(c,live):
     ss=c.get('signals',[])
+    if c.get('classification_hold')=='foreign_broadcast_only':return 'Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional.'
     if any(s.get('samsung')=='ok' and not s.get('samsung_stale') and s['url'] in live for s in ss):
         return 'Conservar señal confirmada en Samsung.'
     if any(s.get('state')=='ok' and s.get('approved') and s.get('local_retest') for s in ss):
@@ -73,7 +74,7 @@ def render(catalog,playlist,cfg,generated):
     for p in cfg.get('official_pages',[]): pages[p['id']].append(p)
     stats=catalog.get('source_stats',{})
     cs=sorted(catalog['channels'],key=lambda c:(c['id'] not in CRITICAL,c['number']))
-    live_count=0; pending=0; zero=0; confirmed=0; checked_only=0; historic=0; reasons=Counter()
+    live_count=0; pending=0; zero=0; confirmed=0; checked_only=0; historic=0; held=0; reasons=Counter()
     sections=[]
     for c in cs:
         rs=entries[c['id']]
@@ -81,10 +82,13 @@ def render(catalog,playlist,cfg,generated):
         ss=c.get('signals',[])
         fresh=any(s['url'] in live and s.get('samsung')=='ok' and not s.get('samsung_stale') for s in ss)
         checker=any(s['url'] in live and s.get('state')=='ok' for s in ss)
-        live_count+=bool(live);pending+=not bool(live);zero+=not bool(ss)
-        confirmed+=fresh;checked_only+=bool(live) and not fresh and checker
-        historic+=bool(live) and not fresh and not checker
-        state=('Confirmado en Samsung' if fresh else 'Muestra técnica OK; Samsung pendiente' if checker else 'Señal histórica/en gracia publicada' if live else 'SIN SEÑAL')
+        foreign=c.get('classification_hold')=='foreign_broadcast_only'
+        held+=foreign
+        if not foreign:
+            live_count+=bool(live);pending+=not bool(live);zero+=not bool(ss)
+            confirmed+=fresh;checked_only+=bool(live) and not fresh and checker
+            historic+=bool(live) and not fresh and not checker
+        state=('Registro extranjero en revisión; no publicado' if foreign else 'Confirmado en Samsung' if fresh else 'Muestra técnica OK; Samsung pendiente' if checker else 'Señal histórica/en gracia publicada' if live else 'SIN SEÑAL')
         lines=[f"### {c['number']:03d} — {safe(c['name'])}",f"- Identidad permanente: {safe(c['id'])}. Estado: **{state}**.",f"- Alternativas registradas: {len(ss)}; visibles con URL real: {len(live)}.",f"- Próximo paso: {next_action(c,live)}."]
         known={}
         for p in pages[c['id']]: known[p['url']]=p
@@ -119,7 +123,7 @@ def render(catalog,playlist,cfg,generated):
                 lines.append('| '+' | '.join(safe(x) for x in (s.get('number',''),f"{host(s['url'])} / {m.digest(s['url'])}",tech,sam,'sí' if s['url'] in live else 'no',s.get('last_check') or 'sin prueba',diag,health(s)))+' |')
         else:lines+=['- Sin ninguna URL registrada.']
         sections.append('\n'.join(lines))
-    intro=['# Fichas técnicas permanentes — Paraguay','',f'Actualizado: {safe(generated)} (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.','',f'- Identidades registradas: **{len(cs)}**; con URL publicada: **{live_count}**; sin señal: **{pending}**.','- '+f'Samsung reciente: **{confirmed}**; muestra técnica OK sin confirmación reciente: **{checked_only}**; histórico/en gracia publicado: **{historic}**.',f'- Canales sin una URL registrada: **{zero}**. Los canales en espera siguen visibles con su mismo número.','- El porcentaje de salud corresponde a las comprobaciones registradas desde esta mejora en los últimos 14 días; requiere tres muestras en dos fechas. No mide reproducción real en Samsung.','- No se muestran URLs de candidatos ni credenciales; el catálogo interno conserva el enlace exacto.','', '## Diagnósticos de las señales no OK','']
+    intro=['# Fichas técnicas permanentes — Paraguay','',f'Actualizado: {safe(generated)} (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.','',f'- Identidades totales preservadas: **{len(cs)}**; nacionales: **{len(cs)-held}**; con URL publicada: **{live_count}**; sin señal: **{pending}**. Registros extranjeros sin señal (no cuentan como nacionales): **{held}**.','- '+f'Samsung reciente: **{confirmed}**; muestra técnica OK sin confirmación reciente: **{checked_only}**; histórico/en gracia publicado: **{historic}**.',f'- Canales sin una URL registrada: **{zero}**. Los canales en espera siguen visibles con su mismo número.','- El porcentaje de salud corresponde a las comprobaciones registradas desde esta mejora en los últimos 14 días; requiere tres muestras en dos fechas. No mide reproducción real en Samsung.','- No se muestran URLs de candidatos ni credenciales; el catálogo interno conserva el enlace exacto.','', '## Diagnósticos de las señales no OK','']
     intro.extend(f'- {safe(k)}: {v}' for k,v in reasons.most_common())
     intro+=['','## Canales (prioritarios primero, después por número permanente)','']
     return '\n'.join(intro+sections)+'\n'
