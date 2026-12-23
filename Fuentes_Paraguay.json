@@ -15,11 +15,17 @@
       "id": "PY-092",
       "url": "https://www.desdepylabs.com/External/tvaccion/telefuturo",
       "type": "official",
-      "note": "Reproductor HTML5 enlazado directamente por Telefuturo oficial; imagen en vivo observada 22/12/2026 23:21 PY. Solo HLS público sin tokens; no confirma compatibilidad Samsung.",
+      "note": "Reproductor HTML5 enlazado directamente por Telefuturo oficial; imagen en vivo observada 22/12/2026 23:21 PY. Solo HLS público sin tokens; no confirma compatibilidad Samsung. Revisión 23/12/2026: el reproductor mostró error de listas de reproducción; las variantes con vencimiento no son HLS permanentes.",
       "approved_hosts": [
         "copacotf.desdeparaguay.net",
         "copacogen.desdeparaguay.net"
       ]
+    },
+    {
+      "id": "PY-092",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.ajvierci.telefuturov2",
+      "type": "reference",
+      "note": "Aplicación oficial de Grupo Vierci con transmisión en vivo declarada. Referencia de soporte; no extraer sesiones ni asumir M3U."
     },
     {
       "id": "PY-043",
@@ -93,8 +99,17 @@
     {
       "id": "PY-017",
       "url": "https://www-visioncomunicaciones-com-py.filesusr.com/html/ebec6a_3235b5f949fc43847660ebb96356bfab.html",
+      "type": "reference",
+      "note": "Reproductor embebido de video Vision TV en el sitio oficial (no el reproductor Vision FM). Fallo de reproducción observado 22/12/2026; solo HLS público, sin tokens. Reproductor anterior; el sitio oficial enlaza un iframe diferente en la revisión del 23/12/2026.",
+      "approved_hosts": [
+        "tigocloudgen.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www-visioncomunicaciones-com-py.filesusr.com/html/ebec6a_4e85ee1d147beb22b237824c0c9c222c.html",
       "type": "official",
-      "note": "Reproductor embebido de video Vision TV en el sitio oficial (no el reproductor Vision FM). Fallo de reproducción observado 22/12/2026; solo HLS público, sin tokens.",
+      "note": "Reproductor de video Vision TV enlazado en visioncomunicaciones.com.py el 23/12/2026. Se observó pantalla de sesión expirada aun recargando; no es prueba de emisión utilizable. Solo comprobar HLS público tal como se declara y exigir muestras multimedia completas.",
       "approved_hosts": [
         "tigocloudgen.desdeparaguay.net"
       ]
@@ -103,7 +118,19 @@
       "id": "PY-107",
       "url": "https://www.visioncomunicaciones.com.py/",
       "type": "reference",
-      "note": "No fusionar automáticamente con otra identidad"
+      "note": "No fusionar automáticamente con otra identidad. El sitio de Visión Comunicaciones identifica Visión TV como Canal 39.1 digital y Canal 8; conservar el número 120 y no duplicar una URL en la publicación."
+    },
+    {
+      "id": "PY-107",
+      "url": "https://www-visioncomunicaciones-com-py.filesusr.com/html/ebec6a_4e85ee1d147beb22b237824c0c9c222c.html",
+      "type": "reference",
+      "note": "Referencia al reproductor oficial actual de Visión TV. El mismo reproductor corresponde al registro PY-017; no autoaprobar ni duplicar una URL en la lista. El video mostrado indicaba sesión expirada el 23/12/2026."
+    },
+    {
+      "id": "PY-107",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.radiosenpy.visioncomunicaciones",
+      "type": "reference",
+      "note": "Aplicación oficial Canal 8 Visión TV de Villarrica. Referencia de soporte; no extraer sesiones ni asumir un enlace IPTV."
     },
     {
       "id": "PY-037",
