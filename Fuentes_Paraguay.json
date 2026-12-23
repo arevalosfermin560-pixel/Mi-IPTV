@@ -6,6 +6,18 @@
   "discovery_interval_hours": 6,
   "official_pages": [
     {
+      "id": "PY-131",
+      "url": "https://observador.com.py/el-observador-lanza-su-canal-de-streaming/",
+      "type": "reference",
+      "note": "Fuente oficial consultada 23/12/2026: anuncia canal de streaming propio y difusión en sus redes, con horario publicado 08:00–15:00. Identidad confirmada; no es señal lineal HLS ni autorización de extracción; checker 0/2 y Samsung pendientes."
+    },
+    {
+      "id": "PY-131",
+      "url": "https://www.youtube.com/channel/UCBqVmv94PDKUbuges3EeCYg",
+      "type": "reference",
+      "note": "Canal El Observador Py, consistente con el nombre y dominio oficial anunciados por el medio; registra emisiones en directo y programas recientes en la consulta 23/12/2026. No convertir YouTube en HLS ni asumir emisión lineal 24h; checker 0/2 y Samsung pendientes."
+    },
+    {
       "id": "PY-092",
       "url": "https://www.telefuturo.com.py/envivo",
       "type": "official",
@@ -280,7 +292,7 @@
       "id": "PY-NUEVO-2072",
       "url": "https://tvonline.com.py/tv/telequince.html",
       "type": "provider",
-      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos."
+      "note": "Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos. Revisión 23/12/2026 (PY): el sitio oficial https://telequince.com/ incrusta exactamente este reproductor en su sección de señal en vivo; se observó imagen con identificación Telequince y clima Caaguazú, resolución 1280x720 y avance de reproducción de 15,54 a 23,81 s. El reproductor emplea blob, no es enlace multimedia reutilizable; audio, HLS directo autorizado, dos pruebas checker completas y Samsung pendientes. No aprobar ni publicar automáticamente por esta observación."
     },
     {
       "id": "PY-065",
