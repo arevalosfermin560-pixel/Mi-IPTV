@@ -1318,6 +1318,18 @@
       "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/28174965152811-en-que-dispositivos-puedo-visualizar-contenidos-de-tigo-sports-app-web",
       "type": "reference",
       "note": "23/12/2026 PY: Tigo da soporte a Android TV/TV Box, Windows/Mac y casting/AirPlay en receptores compatibles; Samsung utiliza Tizen, no Android TV. Otra ayuda advierte limitaciones de transmisión de partidos a Smart TV: verificar modelo/evento y usar equipo oficial compatible (sin eludir controles). No confirma reproducción por M3U/Tizen; no existe autorización de integración directa constatada. Checker no corresponde a acceso premium, Samsung no probado."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://www.telefuturo.com.py/contacto",
+      "type": "reference",
+      "note": "23/12/2026 12:15 PY: en la página oficial /envivo se observó Meridiano Informativo en directo con identidad Telefuturo y reloj del canal; reproducción avanzó a 640x360 y 1280x720 al seleccionar calidad oficial. Menú ofrece 360p, 720p y 1080p (1080p no probado). No se pudo confirmar audio ni obtener un enlace directo expresamente autorizado; el reproductor usa blob:. Las pruebas multimedia del checker para alternativas históricas no detectan ambas pistas (0/22); no equivale a recuperación ni prueba Samsung. Vía legal: solicitar al contacto oficial (telefuturo@telefuturo.com.py) una URL estable HLS audiovisual con autorización para cliente M3U/Tizen, o instrucciones oficiales. No se ha enviado solicitud ni aprobado candidato."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://www.telefuturo.com.py/tfstream",
+      "type": "reference",
+      "note": "23/12/2026 PY: página oficial de contenido digital TF Stream, con grilla propia, reproductor Twitch de telefuturoparaguay y archivos YouTube. Es una alternativa de consulta web, no el simulcast lineal Telefuturo (PY-092): no sustituirlo ni asignar al mismo número; no extraer URLs ni habilitar descubrimiento. Reproducción de TF Stream no comprobada, checker y Samsung no probados."
     }
   ],
   "reference_catalogs": [
