@@ -1077,7 +1077,7 @@
       "id": "PY-109",
       "url": "https://canal.alberdinet.com/",
       "type": "reference",
-      "note": "Investigación 23/12/2026 (PY): reproductor oficial Canal 20.4, HTTP 200, identidad AlberdiNET Red de Medios confirmada. HLS anunciado por el reproductor; la solicitud normal redirige a comprobación de cookie y el manifiesto devuelve una variante ligada a sesión. No extraer/reutilizar sesión, no proponer HLS directo, no habilitar checker. Multimedia 0/2, Samsung sin prueba."
+      "note": "Investigación 23/12/2026 (PY): reproductor oficial Canal 20.4, HTTP 200, identidad AlberdiNET Red de Medios confirmada. HLS anunciado por el reproductor; la solicitud normal redirige a comprobación de cookie y el manifiesto devuelve una variante ligada a sesión. No extraer/reutilizar sesión, no proponer HLS directo, no habilitar checker. Multimedia 0/2, Samsung sin prueba. En una revisión adicional del 23/12/2026, 01:15 PY, se observó en el reproductor oficial imagen en vivo de cámara de Alberdi con sello horario y marca ARM, 1280x720, avance de tiempo y estado de reproducción activo. Audio no verificado; controles previos de cookie/sesión siguen aplicando. No guardar URL del reproductor ni habilitar comprobaciones."
     },
     {
       "id": "PY-NUEVO-2071",
@@ -1090,6 +1090,36 @@
       "url": "https://www.youtube.com/channel/UCp866KgzF6KD3hos13gmxUg",
       "type": "reference",
       "note": "Investigación 23/12/2026 (PY): canal audiovisual que se identifica como oficial de Radio Concierto 89.1 FM de Presidente Franco; historial de emisiones recientes visible. Solo referencia de identidad/emisión por plataforma, no extraer URL multimedia. Checker y Samsung pendientes."
+    },
+    {
+      "id": "PY-099",
+      "url": "https://tvs.com.py/category/tvs-en-vivo/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): portal de TVS Digital, Encarnación; su menú TVS EN VIVO remite directamente a Twitch tvs_encarnacion y la sección contiene material de TVS/Studio FM. Identidad y enlace de plataforma verificados, no emisión continua ni HLS directo. No extraer Twitch; multimedia 0/2, Samsung sin prueba."
+    },
+    {
+      "id": "PY-099",
+      "url": "https://www.twitch.tv/tvs_encarnacion",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): destino oficial enlazado por el menú TVS EN VIVO de tvs.com.py. No se confirmó transmisión activa; no extraer HLS de plataforma ni habilitar checker."
+    },
+    {
+      "id": "PY-047",
+      "url": "https://www.mastv.tv/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): sitio de Más TV Encarnación con programación de Itapúa y noticias fechadas 22/12/2026; identidad corroborada por publicación municipal de Hohenau sobre Ruta Sexta y Más TV. Sin HLS directo autorizado verificado, sin checker ni Samsung."
+    },
+    {
+      "id": "PY-114",
+      "url": "https://play.google.com/store/apps/details?id=com.radiocampo9online",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): ficha pública de Campo 9 Online - Radio y TV, desarrollador CamaronHosting.com; declara origen paraguayo. Aplicación no equivale a señal de video en vivo; no extraer ni habilitar checker."
+    },
+    {
+      "id": "PY-111",
+      "url": "https://www.youtube.com/channel/UC0fDK3J1WVLisyz-zjzVNgw",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): canal audiovisual autodenominado ARTIGAS TV ONLINE con videos recientes de General Artigas e Itapúa, incluida final de Liga Artigueña 2026. Referencia de identidad por plataforma; emisión continua y autorización de HLS no verificadas. No extraer ni habilitar checker."
     }
   ],
   "reference_catalogs": [
