@@ -368,10 +368,21 @@ def feed_scan(d,source,scope,events,deadline=None):
   return result['new_signals']
  except Exception as e:
   st['errors']+=1;st['last_error']=type(e).__name__;events.append(['','','','fuente','error',source['id']+': '+type(e).__name__]);return 0
+def source_due(stats,interval,now=None):
+ # Keep retries bounded per source while rotating through unserved stations.
+ now=clock() if now is None else now
+ try:
+  last=dt.datetime.fromisoformat(stats.get('last_attempt','').replace('Z','+00:00'))
+  if last.tzinfo is None:last=last.replace(tzinfo=dt.timezone.utc)
+  return now-last.timestamp()>=interval
+ except (ValueError,TypeError,AttributeError):return True
+
 def discover_py(d,cfg,events):
  start=time.monotonic();budget=int(cfg['national_discovery_budget_seconds'])
  deadline=start+budget;critical_deadline=start+budget*.45
  byid={c['id']:c for c in d['channels']};attempts=new=0
+ revision_changed=d.get('national_source_revision')!=cfg.get('recovery_revision','')
+ waiting={c['id'] for c in d['channels'] if not c.get('excluded') and not any(m.viable(sig,True) for sig in c['signals'])}
  # Do not share changes to the source registry across partitions.
  existing={f['id']:f for f in d.get('sources',[])}
  for f in cfg.get('national_feeds',[]):
@@ -380,21 +391,22 @@ def discover_py(d,cfg,events):
  for p in cfg['official_pages']:
   c=byid.get(p['id'])
   if c:m.src(c,p['url'],p['type'])
- pages=[(byid[p['id']],p) for p in cfg['official_pages'] if p['type'] in ('official','provider') and p['id'] in byid]
- # Oldest first within each tier, including providers; new registrations never starve.
- pages.sort(key=lambda cp:(m.source_stats(d,cp[1]['url']).get('last_attempt',''),cp[1]['type']!='official',cp[0]['id'],cp[1]['url']))
- # Reserve most of the cycle for feeds and the broader national catalog.
- critical=[(c,p) for c,p in pages if p['type']=='official' and c['id'] in fichas.CRITICAL]
- others=[(c,p) for c,p in pages if (c,p) not in critical]
+ pages=[(byid[p['id']],p) for p in cfg['official_pages'] if p['type'] in ('official','provider') and p['id'] in byid and not byid[p['id']].get('excluded') and (revision_changed or source_due(m.source_stats(d,p['url']),21600))]
+ # Missing channels first; oldest source in each tier. Cooldown prevents
+ # the first few sources from monopolizing every scheduled cycle.
+ pages.sort(key=lambda cp:(cp[0]['id'] not in waiting,m.source_stats(d,cp[1]['url']).get('last_attempt',''),cp[1]['type']!='official',cp[0]['id'],cp[1]['url']))
+ critical=[(c,p) for c,p in pages if p['type']=='official' and c['id'] in fichas.CRITICAL and c['id'] in waiting]
+ done=set()
  for c,p in critical:
   if time.monotonic()>=critical_deadline:break
-  new+=official_scan(d,c,p,events);attempts+=1
+  new+=official_scan(d,c,p,events);attempts+=1;done.add((c['id'],p['url']))
  for f in d.get('sources',[]):
   if time.monotonic()>=deadline:break
-  if f.get('enabled') and f.get('type')=='m3u' and f.get('group')=='Paraguay':
+  if f.get('enabled') and f.get('type')=='m3u' and f.get('group')=='Paraguay' and (revision_changed or source_due(m.source_stats(d,f['url']),3600)):
    new+=feed_scan(d,f,'Paraguay',events,deadline);attempts+=1
- for c,p in others:
+ for c,p in pages:
   if time.monotonic()>=deadline:break
+  if (c['id'],p['url']) in done:continue
   new+=official_scan(d,c,p,events);attempts+=1
  d['last_discovery']=clock()
  d['national_source_revision']=cfg.get('recovery_revision','')
@@ -554,7 +566,11 @@ def run(mode,offline=False):
    other='Internacional' if s=='Paraguay' else 'Paraguay'
    reference=cats[s];baseline=parts[s]
    quota=228 if s=='Paraguay' else min(12,stats.get('Paraguay',{}).get('checked',0)//19)
-   due=clock()-reference.get('last_discovery',0)>=3600*cfg['discovery_interval_hours']
+   # Continue rotating recovery searches at every scheduled opportunity
+   # while national waiting screens exist; stable-list discovery stays periodic.
+   waiting_national=s=='Paraguay' and any(m.placeholder(r['url']) for r in rows(baseline))
+   interval=1200 if waiting_national else 3600*cfg['discovery_interval_hours']
+   due=clock()-reference.get('last_discovery',0)>=interval
    if s=='Paraguay' and cfg.get('recovery_revision')!=reference.get('national_source_revision'):due=True
    if s=='Internacional':due=due and ctl.get('discovery_credit',0)>=19
    try:
@@ -640,6 +656,9 @@ def selftest():
  assert '&lt;' in fichas.safe('<script>')
  assert m.next_probe_seconds({'published_before':False,'consecutive_ok':1,'state':'ok'},15,True)==60
  assert m.next_probe_seconds({'published_before':True,'consecutive_ok':1,'state':'ok'},15,True)==15
+ assert source_due({},21600,100000)
+ assert not source_due({'last_attempt':'1970-01-02T00:00:00+00:00'},21600,100000)
+ assert source_due({'last_attempt':'1970-01-01T00:00:00+00:00'},21600,100000)
  print('PRUEBAS OK: fichas técnicas, control de calidad y recuperación nacional.')
  print('PRUEBAS OK: migración, números, identidades, guardias, aislamiento, fuentes públicas, promoción en dos pruebas.')
 def main():
