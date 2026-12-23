@@ -1216,6 +1216,36 @@
       "url": "https://cts.com.py/contacto/",
       "type": "reference",
       "note": "23/12/2026 PY: contacto institucional CTS, identifica explícitamente C.T.S. Canal 10 en Obligado, Itapúa. Página de la empresa comercializa TV por cable y fibra; no se halló señal libre directa del canal ni permiso M3U. Referencia de identidad y vía legítima de consulta, checker 0/2, Samsung no probado. No confundir canal 10 con Canal 8 CVS ni acceder a grilla de paga."
+    },
+    {
+      "id": "PY-069",
+      "url": "https://tutv.com.py/progresotv",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: TuTV Paraguay, de Streaming Infinity Paraguay, declara distribución autorizada de las señales oficiales en https://tutv.com.py/nosotros y solicita a los medios su propio enlace M3U8 en https://tutv.com.py/agregar-tv. Reproductor público de Progreso TV (Paraguarí): vídeo 1280x720, readyState 4, tiempo 1,89→4,35 s, logotipo PROGRESO TV y reloj 10:15 sobre programa en movimiento. Reproducción web verificada; audio no comprobado. Usa blob, sin HLS directo reutilizable confirmado; permiso para plataforma no implica autorización de Mi-IPTV. Checker 0/2, Samsung no probado. Solicitar vía legítima al titular/proveedor."
+    },
+    {
+      "id": "PY-014",
+      "url": "https://tutv.com.py/cambyreta-tv",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: plataforma TuTV Paraguay (Streaming Infinity Paraguay) declara trabajar con autorización de cada canal en https://tutv.com.py/nosotros. Vídeo del reproductor público de Cambyretá TV 1280x720, readyState 4, tiempo 2,46→5,08 s, marca circular coincidente con la ficha del canal visible sobre imágenes de un DJ y reloj 10:15. Identidad respaldada por la ficha oficial de Cambyretá TV de INFOCEL RÁDIOS ya registrada. Usa blob, audio no comprobado, sin HLS directo ni autorización de redistribución Mi-IPTV. Checker 0/2, Samsung no probado; conserva SIN SEÑAL."
+    },
+    {
+      "id": "PY-125",
+      "url": "https://tutv.com.py/tv-concepcion",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: TuTV Paraguay (Streaming Infinity Paraguay), plataforma que declara distribución autorizada en https://tutv.com.py/nosotros. Reproductor público de TV Concepción con marca 40 TV Concepción, noticia local y reloj 10:15; vídeo 1092x614, readyState 4, tiempo 2,00→3,33 s. Identidad corroborada por https://tvconcepcion.com/tv, que integra el reproductor de playerv.streaming.com.py, y registro CONATEL Servicio de Televisión 12/10/2026. El vídeo web utiliza blob; no se extrae, no hay HLS directo reutilizable verificado ni autorización de redistribución para Mi-IPTV. Audio no comprobado, checker 0/2, Samsung no probado. Contacto institucional https://tvconcepcion.com/contact; solicitar enlace para cliente M3U autorizado."
+    },
+    {
+      "id": "PY-133",
+      "url": "https://tutv.com.py/en-lengua-de-se-as-tv",
+      "type": "reference",
+      "note": "23/12/2026 PY: TuTV Paraguay lista En Lengua de Señas TV en su catálogo de señales cuya distribución afirma autorizada; nombre y logotipo visibles en ficha. El reproductor público indicó 'No pudimos reproducir este canal', vídeo 0x0, tiempo 0, readyState 0; no se verificó disponibilidad ni identidad de imagen. Referencia para consulta al medio/proveedor, no aprobar; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-032",
+      "url": "https://tutv.com.py/educanal",
+      "type": "reference",
+      "note": "23/12/2026 PY: TuTV Paraguay incluye Educanal, declara distribución autorizada de su catálogo. El reproductor público indicó 'No pudimos reproducir este canal', 0x0, tiempo 0, readyState 0. No constituye nueva señal; la alternativa histórica con HTTP 403 sigue respetada, no buscar vías de elusión. Referencia exclusivamente; checker 0/2 para fuente nueva, Samsung no probado."
     }
   ],
   "reference_catalogs": [
