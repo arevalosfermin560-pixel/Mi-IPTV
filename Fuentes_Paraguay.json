@@ -1066,6 +1066,30 @@
       "url": "https://www.snt.com.py/noticia/sur-tv-celebra-50-anos-de-trayectoria/",
       "type": "reference",
       "note": "El grupo SNT confirma continuidad de Sur TV de Encarnación; sin enlace de emisión directa en el artículo. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-109",
+      "url": "https://alberdinet.com/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): sitio corporativo de AlberdiNET, Ñeembucú, enlaza su Canal 20.4 en vivo en canal.alberdinet.com; identidad confirmada. No es URL multimedia; checker y Samsung pendientes."
+    },
+    {
+      "id": "PY-109",
+      "url": "https://canal.alberdinet.com/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): reproductor oficial Canal 20.4, HTTP 200, identidad AlberdiNET Red de Medios confirmada. HLS anunciado por el reproductor; la solicitud normal redirige a comprobación de cookie y el manifiesto devuelve una variante ligada a sesión. No extraer/reutilizar sesión, no proponer HLS directo, no habilitar checker. Multimedia 0/2, Samsung sin prueba."
+    },
+    {
+      "id": "PY-NUEVO-2071",
+      "url": "https://radioconcierto.com.py/nosotros/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): página institucional indexada confirma ZPV 64 Radio Concierto 89.1 FM, Presidente Franco; consulta directa del portal obtuvo HTTP 403. No intentar eludir; sin HLS público comprobado."
+    },
+    {
+      "id": "PY-NUEVO-2071",
+      "url": "https://www.youtube.com/channel/UCp866KgzF6KD3hos13gmxUg",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): canal audiovisual que se identifica como oficial de Radio Concierto 89.1 FM de Presidente Franco; historial de emisiones recientes visible. Solo referencia de identidad/emisión por plataforma, no extraer URL multimedia. Checker y Samsung pendientes."
     }
   ],
   "reference_catalogs": [
