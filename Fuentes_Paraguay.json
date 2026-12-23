@@ -1246,6 +1246,78 @@
       "url": "https://tutv.com.py/educanal",
       "type": "reference",
       "note": "23/12/2026 PY: TuTV Paraguay incluye Educanal, declara distribución autorizada de su catálogo. El reproductor público indicó 'No pudimos reproducir este canal', 0x0, tiempo 0, readyState 0. No constituye nueva señal; la alternativa histórica con HTTP 403 sigue respetada, no buscar vías de elusión. Referencia exclusivamente; checker 0/2 para fuente nueva, Samsung no probado."
+    },
+    {
+      "id": "PY-057",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 11:15 PY: proveedor Tele Paraguay lista NotiFranco dentro de su grilla Paraguay y ofrece servicios de streaming profesional. Selección del canal en página principal: vídeo 720x480, readyState 4, tiempo 41,74→41,98 s, concierto en imagen; etiqueta NotiFranco en la interfaz, sin logotipo inequívoco dentro de la imagen ni correspondencia territorial independiente. Reproducción web observada, no identidad de vídeo confirmada; audio silenciado, blob, no HLS reutilizable ni permiso para Mi-IPTV. Checker 0/2, Samsung no probado. Referencia de investigación; no aprobar."
+    },
+    {
+      "id": "PY-117",
+      "url": "https://www.cah.gov.py/blog/noticias-1/horqueta-credito-agricola-de-habilitacion-ofrece-productos-financieros-para-agricultores-y-emprendedores-263",
+      "type": "reference",
+      "note": "23/12/2026 PY: publicación institucional Crédito Agrícola de Habilitación acredita a Canal 11 Damoa TV Regional como fuente de cobertura en Horqueta, Paraguay; identidad respaldada por organismo público. No aporta señal continua ni permiso para IPTV."
+    },
+    {
+      "id": "PY-117",
+      "url": "https://www.youtube.com/channel/UCNuD_qpblvdB_vDlLcB1zyg",
+      "type": "reference",
+      "note": "23/12/2026 PY: canal audiovisual autodenominado CANAL 11 DAMOA con clips de Horqueta y antiguas emisiones en directo (2018); corresponde a la identidad documentada por CAH. No se verificó emisión activa 24/7, ni se extrae enlace temporal de YouTube. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-120",
+      "url": "https://www.gacetaweb.org/2016/05/canal-16-de-fernando-de-la-mora.html",
+      "type": "reference",
+      "note": "23/12/2026 PY: documento de GacetaWeb de mayo 2016 identifica Canal 16 de Fernando de la Mora; otras publicaciones del mismo medio mencionan TV Municipal. Identidad histórica, no confirma que siga emitiendo ni permiso para una fuente directa. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-115",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: la grilla oficial de GEN identifica Canal 10 Atyrá como operador/distribuidor en Atyrá, con GEN en canal 7. Referencia de presencia comercial territorial, no prueba que la señal local Canal 10 esté activa ni que pueda sustituirse por GEN. No autoriza copiar grilla de cable."
+    },
+    {
+      "id": "PY-136",
+      "url": "https://www.tigo.com.py/tv/grilla-de-senales/cable",
+      "type": "reference",
+      "note": "23/12/2026 PY: grilla comercial oficial de Tigo Paraguay lista Fe TV en canal 45. Confirma oferta legal en TV por cable, no HLS público ni derecho de redistribución; no copiar ni examinar señal de paga. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-NUEVO-2069",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.tvl.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha TVL TV publicada por Tele Paraguay (actualización 14/05/2026) declara oferta de vídeos, programas y música desde Lambaré. Referencia de identidad y soporte del medio, no prueba vídeo lineal, HLS ni autorización M3U. No extraer media de la app."
+    },
+    {
+      "id": "PY-127",
+      "url": "https://rpc.ift.org.mx/vrpc/pdfs/96506_220120003614_1927.pdf#page=2",
+      "type": "reference",
+      "note": "23/12/2026 PY: IFT México, oficio 048/2021, documenta cambio de Multimedios a Canal 6 en canal virtual 6.1. El proveedor Tele Paraguay clasifica Canal 6 Multimedios en México, no Paraguay, y la web del titular https://www.multimedios.com/telediario/local/cambio-al-canal-y-ventajas.html confirma cobertura mexicana. Alerta de posible identidad mal clasificada PY-127 (2200), sin external_ids ni URL. No afirmar equivalencia definitiva ni modificar número, grupo, identidad, estado o históricos; revisar origen de registro y distinguir homónimo nacional antes de cualquier cambio."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://www.tigo.com.py/tv/tigo-sports",
+      "type": "reference",
+      "note": "23/12/2026 PY: portal oficial Tigo Sports señala canales exclusivos y app de suscripción para fútbol de primera, Copa Paraguay y eventos según derechos. El registro permanente 2250 conserva external_id TigoSportsPlus.py@SD y alias Tigo Sports+; documentación oficial distingue ambas señales. No tratar candidata histórica como señal abierta ni probarla; no fusionar/sustituir identidades. La APF confirma en su portal transmisión de sorteos de 2027 por Tigo Sports: https://www.apf.org.py/noticias/el-futbol-paraguayo-comienza-a-palpitar-la-temporada-2027. Esto no concede derechos de redistribución."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/2226174965729711-que-diferencias-hay-entre-tigo-sports-y-tigo-sports",
+      "type": "reference",
+      "note": "23/12/2026 PY: Tigo diferencia Tigo Sports y Tigo Sports+ por contenidos; no utilizar el external_id Plus del registro 2250 para presumir señal principal. Mantener identidad y número hasta revisión explícita."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/1418174965551411-cuanto-cuesta-el-pase-de-tigo-sports-app",
+      "type": "reference",
+      "note": "23/12/2026 PY: ayuda oficial anuncia pase premium de Gs 69.000 por 30 días desde Paraguay con tarjeta emitida en el país y acceso incluido en planes elegibles de TV Tigo; renovación automática según https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/1370174965545411-tigo-sports-app-es-para-todos. Revisar vigencia y condiciones con el operador. También existe autenticación con proveedor admitido (ayuda Tigo). No integrar sesión, credenciales, DRM o enlaces premium en M3U."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/28174965152811-en-que-dispositivos-puedo-visualizar-contenidos-de-tigo-sports-app-web",
+      "type": "reference",
+      "note": "23/12/2026 PY: Tigo da soporte a Android TV/TV Box, Windows/Mac y casting/AirPlay en receptores compatibles; Samsung utiliza Tizen, no Android TV. Otra ayuda advierte limitaciones de transmisión de partidos a Smart TV: verificar modelo/evento y usar equipo oficial compatible (sin eludir controles). No confirma reproducción por M3U/Tizen; no existe autorización de integración directa constatada. Checker no corresponde a acceso premium, Samsung no probado."
     }
   ],
   "reference_catalogs": [
