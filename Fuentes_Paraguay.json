@@ -1138,6 +1138,30 @@
       "url": "https://diariolajornada.com.py/vivo",
       "type": "reference",
       "note": "23/12/2026 PY: página propia de La Jornada TV, Ciudad del Este, Paraguay; video con atributo HLS HTTPS de stmv7.voxtvhd.com.br sin query ni credenciales, pero quedó en buffering, 0:00, readyState 0 y sin dimensiones. El nombre de ruta apunta a mundoceleste, que Tele Paraguay lista como otro medio; no confirmar correspondencia ni reutilizar la señal. Checker 0/2 y Samsung sin prueba; referencia de investigación, no activar comprobación."
+    },
+    {
+      "id": "PY-026",
+      "url": "https://www-cosmosmultimedios-com-py.filesusr.com/html/0365c0_62f07f42c051066be3868839526f1637.html",
+      "type": "reference",
+      "note": "23/12/2026 04:14 PY: reproductor de televisión embebido por https://www.cosmosmultimedios.com.py/ (no radio). Reproducción visual oficial confirmada; logotipo COSMOS y reloj dentro de vídeo, 1280×720, readyState 4, tiempo 25,10→30,83 s, imagen cambiante. El reproductor usa blob; no se extrae HLS ni se presume que corresponda a URL histórica. Audio no comprobado. La señal 2335 ya registrada, independiente de esta observación, tiene 14/14 muestras técnicas OK (H.264/AAC, 720p, 15 s, 23/12/2026 04:04 PY) y Samsung failed histórico 01/12/2026; permanece SIN SEÑAL. No activar checker nuevo ni publicar sin autorización y prueba de correspondencia."
+    },
+    {
+      "id": "PY-026",
+      "url": "https://play.google.com/store/apps/details?id=com.wilohosting.cosmos",
+      "type": "reference",
+      "note": "23/12/2026 PY: aplicación Cosmos Multimedios publicada por Host.net.py, enlazada desde el perfil público https://linktr.ee/cosmostvpy que también enlaza el sitio institucional. Confirma oferta de radio y televisión en vivo; no prueba HLS reutilizable ni compatibilidad Tizen. No extraer señal de aplicación."
+    },
+    {
+      "id": "PY-046",
+      "url": "https://magazineglobaltv.com/",
+      "type": "reference",
+      "note": "23/12/2026 PY: página de Magazine Global TV indexada con sección EN VIVO, reconexión y departamentos paraguayos; acceso de navegador falló ERR_HTTP2_PROTOCOL_ERROR. No se pudo verificar reproducción ni HLS. La ficha de su app de Tele Paraguay confirma identidad audiovisual; solo referencia, sin checker ni Samsung."
+    },
+    {
+      "id": "PY-046",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.magazineglobal.magiadigitalpy",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Magazine Global, publicada por Tele Paraguay (actualización 21/07/2026), declara radio y TV online con programación variada. Identificación del medio, no prueba de señal continua, URL multimedia ni permiso de reutilización."
     }
   ],
   "reference_catalogs": [
