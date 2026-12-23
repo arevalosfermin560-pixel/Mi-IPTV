@@ -1360,6 +1360,42 @@
       "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1",
       "type": "reference",
       "note": "23/12/2026 PY: registro público CONATEL de octubre 2026 identifica Cable Visión Color S.A. en Villarrica (Guairá), res. 2091/2020. Corrobora operador/localidad de la referencia DNCP; no autoriza redistribuir señales y no demuestra disponibilidad de HLS. Mantener PY-017 y PY-107 separados. Próximo paso: consulta al responsable de Visión TV sobre señal pública estable y uso externo autorizado; checker y Samsung no probados."
+    },
+    {
+      "id": "PY-084",
+      "url": "https://m3u.cl/canal-iptv/156_Rewind",
+      "type": "reference",
+      "note": "23/12/2026 PY: riesgo de clasificación territorial: el catálogo M3U.CL, fuente histórica de PY-084 (Rewind), identifica su ficha exacta Rewind como canal musical de Chile. Su lista PY aparece indexada con Rewind destacado y código cl, no py (https://m3u.cl/v2/lista.php?lista=PY; acceso directo no disponible durante búsqueda). La ficha original sí fue abierta. No implica prueba de equivalencia definitiva con PY-084 ni permiso de redistribución; preservar número 2240, identidad, grupo y métricas. Revisar trazabilidad antes de cualquier reclasificación. No se probó señal directa, checker ni Samsung."
+    },
+    {
+      "id": "PY-079",
+      "url": "https://www.youtube.com/@rcntvpy/streams",
+      "type": "reference",
+      "note": "23/12/2026 PY: canal de YouTube enlazado desde la propia página rcn.com.py/tv/ y con enlace recíproco; identifica a RCN Red Ciudadana de Noticias TV. En la pestaña Live, la última emisión visible corresponde al 02/10/2020, no se observó directo actual. El reproductor oficial web mostró Unable to play media. El sitio muestra un sello de infraestructura que enlaza a Wilohosting y dispone de contacto institucional. Consultar medio por HLS estable autorizado; la referencia no es señal, no extraer HLS temporal, checker y Samsung no probados."
+    },
+    {
+      "id": "PY-022",
+      "url": "https://play.google.com/store/apps/details?hl=en_GB&id=com.causacomun.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Causa Comun TV publicada por Tele Paraguay, actualizada 31/08/2026, declara aplicación audiovisual y proporciona soporte del proveedor. Se seleccionó el medio en https://teleparaguay.com.py/ (grilla Paraguay); reproductor en carga, 0x0, 0 segundos, readyState 0, blob. No se constató vídeo, HLS directo ni permiso M3U. No extraer media de la aplicación; checker no ejecutado para esta referencia (0/2 pruebas satisfactorias) y Samsung no probado."
+    },
+    {
+      "id": "PY-129",
+      "url": "https://play.google.com/store/apps/details?id=com.radiosenpy.canaldesalvacion",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Canal de Salvación TV publicada por Creativa MediApps, actualizada 17/12/2024; declara iniciativa audiovisual cristiana paraguaya y enlaza canaldesalvacion.org (ya registrado), con soporte de radiosenparaguay. Corrobora identidad y vía de consulta, no la disponibilidad actual de vídeo ni HLS público autorizado. No extraer media de la app; checker y Samsung no probados."
+    },
+    {
+      "id": "PY-055",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: se abrió Natalicio TV en el reproductor público del proveedor Tele Paraguay, grilla Paraguay; aunque rotulado ONLINE, quedó cargando con 0x0, 0 segundos, readyState 0, blob. Se verificó únicamente la presencia de una entrada con identidad nominal; no se obtuvo vídeo, HLS ni autorización M3U. Checker no ejecutado para esta referencia (0/2 pruebas satisfactorias); Samsung no probado. No aprobar."
+    },
+    {
+      "id": "PY-074",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: entrada Radio Iguazu Tv en grilla Paraguay del proveedor; seleccionada en reproductor público pero quedó cargando con 0x0, 0 segundos, readyState 0, blob. No se confirma identidad territorial exacta: existe homónimo Radio Yguazú en Puerto Iguazú, Argentina, cuyo sitio https://radioiguazu.com/ declara cobertura en CDE y Presidente Franco. No afirmar equivalencia, sustituir ni reclasificar; se requiere prueba de identidad de vídeo. Checker no ejecutado para esta referencia (0/2 pruebas satisfactorias); Samsung no probado."
     }
   ],
   "reference_catalogs": [
