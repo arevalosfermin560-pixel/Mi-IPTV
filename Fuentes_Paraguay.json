@@ -1396,6 +1396,18 @@
       "url": "https://teleparaguay.com.py/",
       "type": "reference",
       "note": "23/12/2026 PY: entrada Radio Iguazu Tv en grilla Paraguay del proveedor; seleccionada en reproductor público pero quedó cargando con 0x0, 0 segundos, readyState 0, blob. No se confirma identidad territorial exacta: existe homónimo Radio Yguazú en Puerto Iguazú, Argentina, cuyo sitio https://radioiguazu.com/ declara cobertura en CDE y Presidente Franco. No afirmar equivalencia, sustituir ni reclasificar; se requiere prueba de identidad de vídeo. Checker no ejecutado para esta referencia (0/2 pruebas satisfactorias); Samsung no probado."
+    },
+    {
+      "id": "PY-034",
+      "url": "https://www.twitch.tv/radiofarra",
+      "type": "reference",
+      "note": "23/12/2026, 15:16 PY: enlace a Twitch desde el sitio oficial https://farra.com.py/ y perfil recíproco de Radio Farra 101.3 FM Asunción. Webcast público «El Recreo» en video 1280x720, avance del reproductor 8,536 a 16,458 s, imagen del Puente de la Amistad con marca Farra y reloj local. Audio no comprobado (silenciado); confirma emisión audiovisual del medio, no equivalencia exacta con Farra Play. Checker #1081: las tres alternativas existentes 2341, 36 y 37 alcanzaron dos OK técnicos consecutivos, H.264/AAC 426x238; fallaron en Samsung históricamente, no publicadas. Referencia web solamente; no extraer HLS ni aprobar host/señal; solicitar URL estable y permiso al medio para integración M3U. Samsung pendiente."
+    },
+    {
+      "id": "PY-006",
+      "url": "https://www.alcance.com.py/radio",
+      "type": "reference",
+      "note": "23/12/2026, 15:17 PY: página oficial enlazada desde https://www.alcance.com.py/; reproductor LIVE TV de Alcance FM activado y observado con video 1920x1080, readyState 4, avance 74,005 a 78,019 s e imagen visible con reloj local; audio no silenciado, no comprobado auditivamente. Checker #1081: alternativa existente 2319 con nueve OK técnicos consecutivos H.264/AAC 1920x1080; Samsung históricamente falló, sigue sin publicación. Reproductor web blob no es URL M3U reutilizable; no se extrajo HLS ni se autorizó host o señal. Solicitar URL estable con autorización explícita del medio y verificar compatibilidad Samsung."
     }
   ],
   "reference_catalogs": [
