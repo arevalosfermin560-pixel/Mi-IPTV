@@ -973,6 +973,99 @@
       "url": "https://www.rqp.com.py/",
       "type": "reference",
       "note": "Registro público de metadatos iptv-org/database (RQPParaguay.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-028",
+      "url": "https://mediosenparaguay.com/tv/del-rey-tv",
+      "type": "provider",
+      "note": "Proveedor Grupo Alfa Comunicaciones enlaza exactamente Del Rey TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-077",
+      "url": "https://mediosenparaguay.com/tv/rb-tv",
+      "type": "provider",
+      "note": "Proveedor Grupo Alfa Comunicaciones enlaza exactamente RB TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-082",
+      "url": "https://mediosenparaguay.com/tv/regional-tv",
+      "type": "provider",
+      "note": "Proveedor Grupo Alfa Comunicaciones de Yaguarón enlaza Regional TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-082",
+      "url": "https://regionaltvyaguaron.com.py/",
+      "type": "reference",
+      "note": "Portal Regional TV Yaguarón identificado, no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-052",
+      "url": "https://mediosenparaguay.com/tv/nande-portetepe-tv",
+      "type": "provider",
+      "note": "Página del proveedor identifica canal de J. Augusto Saldívar; reproductor informa error; revisar futuras recuperaciones. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-070",
+      "url": "https://mediosenparaguay.com/tv/pykasu-radio-tv",
+      "type": "provider",
+      "note": "Página del proveedor identifica canal de La Paloma, Canindeyú; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-143",
+      "url": "https://mediosenparaguay.com/tv/radio-miguelita-tv",
+      "type": "reference",
+      "note": "Proveedor indica Capital Federal, Argentina; origen/identidad pendientes, no eliminar registro ni aprobar señal. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-104",
+      "url": "https://mediosenparaguay.com/tv/vamo-al-aire-tv",
+      "type": "provider",
+      "note": "Página del proveedor identifica el canal de Paraguarí; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-108",
+      "url": "https://mediosenparaguay.com/tv/xpress-tv",
+      "type": "provider",
+      "note": "Página del proveedor identifica Xpress TV de Paraguarí; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-072",
+      "url": "https://mediosenparaguay.com/tv/radio-fenix-tv",
+      "type": "provider",
+      "note": "Página del proveedor identifica Radio Fénix TV de Yaguarón; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-026",
+      "url": "https://mediosenparaguay.com/tv/cosmos",
+      "type": "reference",
+      "note": "Proveedor lista Cosmos de Asunción, identidad respecto al canal Cosmos Multimedios pendiente; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-071",
+      "url": "https://radiocolmenar.com.py/tv-en-vivo/",
+      "type": "official",
+      "note": "Página oficial identifica señal de televisión por streaming; web reciente indica no disponible; no asumir imagen. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.",
+      "approved_hosts": [
+        "tvdatta.com"
+      ]
+    },
+    {
+      "id": "PY-089",
+      "url": "https://somosdeleste.com.py/",
+      "type": "reference",
+      "note": "Dominio histórico de Somos del Este TV; sin acceso en la revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-089",
+      "url": "https://play.google.com/store/apps/details?hl=es_PY&id=com.somosdelestemagiaparaguay.app",
+      "type": "reference",
+      "note": "Ficha pública del aplicativo Somos del Este TV, no extraer señal interna ni tratar como M3U. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-091",
+      "url": "https://www.snt.com.py/noticia/sur-tv-celebra-50-anos-de-trayectoria/",
+      "type": "reference",
+      "note": "El grupo SNT confirma continuidad de Sur TV de Encarnación; sin enlace de emisión directa en el artículo. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
     }
   ],
   "reference_catalogs": [
@@ -999,6 +1092,10 @@
     {
       "url": "https://github.com/iptv-org/database/blob/master/data/channels.csv",
       "note": "Metadatos de identidad y sitios web, consultados 22/12/2026. Referencias para investigación, no fuentes de señales ni aprobación automática."
+    },
+    {
+      "url": "https://mediosenparaguay.com/",
+      "note": "Directorio de Grupo Alfa Comunicaciones EAS de Yaguarón; consultado 22/12/2026. Páginas por canal registradas como proveedor para revisión, varios reproductores informan fallo."
     }
   ],
   "preview_evidence": {
@@ -3156,7 +3253,7 @@
       }
     ]
   },
-  "recovery_revision": "2026-12-22-py-fuentes-ampliadas",
+  "recovery_revision": "2026-12-22-py-fuentes-regionales",
   "national_feeds": [
     {
       "id": "nexonic-py",
