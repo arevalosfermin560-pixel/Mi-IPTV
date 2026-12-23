@@ -1,7 +1,7 @@
 {
   "version": 1,
   "revision": "2026-12-22",
-  "national_discovery_budget_seconds": 180,
+  "national_discovery_budget_seconds": 240,
   "international_discovery_budget_seconds": 10,
   "discovery_interval_hours": 6,
   "official_pages": [
@@ -326,6 +326,653 @@
       "url": "https://www.youtube.com/channel/UCgKmfpqE_t2avRHbWtSaraw",
       "type": "reference",
       "note": "Canal oficial de UPE TV en YouTube, no extraer HLS temporal."
+    },
+    {
+      "id": "PY-001",
+      "url": "https://4dmasnoticias.com.py/",
+      "type": "official",
+      "note": "Sitio del canal con señal en vivo identificada. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-001",
+      "url": "https://www.desdepylabs.com/External/video/4dmasnoticiastv?autoplay=1",
+      "type": "official",
+      "note": "Reproductor de 4D Más Noticias enlazado expresamente en su sitio oficial. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "rds3.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-043",
+      "url": "https://www.desdepylabs.com/External/tvaccion/latele",
+      "type": "official",
+      "note": "Reproductor enlazado desde la página en vivo de Latele. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "copacotf.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-058",
+      "url": "https://www.desdepylabs.com/External/tvaccion/npy",
+      "type": "official",
+      "note": "Reproductor enlazado desde NPY en vivo. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "copacogen.desdeparaguay.net",
+        "rds3tf.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-051",
+      "url": "https://www.monumental.com.py/tv",
+      "type": "official",
+      "note": "Página oficial de Monumental TV. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-051",
+      "url": "https://www.desdepylabs.com/External/monumentaltv/monumentaltv?autoplay=true",
+      "type": "official",
+      "note": "Reproductor de Monumental TV enlazado desde su página oficial. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "copacogen.desdeparaguay.net",
+        "rds3gen.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-031",
+      "url": "https://www.estacion40.com.py/e40tv",
+      "type": "official",
+      "note": "Página oficial de E40 TV. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-031",
+      "url": "https://www.desdepylabs.com/External/tvaccion/e40tv?autoplay=true",
+      "type": "official",
+      "note": "Reproductor de E40 TV enlazado por Estación 40. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "copacotf.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-053",
+      "url": "https://nandejaranee.org/",
+      "type": "official",
+      "note": "Fundación Ñandejara Ñe'e; identifica su reproductor TV. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-053",
+      "url": "https://www.desdepylabs.com/External/video/nandejaraneetv",
+      "type": "official",
+      "note": "Reproductor de la TV enlazado desde la fundación. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "copacogen.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-102",
+      "url": "https://uniontv.com.py/",
+      "type": "official",
+      "note": "Sitio del canal Unión TV. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-102",
+      "url": "https://www.desdepylabs.com/External/video/800tv",
+      "type": "official",
+      "note": "Reproductor de Unión TV enlazado desde su sitio. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "tigocloud.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.gen.com.py/",
+      "type": "official",
+      "note": "Página de GEN enlaza su reproductor específico. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-037",
+      "url": "https://gentv.desdepylabs.com/External/gentv",
+      "type": "official",
+      "note": "Reproductor de GEN enlazado desde gen.com.py; no accesible durante la revisión. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "rds3gen.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-039",
+      "url": "https://www.lanacion.com.py/heimusica/",
+      "type": "reference",
+      "note": "Página HEi del grupo La Nación, alternativa informativa al antiguo dominio heinow.com.py (redirige a apuestas; evitar). Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-039",
+      "url": "https://gentv.desdepylabs.com/External/heinetwork/heitv",
+      "type": "provider",
+      "note": "Reproductor HEi TV enlazado desde https://www.lanacion.com.py/heimusica/; confirmar identidad actual antes de aprobar. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-038",
+      "url": "https://goradio.com.py/gotv/",
+      "type": "provider",
+      "note": "Sección GO TV oficial, comparte programación de radio; confirmar video y no solo audio. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "rds3.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-079",
+      "url": "https://www.rcn.com.py/tv/",
+      "type": "official",
+      "note": "Sección RCN TV Paraguay en vivo. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "59ce1298bfb98.streamlock.net"
+      ]
+    },
+    {
+      "id": "PY-026",
+      "url": "https://www.cosmosmultimedios.com.py/",
+      "type": "provider",
+      "note": "Sitio Cosmos con apartados en vivo y televisión; revisar identidad de pista. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "video.hostingcaaguazu.com"
+      ]
+    },
+    {
+      "id": "PY-060",
+      "url": "https://www.occidentaltv.com.py/",
+      "type": "official",
+      "note": "Página oficial de Occidental TV. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "video.wilohosting.com"
+      ]
+    },
+    {
+      "id": "PY-148",
+      "url": "https://www.obedira.com.py/page/obediratv/",
+      "type": "reference",
+      "note": "Página oficial de Obedira TV; reproductor externo de Facebook, no equivale a HLS abierto. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-152",
+      "url": "https://redactivaparaguay.com.py/tv/",
+      "type": "reference",
+      "note": "Sitio oficial enlaza exactamente https://tvonline.com.py/tv/redactivaparaguay.html (proveedor ya registrado). Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-080",
+      "url": "https://www.reddigitalsanpedro.com.py/",
+      "type": "provider",
+      "note": "Portada identifica Red Digital San Pedro TV en vivo; revisar que el HLS corresponda a ese canal. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "video.hostingcaaguazu.com"
+      ]
+    },
+    {
+      "id": "PY-083",
+      "url": "https://www.republicafmtv.com.py/republica-tv",
+      "type": "reference",
+      "note": "Página del medio dedicada a República TV; pendiente HLS de video. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-008",
+      "url": "https://americatv.com.py/ver-vivo/",
+      "type": "official",
+      "note": "Página Ver en vivo del canal América Paraguay. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "america-live.argosworkspace.com"
+      ]
+    },
+    {
+      "id": "PY-002",
+      "url": "https://5dias.com.py/5d-tv",
+      "type": "reference",
+      "note": "Sección 5D TV de 5 Días; incluye videos, no demuestra un stream lineal. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-086",
+      "url": "https://www.senado.gov.py/index.php/enlaces-adicionales/sub-menu-categoria-contenido/sesion-en-vivo.html",
+      "type": "reference",
+      "note": "Sesiones en vivo del Senado, con YouTube; no extraer URLs temporales. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-097",
+      "url": "https://www.youtube.com/@tvcamarahcd",
+      "type": "reference",
+      "note": "Canal de TV Cámara; no extraer HLS temporal ni confundir sesión puntual con canal lineal. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-067",
+      "url": "https://www.popular.com.py/2025/05/01/se-estreno-popu-tv-y-atende-como-arranco-con-no-pense-pasar-x-esto/",
+      "type": "reference",
+      "note": "La publicación del grupo identifica Popu TV y sus emisiones sociales; no confundir con GEN. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-105",
+      "url": "https://www.venus.com.py/envivo",
+      "type": "provider",
+      "note": "Sección En Vivo en Venus Media con reproductor externo; verificar que sea video, no radio. Revisión 22/12/2026; la página no certifica reproducción Samsung.",
+      "approved_hosts": [
+        "tigocloud.desdeparaguay.net"
+      ]
+    },
+    {
+      "id": "PY-073",
+      "url": "https://radioguairafm.com/",
+      "type": "reference",
+      "note": "Web actual de Radio Guairá FM 103.5 Villarrica; anuncia Estudio en Vivo, no hay HLS de TV confirmado. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-073",
+      "url": "https://radiosdeparaguay.com.py/guaira-fm/",
+      "type": "provider",
+      "note": "Directorio con sección separada de TV Guairá FM y audio; verificar autorización e identidad antes de publicar. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-073",
+      "url": "https://radios.com.py/guairafm",
+      "type": "reference",
+      "note": "Directorio alternativo, no prueba de disponibilidad de video actual. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-134",
+      "url": "https://radioestacion.com.py/",
+      "type": "provider",
+      "note": "Página de Estación Radio y TV de Red Suceso Multimedios; confirmar video del canal concreto. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-113",
+      "url": "https://paraguayonline.net/caaguazuradiodigital/",
+      "type": "provider",
+      "note": "Directorio identifica Caaguazú Radio y TV; candidato, no aprobación automática. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-137",
+      "url": "https://fuenteparaguay.com/v2/",
+      "type": "reference",
+      "note": "Portal Fuente Paraguay; pendiente verificar emisión lineal actual. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-056",
+      "url": "https://nexthdpy.blogspot.com/",
+      "type": "reference",
+      "note": "Anuncio del canal NEXT HD en TV Abierta Paraguay; no demuestra HLS público. Revisión 22/12/2026; la página no certifica reproducción Samsung."
+    },
+    {
+      "id": "PY-002",
+      "url": "https://5dias.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (5DiasTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-003",
+      "url": "https://www.a24.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (A24Paraguay.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-005",
+      "url": "https://www.agrfmtv.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (AGRFMTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-006",
+      "url": "https://www.alcance.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (AlcanceFMPLAYTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-110",
+      "url": "https://almaya.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (AlmayaTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-007",
+      "url": "https://alt.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (AltMediaTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-008",
+      "url": "https://americatv.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (AmericaParaguay.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-010",
+      "url": "http://www.brunomasi.tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (BrunoMasiTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-011",
+      "url": "https://www.c9n.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (C9N.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-013",
+      "url": "https://www.concepcionaldia.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (CADTV.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-015",
+      "url": "https://tvmaxsa.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Canal5TVMax.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-018",
+      "url": "https://canalguapa.tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (CanalGuapa.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-020",
+      "url": "https://www.canalpro.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (CanalPro.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-021",
+      "url": "https://www.caritas.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (CaritasTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-030",
+      "url": "http://radiodismar.tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (DismarRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-031",
+      "url": "https://estacion40.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (E40.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-034",
+      "url": "http://www.farra.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (FarraPlay.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-041",
+      "url": "https://invasivamedia.com",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (InvasivaTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-043",
+      "url": "https://latele.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Latele.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-044",
+      "url": "https://tv.limpy.online/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (LIMTV.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-045",
+      "url": "https://losangelestvradio.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (LosAngelesTVRadio.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-049",
+      "url": "https://megacadena.com.py/tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (MegaTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-050",
+      "url": "https://cadenadelsuritapua.com.py/mitv-hd/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (MiTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-061",
+      "url": "https://www.oviedotv.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (OviedoTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-065",
+      "url": "http://www.paravision.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Paravision.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-068",
+      "url": "https://productiva.tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (ProductivaTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-073",
+      "url": "https://www.radioguaira.com/radio-guaira-tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RadioGuairaTV.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-076",
+      "url": "https://arcadelpactofm.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RadioTVElArcadelPacto.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-081",
+      "url": "https://redinteriortv.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RedInteriorTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-083",
+      "url": "https://www.republicafmtv.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RepublicaTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-086",
+      "url": "http://www.senado.gov.py/index.php/menu-contenido/listado-de-categoria-contenido/198-sesion-en-vivo",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (SenadoTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-088",
+      "url": "https://www.snt.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (SNT.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-090",
+      "url": "https://radiosuceso.com/sucesotv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (SucesoTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://telefuturo.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Telefuturo.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-094",
+      "url": "http://www.trece.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Trece.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-095",
+      "url": "https://www.tropicalia.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Tropicalia939FM.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-096",
+      "url": "https://video.hostingcaaguazu.com:2020/public/tvairepy",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (TVAire.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-097",
+      "url": "http://tv.diputados.gov.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (TVCamara.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-101",
+      "url": "http://www.unicanal.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Unicanal.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-103",
+      "url": "https://www.uniradiopy.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (UniRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-105",
+      "url": "https://www.venus.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (VenusMedia.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-106",
+      "url": "https://villaelisaradiotv.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (VillaElisaRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-116",
+      "url": "https://www.cts.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Canal10CTS.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-124",
+      "url": "https://tvcsa.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Canal4TVCSA.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-125",
+      "url": "https://www.tvconcepcion.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Canal40TVConcepcion.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-129",
+      "url": "https://canaldesalvacion.org/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (CanaldeSalvacionTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-130",
+      "url": "https://digitalmediapy.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (DMpy.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-131",
+      "url": "https://www.observador.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (ElObservadorTV.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-132",
+      "url": "http://www.emprendetvonline.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (EmprendeTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-133",
+      "url": "https://enlenguadesenastv.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (EnLenguadeSenasTV.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-135",
+      "url": "http://www.fmfrutillar.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (FMFrutillarTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-138",
+      "url": "https://limpiodigital.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (LimpioDigitalTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-139",
+      "url": "https://luquepuroite.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (LuquePuroiteRadioTV.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-142",
+      "url": "https://emisorasdelparaguay.com/misiontvhd/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (MisionTVDigital.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-154",
+      "url": "https://simplementecielo.com.py/tv/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (SimplementeCieloTV.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2072",
+      "url": "https://telequince.com/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (Telequince.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2076",
+      "url": "https://upe.edu.py/noticias_upe_tv.php",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (UPETV.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2078",
+      "url": "https://www.katuetefm.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (KatueteFM.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2079",
+      "url": "https://www.radionacional.gov.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RadioNacionaldelParaguay.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2080",
+      "url": "https://www.palma.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (PalmaTV.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2081",
+      "url": "https://www.urbana.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (UrbanaTV.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2082",
+      "url": "https://radiourbanofm965.wixsite.com/urbano",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (UrbanoRadioTV965.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente."
+    },
+    {
+      "id": "PY-NUEVO-2083",
+      "url": "https://www.rqp.com.py/",
+      "type": "reference",
+      "note": "Registro público de metadatos iptv-org/database (RQPParaguay.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente."
     }
   ],
   "reference_catalogs": [
@@ -348,6 +995,10 @@
     {
       "url": "https://www.desdeparaguay.com/politica/",
       "note": "Restringe redistribución masiva sin consentimiento. No se extraen señales nuevas de esta plataforma."
+    },
+    {
+      "url": "https://github.com/iptv-org/database/blob/master/data/channels.csv",
+      "note": "Metadatos de identidad y sitios web, consultados 22/12/2026. Referencias para investigación, no fuentes de señales ni aprobación automática."
     }
   ],
   "preview_evidence": {
@@ -2505,7 +3156,7 @@
       }
     ]
   },
-  "recovery_revision": "2026-12-22-telefuturo-vision-oficial",
+  "recovery_revision": "2026-12-22-py-fuentes-ampliadas",
   "national_feeds": [
     {
       "id": "nexonic-py",
