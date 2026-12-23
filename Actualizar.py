@@ -369,7 +369,8 @@ def feed_scan(d,source,scope,events,deadline=None):
  except Exception as e:
   st['errors']+=1;st['last_error']=type(e).__name__;events.append(['','','','fuente','error',source['id']+': '+type(e).__name__]);return 0
 def discover_py(d,cfg,events):
- deadline=time.monotonic()+int(cfg['national_discovery_budget_seconds'])
+ start=time.monotonic();budget=int(cfg['national_discovery_budget_seconds'])
+ deadline=start+budget;critical_deadline=start+budget*.45
  byid={c['id']:c for c in d['channels']};attempts=new=0
  # Do not share changes to the source registry across partitions.
  existing={f['id']:f for f in d.get('sources',[])}
@@ -380,12 +381,13 @@ def discover_py(d,cfg,events):
   c=byid.get(p['id'])
   if c:m.src(c,p['url'],p['type'])
  pages=[(byid[p['id']],p) for p in cfg['official_pages'] if p['type'] in ('official','provider') and p['id'] in byid]
- pages.sort(key=lambda cp:(cp[1]['type']!='official',cp[0]['id'] not in fichas.CRITICAL,m.source_stats(d,cp[1]['url']).get('last_attempt','')))
- # Critical official pages, then national playlists, then remaining pages.
+ # Oldest first within each tier, including providers; new registrations never starve.
+ pages.sort(key=lambda cp:(m.source_stats(d,cp[1]['url']).get('last_attempt',''),cp[1]['type']!='official',cp[0]['id'],cp[1]['url']))
+ # Reserve most of the cycle for feeds and the broader national catalog.
  critical=[(c,p) for c,p in pages if p['type']=='official' and c['id'] in fichas.CRITICAL]
  others=[(c,p) for c,p in pages if (c,p) not in critical]
  for c,p in critical:
-  if time.monotonic()>=deadline:break
+  if time.monotonic()>=critical_deadline:break
   new+=official_scan(d,c,p,events);attempts+=1
  for f in d.get('sources',[]):
   if time.monotonic()>=deadline:break
