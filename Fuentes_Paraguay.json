@@ -1408,6 +1408,54 @@
       "url": "https://www.alcance.com.py/radio",
       "type": "reference",
       "note": "23/12/2026, 15:17 PY: página oficial enlazada desde https://www.alcance.com.py/; reproductor LIVE TV de Alcance FM activado y observado con video 1920x1080, readyState 4, avance 74,005 a 78,019 s e imagen visible con reloj local; audio no silenciado, no comprobado auditivamente. Checker #1081: alternativa existente 2319 con nueve OK técnicos consecutivos H.264/AAC 1920x1080; Samsung históricamente falló, sigue sin publicación. Reproductor web blob no es URL M3U reutilizable; no se extrajo HLS ni se autorizó host o señal. Solicitar URL estable con autorización explícita del medio y verificar compatibilidad Samsung."
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.twitch.tv/somosgen",
+      "type": "reference",
+      "note": "23/12/2026 16:16 PY: perfil oficial enlazado explícitamente en https://www.gen.com.py/video/5593/universoparalelo-28052026-at-somosgen/. Identidad recíproca Nación Media y distribución Tigo 12/612, Personal 12, Claro 16, Copaco 8. Twitch mostraba OFFLINE al consultar; YouTube oficial https://www.youtube.com/@SomosGEN/streams mostraba programa UniversoParalelo del 23/12 finalizado hace 20 min, duración 1 h 47 min. No se observó vivo continuo ni se obtuvo URL multimedia autorizada. Checker #1082: alternativa existente 4237 falló ffprobe, 4175 pendiente; Samsung no probado para estas alternativas. Referencia web solamente; no extraer HLS temporal ni aprobar host."
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.nacionmedia.com/gen",
+      "type": "reference",
+      "note": "23/12/2026 PY: titular Nación Media identifica GEN como señal nacional con más de 100 cableoperadores asociados, producción en vivo 05:00–23:00 y acuerdo de cobertura argentina. Vía oficial para solicitar autorización M3U/URL estable al titular; no es señal directa ni prueba checker/Samsung."
+    },
+    {
+      "id": "PY-012",
+      "url": "https://rcc.com.py/nacionales/el-holding-de-medios-de-rcc-se-expande-llegando-al-departamento-de-san-pedro01/",
+      "type": "reference",
+      "note": "23/12/2026 PY: RCC identifica cableoperadora Cablemas de Santa Rosa del Aguaray, San Pedro, como distribuidora de RCC (canal 139). También figura en https://www.gen.com.py/senales/ (GEN canal 10). Pista territorial del operador, no confirma que Cablemás TV local PY-012 sea su señal propia ni autorización/reproducción; el histórico del canal falló por servidor inaccesible. Solicitar identidad y URL al operador; sin prueba Samsung."
+    },
+    {
+      "id": "PY-036",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN documenta Guayaibí Cable Visión, San Pedro, como distribuidora de GEN en canal 36. Coincidencia territorial/acrónimo con GCV Canal 10 Guajayví; no confirma emisión del canal local ni el número de distribución de este. Histórico DNS fallido. Solicitar identidad exacta y URL pública autorizada; sin prueba multimedia nueva ni Samsung."
+    },
+    {
+      "id": "PY-024",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN identifica dos operadores de Choré, San Pedro: Cacique Cable Visión (GEN 12) y Cable Visión Choré SRL (GEN 7). No permite asignar identidad del canal local Choré TV a ninguno ni confundirlo con Guayabí; rescate histórico DNS fallido. Pista territorial, no HLS ni evidencia de disponibilidad directa. Samsung pendiente."
+    },
+    {
+      "id": "PY-112",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN identifica CBC Cnel. Bogado Cable Visión, que distribuye GEN en canal 42. Coincidencia de sigla con CBC Canal 8, no confirma titularidad del canal local ni su emisión; Coronel Bogado, Itapúa (la página de GEN agrupa erróneamente en Misiones). No cambiar canal/número ni aprobar señal. Buscar confirmación del operador; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-126",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN confirma operador Cable Color Caaguazú como distribuidor de GEN en canal 57. Coincidencia nominal y territorial con Canal 41 TV Cable Color Caaguazú, sin prueba de titularidad o emisión del canal 41 ni autorización M3U. No confundir numeración de GEN con canal local. Solicitar fuente propia autorizada; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-122",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=2",
+      "type": "reference",
+      "note": "23/12/2026 PY: TVChannel.world identifica Canal 2 Teve con Entretenimientos Piribebuy S.A. (https://tvchannel.world/channel/canal-2-teve-py/); registro oficial CONATEL octubre 2026 corrobora operador licenciado en Piribebuy, res. 1563/2017, vencimiento 11/12/2027. La relación canal-operador sigue siendo candidata de metadatos; no se documenta emisión web ni permiso. Solicitar confirmación/URL autorizada; checker/Samsung no probados."
     }
   ],
   "reference_catalogs": [
