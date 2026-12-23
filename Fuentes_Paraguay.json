@@ -1120,6 +1120,24 @@
       "url": "https://www.youtube.com/channel/UC0fDK3J1WVLisyz-zjzVNgw",
       "type": "reference",
       "note": "Investigación 23/12/2026 (PY): canal audiovisual autodenominado ARTIGAS TV ONLINE con videos recientes de General Artigas e Itapúa, incluida final de Liga Artigueña 2026. Referencia de identidad por plataforma; emisión continua y autorización de HLS no verificadas. No extraer ni habilitar checker."
+    },
+    {
+      "id": "PY-064",
+      "url": "https://paranatv.com/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página de emisión del medio Paraná TV (paranatv.com, marca Seguimos Contigo). Reproductor público mostró HLS HTTPS explícito de edge.enhdtv.com, sin query ni credenciales; imagen en movimiento con logotipo Paraná TV dentro del vídeo, 1280×720, readyState 4, tiempo 21,7→27,4 s, duración Infinity. Identidad nacional corroborada por registro DINAPI del lema PARANÁ TV SEGUIMOS CONTIGO, acta 2105332 (https://www.dinapi.gov.py/media/legacy/assets/boletines/pdf-boletines/Marcas-y-Documentos-Recibidos-18-22-Enero-2021.pdf#page=49), y documento de Ciudad del Este, 20/01/2021. Contrastar identidad exacta con el canal de catálogo (no fusionar con Paraná Medios ni con el homónimo de SNT). Audio no verificado; checker 0/2, Samsung sin prueba. Referencia de investigación; no copiar señal de terceros, aprobar ni verificar automáticamente hasta acreditar autorización de uso directo y pruebas multimedia."
+    },
+    {
+      "id": "PY-093",
+      "url": "https://tn.com.py/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página propia TN Noticias de Ciudad del Este, Paraguay, con reproductor público y atributo HLS HTTPS de stmv4.voxtvhd.com.br, sin query ni credenciales; mostró Unable to play media, 0:00, readyState 0 y sin dimensiones. No confundir con TN argentino; identidad del medio comprobada, contenido audiovisual no. Checker 0/2 y Samsung sin prueba; referencia no aprobada, no verificar automáticamente."
+    },
+    {
+      "id": "PY-029",
+      "url": "https://diariolajornada.com.py/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página propia de La Jornada TV, Ciudad del Este, Paraguay; video con atributo HLS HTTPS de stmv7.voxtvhd.com.br sin query ni credenciales, pero quedó en buffering, 0:00, readyState 0 y sin dimensiones. El nombre de ruta apunta a mundoceleste, que Tele Paraguay lista como otro medio; no confirmar correspondencia ni reutilizar la señal. Checker 0/2 y Samsung sin prueba; referencia de investigación, no activar comprobación."
     }
   ],
   "reference_catalogs": [
