@@ -1,0 +1,114 @@
+MI IPTV 3.0 — REGISTRO DE INVESTIGACIÓN DE FUENTES (FASE 1)
+Fecha: 2026-12-23 (Paraguay)
+Modo: investigación independiente / no importación automática.
+Propósito: encontrar señales alternativas sin descartar una plataforma por su categoría; verificar cada canal, su titular, proveedor técnico y permisos antes de añadir una URL reproducible.
+Este archivo no contiene URLs de reproducción de terceros sin autorización demostrada. La disponibilidad pública de un player no equivale a permiso de redistribución ni a compatibilidad Samsung.
+
+ARCHIVOS EXISTENTES (no modificar en esta ronda)
+- Paraguay.m3u: lista principal.
+- Fuentes_Paraguay.json: 167 registros de páginas y 7 catálogos de referencia al inicio de la revisión, más un feed nacional en revisión.
+- Candidatos.json: candidatos del motor; GEN tenía un candidato no aprobado de catálogo público, intermediario y parámetros temporales. No promover ni copiar URL.
+- Paraguay_Alternativas_Aprobadas.m3u: lista existente de 33 entradas (el nombre del archivo no prueba por sí solo autorización ni funcionamiento actual). No crear duplicado.
+- Canales.json: 154 fichas nacionales; referencia para comparar nombres/IDs.
+- Estado/Historial/Registro_Senales: conservar resultados previos; no confundir lectura de página con prueba de reproducción.
+
+CRITERIOS POR CANAL
+1. IDENTIDAD: titular, nombre actual, ciudad, ID PY existente o identidad pendiente; no agregar duplicados por alias.
+2. FUENTE: sitio del canal, proveedor contratado corroborado o directorio; guardar evidencia y fecha. Los directorios por sí solos no acreditan permiso.
+3. AUTORIZACIÓN: OFICIAL_WEB = fuente de visualización publicada por el titular; AUTORIZADO_IPTV = permiso/documentación aplicable al uso en la lista; EN_REVISION = evidencia incompleta; RESTRINGIDO = no adoptar streams privados, temporales, protegidos o sin permiso.
+4. TÉCNICA: un HLS estable publicado con permiso; sin saltar DRM, controles de acceso, tokens, cabeceras necesarias o georrestricciones. Verificar manifiesto, pistas H.264/AAC, segmento, imagen y sonido; Samsung Tizen independiente de HTTP/FFprobe. Registrar fecha, fallo y resultado en historial. No falsificar pruebas.
+5. PASO A PRODUCCIÓN: sólo tras evidencia de autorización, prueba audiovisual y compatibilidad; revisión de duplicados antes de promover. Si no se prueba en Samsung, registrar pendiente.
+
+CANAL PRIORITARIO | FUENTE WEB / EVIDENCIA | ESTADO
+Telefuturo PY-092 | https://www.telefuturo.com.py/envivo | OFICIAL_WEB; player enlazado documentado el 22/12 en Fuentes_Paraguay.json; nuevos HLS y permiso pendientes.
+Latele PY-043 | https://www.latele.com.py/en-vivo | OFICIAL_WEB; player enlazado documentado el 22/12; nuevas pruebas pendientes.
+GEN PY-037 | https://www.gen.com.py/ ; https://www.nacionmedia.com/gen ; https://www.youtube.com/@SomosGEN | OFICIAL_WEB; Nación Media confirma identidad; YouTube oficial anuncia transmisión digital; no extraer HLS temporales del reproductor. Candidato existente no aprobado.
+SNT PY-087/PY-088 | https://www.snt.com.py/ ; https://www.snt.com.py/envivo/ (registrado previamente) | OFICIAL_WEB; resolver dos IDs con mismo nombre antes de promover.
+C9N PY-011 | https://www.c9n.com.py/envivo/ | OFICIAL_WEB; validar HLS y permiso.
+Paravisión PY-065 | https://www.paravision.com.py/ | Sitio del canal recuperado; no se verificó player activo ni autorización IPTV.
+Trece PY-094 | https://trece.com.py/vivo (registrado previamente) | EN_REVISION; la búsqueda de hoy no corroboró la página de vídeo; no inferir.
+Unicanal PY-101 | https://unicanal.com.py/ | OFICIAL_WEB; página anuncia señal en vivo HD; no se verificó HLS.
+Red Guaraní | https://www.redguarani.com.py/envivo | Página histórica, no prueba canal activo. Fuente sectorial sobre reemplazo de las señales en 2019: https://television.com.py/noticias-paraguay-podra-verse-en-tv-abierta ; validar identidad y vigencia antes de registrar nuevo ID.
+NPY PY-058 | https://www.npy.com.py/en-vivo | OFICIAL_WEB; alternativa para investigar por separado de Red Guaraní.
+Paraguay TV PY-062 | https://www.paraguaytv.gov.py/preguntas-frecuentes/ ; https://www.paraguaytv.gov.py/2025/12/12/paraguay-tv-esta-de-fiesta-14-anos-construyendo-ciudadania/ | Canal estatal con emisión web anunciada; prueba técnica previa en registro (22/12), no nueva certificación de permiso.
+
+DIRECTORIOS — REVISIÓN 23/12
+A. TuTV Paraguay https://tutv.com.py/ — 22 fichas visibles. Declara emisiones gratuitas legales y ofrece alta de canales mediante enlace HLS del titular: https://tutv.com.py/agregar-tv . Indicio de colaboración, no prueba de permiso para redistribuir en MiIPTV; el texto recuperado mostraba aviso de fallo del reproductor inicial. EN_REVISION; prioridad alta.
+B. TeleParaguay https://teleparaguay.com.py/index.php/services.php — 34 fichas en categoría Paraguay; anuncia servicios de streaming. La etiqueta ONLINE del directorio no constituye una prueba propia. EN_REVISION; prioridad alta.
+C. TV Online Paraguay https://tvonline.com.py/ — directorio con reproductores embebidos; proveedor Wilohosting https://wilohosting.com.py/ describe clientes del directorio y servicio HLS para IPTV. Revisar vínculo individual y obtener permiso por canal. EN_REVISION; prioridad alta.
+D. Medios en Paraguay https://mediosenparaguay.com/ — directorio regional que identifica Grupo Alfa Comunicaciones EAS como proveedor; ofrece canales regionales. EN_REVISION; prioridad alta.
+E. tvchannels.LIVE — páginas de GEN y Latele revisadas; enlazan a sitios oficiales, no son evidencia de una fuente M3U independiente. Uso como referencia para localizar páginas del titular.
+F. Television.com.py — revisadas fichas de Telefuturo, GEN y C9N, refieren a las webs oficiales; útil como directorio y grilla, no prueba de permiso HLS.
+G. DesdeParaguay — la política registrada anteriormente (https://www.desdeparaguay.com/politica/) restringe redistribución masiva sin consentimiento. Solicitar autorización en lugar de extraer directamente.
+H. Sitios agregadores tratados en rondas anteriores (ej. tvlibre.st) — procedencia y permiso por canal no acreditados en esta revisión. Referencia histórica, no etiqueta de ilegalidad global ni catálogo reproducible. Mantener separados de fuentes habilitadas.
+I. Catálogos comunitarios iptv-org y Nexonic — usar metadatos y coincidencias de identidad como pistas; no aprobar señales por aparecer en un listado. Referencia ya registrada en Fuentes_Paraguay.json.
+
+CRUCE INICIAL DE DOS DIRECTORIOS NUEVOS CONTRA Canales.json
+56 apariciones (22 TuTV + 34 TeleParaguay); 23 coincidencias exactas tras normalizar mayúsculas, tildes y signos; 33 sin coincidencia exacta. Son apariciones, no canales nuevos únicos ni señales verificadas. Algunos son radios o alias; una coincidencia nominal no certifica identidad.
+
+TUTV
+Progreso TV | PY-069 Progreso TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Dismar Radio TV | PY-030 Dismar Radio TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Santo Tomas Digital | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Pilar TV Streaming | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Popular Canindeyu Digital | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+R10 TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Educanal | PY-032 Educanal | EN_REVISION; HLS/permiso/Samsung pendientes
+TV Concepcion | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Mega 92 TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Onda Verde TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Okara Poty FM | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+El Espectador TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Radio Guaira FM | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+En Lengua de señas TV | PY-133 En Lengua de Señas TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Tropico TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Rehobot TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Cambyreta TV | PY-014 Cambyretá TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Center RTV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Tavapy Radio & TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Radio Orbita TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Ayolas Online | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Stylo Radio & TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+
+TELEPARAGUAY
+Ñandeportetepe | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Parana Medios | PY-063 Paraná Medios | EN_REVISION; HLS/permiso/Samsung pendientes
+La Radio de Mariano | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Juam Pueblo | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Diario La Jornada | PY-029 Diario La Jornada | EN_REVISION; HLS/permiso/Samsung pendientes
+TN Noticias | PY-093 TN Noticias | EN_REVISION; HLS/permiso/Samsung pendientes
+Progreso TV | PY-069 Progreso TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Parana TV | PY-064 Paraná TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Suceso TV | PY-090 Suceso TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Dmencia TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+RTV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Motor Sur | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+TVS | PY-099 TVS | EN_REVISION; HLS/permiso/Samsung pendientes
+Estación Radio TV | PY-134 Estación Radio TV | EN_REVISION; HLS/permiso/Samsung pendientes
+CTV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Farra Play | PY-034 Farra Play | EN_REVISION; HLS/permiso/Samsung pendientes
+Natalicio TV | PY-055 Natalicio TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Mi TV | PY-050 MiTV | EN_REVISION; HLS/permiso/Samsung pendientes
+PLRA TV | PY-066 PLRA TV | EN_REVISION; HLS/permiso/Samsung pendientes
+KM 0 | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+NotiFranco | PY-057 NotiFranco | EN_REVISION; HLS/permiso/Samsung pendientes
+Marce Fernandez | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Mi TV | PY | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Causa Comun | PY-022 Causa Común | EN_REVISION; HLS/permiso/Samsung pendientes
+TV Aire Paraguay | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Musica y Dialogo | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Mundo Celeste FM | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Los Angeles TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Dismar TV | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+Cambyreta TV | PY-014 Cambyretá TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Cosmos TV | PY-026 Cosmos TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Magazine Global | PY-046 Magazine Global | EN_REVISION; HLS/permiso/Samsung pendientes
+Radio Iguazu TV | PY-074 Radio Iguazú TV | EN_REVISION; HLS/permiso/Samsung pendientes
+Retro Hit Iguazu | Sin coincidencia exacta normalizada; revisar alias/identidad | EN_REVISION; HLS/permiso/Samsung pendientes
+ 
+PRÓXIMO CICLO
+- Resolver alias y confirmar titular para las apariciones sin coincidencia; priorizar regionales de Alto Paraná (NotiFranco, Paraná Medios, Diario La Jornada, etc.) sin excluir otros departamentos.
+- Confirmar con cada proveedor/canal su URL estable publicada para interoperabilidad IPTV y condiciones de uso. No publicar datos de acceso, credenciales, tokens ni intermediarios no autorizados.
+- Comparar las señales autorizadas con las ya existentes y registrar nuevas alternativas únicamente si son diferentes y verificables.
+- Actualizar este registro en el mismo repositorio; no alterar los 154 IDs ni ejecutar importaciones automáticas a partir de este TXT.
+RESULTADO FASE 1: ninguna URL de reproducción nueva fue aprobada ni probada en Samsung en esta ronda. Sin cambios a listas ni scripts.
