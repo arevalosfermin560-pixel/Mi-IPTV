@@ -1162,6 +1162,36 @@
       "url": "https://play.google.com/store/apps/details?hl=es&id=com.magazineglobal.magiadigitalpy",
       "type": "reference",
       "note": "23/12/2026 PY: ficha de Magazine Global, publicada por Tele Paraguay (actualización 21/07/2026), declara radio y TV online con programación variada. Identificación del medio, no prueba de señal continua, URL multimedia ni permiso de reutilización."
+    },
+    {
+      "id": "PY-014",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=app.radios.com.py.cambyreta",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Cambyreta Tv de INFOCEL RÁDIOS, declara programación de Cambyretá (Paraguay) y enlaza soporte de radios.com.py. El catálogo web Tele Paraguay lista CAMBYRETÁ TV, pero la selección de su reproductor no produjo vídeo (0 s, 0×0, readyState 0); no se comprobó correspondencia de señal directa. Referencia de identidad, no candidato aprobado ni permiso M3U; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-118",
+      "url": "https://play.google.com/store/apps/details?hl=es_PY&id=com.hugorol.yvypyta",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Yvy Pyta 94.1 FM - Hohenau identifica explícitamente Canal 11 TV del mismo grupo de Hohenau, Itapúa, y ofrece contacto del medio. La app declara Shoutcast v2 (radio); no demuestra vídeo lineal ni HLS. No sustituir TV por audio; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-063",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.paranamedios.magiadigitalpy",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Paraná Medios, identificada como aplicación de radio y televisión online. La grilla del proveedor Tele Paraguay incluye PARANA MEDIOS y enlaza redes del medio desde RTV; mantener PY-063 distinto de PY-064 Paraná TV y de RTV hasta probar cada identidad. No se verificó emisión, enlace directo ni permiso; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-066",
+      "url": "https://play.google.com/store/apps/details?id=com.plra.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de PLRA TV, publicada por Tele Paraguay (actualización 16/09/2026), declara TV online y enlaza el sitio institucional plra.org.py. Identidad corroborada; no se verificó vídeo lineal y la ficha no concede permiso de republicación. checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-019",
+      "url": "https://www.ultimahora.com/presentacion-oficial-del-nuevo-canal-noticias-py-n1079256",
+      "type": "reference",
+      "note": "23/12/2026 PY: noticia de presentación de abril de 2017 denomina explícitamente Noticias Py – NPY a la misma emisora. Posible identidad duplicada de PY-058 (NPY, 060, publicado); conservar PY-019 (2203) y ambas numeraciones, sin copiar señal ni fusionar. Revisión manual de identidad histórica antes de cualquier decisión. No es enlace multimedia."
     }
   ],
   "reference_catalogs": [
