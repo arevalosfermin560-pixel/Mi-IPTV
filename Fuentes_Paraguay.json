@@ -1192,6 +1192,12 @@
       "url": "https://www.ultimahora.com/presentacion-oficial-del-nuevo-canal-noticias-py-n1079256",
       "type": "reference",
       "note": "23/12/2026 PY: noticia de presentación de abril de 2017 denomina explícitamente Noticias Py – NPY a la misma emisora. Posible identidad duplicada de PY-058 (NPY, 060, publicado); conservar PY-019 (2203) y ambas numeraciones, sin copiar señal ni fusionar. Revisión manual de identidad histórica antes de cualquier decisión. No es enlace multimedia."
+    },
+    {
+      "id": "PY-042",
+      "url": "https://envivo.koaradio.net/",
+      "type": "reference",
+      "note": "23/12/2026 08:13 PY: página oficial Energía KOA 2.0, KOA Radio & TV, dirigida a comunidad paraguaya en Buenos Aires. Su reproductor público incrustado en tv.koaradio.net reprodujo imagen en movimiento (logotipo de KOA y cintillo KOA DIARIO visibles, 640×360, readyState 4, tiempo 19,17→25,13 segundos); indica calidades 144p a 720p, no todas probadas. Video usa blob, audio silenciado no probado; no consta HLS directo reutilizable ni permiso M3U. No confundir enlace directo de radio con TV. Señal histórica 2347 distinta/no vinculada, checker 0 OK/210 fallos, DNS no resuelto, Samsung failed 01/12/2026. Para nueva fuente: checker 0/2, Samsung no probado. Preservar PY-042/043: medio para comunidad PY de base argentina, aclarar mercado e identidad antes de cualquier integración; no publicar ni modificar nacionalidad automáticamente."
     }
   ],
   "reference_catalogs": [
