@@ -1456,6 +1456,54 @@
       "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=2",
       "type": "reference",
       "note": "23/12/2026 PY: TVChannel.world identifica Canal 2 Teve con Entretenimientos Piribebuy S.A. (https://tvchannel.world/channel/canal-2-teve-py/); registro oficial CONATEL octubre 2026 corrobora operador licenciado en Piribebuy, res. 1563/2017, vencimiento 11/12/2027. La relación canal-operador sigue siendo candidata de metadatos; no se documenta emisión web ni permiso. Solicitar confirmación/URL autorizada; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-045",
+      "url": "https://play.google.com/store/apps/details?id=com.losangelesmagiadigital.app",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Los Angeles TV Radio, publicada por Tele Paraguay, declara medio audiovisual de Asunción con programas en vivo y música. Aplicación no instalada ni probada. Corrobora identidad y relación con proveedor Tele Paraguay; no equivale a permiso de redistribución ni URL directa."
+    },
+    {
+      "id": "PY-045",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: portal de Tele Paraguay (proveedor identificado también en ficha Play Store de Los Angeles TV Radio). Selección de Los Angeles TV, Paraguay, en reproductor público: imagen musical visible, video 480x360, readyState 4, no pausado, avance 35,232 a 39,724 s; audio silenciado, no verificado auditivamente. Checker #1083: alternativa histórica 2350 con 30 OK multimedia consecutivos, 480x360; Samsung históricamente falló. No se confirma si corresponde al mismo endpoint; no se extrajo URL ni se verificó autorización para M3U. Solicitar enlace estable y permiso al proveedor/medio antes de nueva prueba; continúa SIN SEÑAL."
+    },
+    {
+      "id": "PY-150",
+      "url": "https://play.google.com/store/apps/details?id=com.pdsradiotv",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha PDS Radio y TV declara su web y portales alternativos de audio turadio.com.py y paraguayonline.net; confirma nombre/mercado. Aplicación no instalada, TV lineal no probada. Precaución: la página en vivo del dominio declarado (pdsdigital.com.py) mostró numerosos enlaces ajenos de spam/apuestas en la consulta textual; posible alteración, no confirmada. No extraer ni incorporar dicha página o señal hasta confirmación de seguridad y titularidad por el medio. Checker/Samsung sin prueba."
+    },
+    {
+      "id": "PY-139",
+      "url": "https://play.google.com/store/apps/details?hl=es_PY&id=com.luquepuroite",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Luque Puroite Radio TV publicada por CamaronHosting identifica radio y TV de Luque, Paraguay. La web previamente registrada mostraba una página de alojamiento. App no instalada, señal no verificada. Solicitar al medio URL estable y permiso; checker/Samsung pendientes."
+    },
+    {
+      "id": "PY-139",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/05/RNST-Radiodifusion-Sonora-de-Pequena-y-Mediana-Cobertura-05.2026.pdf#page=4",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro regulatorio CONATEL mayo 2026 identifica Asociación Luque Puroité, FM 87.9, ZPC764, res. 2233/2022. Confirma titularidad radiofónica/localidad, no licencia ni transmisión de TV ni autorización M3U. Vía para confirmar identidad y titular; sin checker/Samsung."
+    },
+    {
+      "id": "PY-135",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/05/RNST-Radiodifusion-Sonora-de-Pequena-y-Mediana-Cobertura-05.2026.pdf#page=4",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro regulatorio CONATEL mayo 2026 identifica Frutillar FM, ZPD936, 101.7 FM, Areguá, Comisión de Productores de Frutilla Cocué Guazú, res. 26/2021. Evidencia de la radio y su titular, no de un simulcast de TV ni permiso de M3U. Solicitar confirmación audiovisual al medio; sin checker/Samsung."
+    },
+    {
+      "id": "PY-097",
+      "url": "https://www.diputados.gov.py/application/files/7717/3098/5041/7_dias_32_2024.pdf#page=3",
+      "type": "reference",
+      "note": "23/12/2026 PY: publicación institucional Cámara de Diputados describe TV Cámara y convenios de distribución con Tigo, Personal, Claro, Copaco y cableoperadores, así como transmisión de sesiones. Página TV institucional inaccesible durante consulta; canal YouTube ya registrado. Checker #1083: alternativas 2390/107 con 29/30 OK consecutivos, MPEG-2/MP2, 720x480; Samsung registró solo audio. Solicitar alternativa H.264/AAC estable y autorización al titular; no publicar ni afirmar compatibilidad."
+    },
+    {
+      "id": "PY-NUEVO-2081",
+      "url": "https://www.urbana.com.py/comercial",
+      "type": "reference",
+      "note": "23/12/2026 PY: condiciones comerciales oficiales identifican Hispanoamérica TV del Paraguay S.A. (Latele/Urbana FM). Evidencia de titularidad de radio/marca, no confirma canal lineal Urbana TV ni emisión audiovisual. Solicitar información al medio; sin URL multimedia, checker o Samsung."
     }
   ],
   "reference_catalogs": [
