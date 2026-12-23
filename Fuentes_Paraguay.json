@@ -1198,6 +1198,24 @@
       "url": "https://envivo.koaradio.net/",
       "type": "reference",
       "note": "23/12/2026 08:13 PY: página oficial Energía KOA 2.0, KOA Radio & TV, dirigida a comunidad paraguaya en Buenos Aires. Su reproductor público incrustado en tv.koaradio.net reprodujo imagen en movimiento (logotipo de KOA y cintillo KOA DIARIO visibles, 640×360, readyState 4, tiempo 19,17→25,13 segundos); indica calidades 144p a 720p, no todas probadas. Video usa blob, audio silenciado no probado; no consta HLS directo reutilizable ni permiso M3U. No confundir enlace directo de radio con TV. Señal histórica 2347 distinta/no vinculada, checker 0 OK/210 fallos, DNS no resuelto, Samsung failed 01/12/2026. Para nueva fuente: checker 0/2, Samsung no probado. Preservar PY-042/043: medio para comunidad PY de base argentina, aclarar mercado e identidad antes de cualquier integración; no publicar ni modificar nacionalidad automáticamente."
+    },
+    {
+      "id": "PY-016",
+      "url": "https://www.colonias.com.py/wp-content/uploads/2024/04/MEMORIA-ANUAL-2023-Provisorio.pdf#page=12",
+      "type": "reference",
+      "note": "23/12/2026 09:13 PY: Memoria 2023 de Cooperativa Colonias Unidas, sección 6.2, documenta un Canal 8 CVS Cable Visión Satelital. Coincide con el identificador textual canal8cvs del enlace histórico 2328, NO confirma equivalencia con C&C Producciones ni titularidad/permiso del stream; requiere comprobar logotipo, medio y autorización. Checker histórico: dos pruebas consecutivas OK, 08:10:03 y 09:04:37 PY (720p H.264/AAC, muestra 15 s, 375 cuadros, sin negro/congelación/silencio en última; salud 2/19). Samsung failed 01/12/2026, no publicado. No aprobar, renombrar, trasladar ni fusionar."
+    },
+    {
+      "id": "PY-016",
+      "url": "https://www.cird.org.py/wp-content/uploads/sites/10/2018/08/Plan_Local_Salud_Hohenau2012.pdf#page=27",
+      "type": "reference",
+      "note": "23/12/2026 PY: Plan Local de Salud Hohenau 2012, sección Medios de Comunicación y Transporte, documenta Canal 11 y Canal 8 CVS en Hohenau, Itapúa. El RNST de CONATEL octubre 2026 (https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1) identifica operador Cable Televisión Satelital S.R.L. en Obligado, cobertura Hohenau y zonas vecinas, licencia 2075/2019. Evidencia territorial para investigar coincidencia textual canal8cvs, no certifica que el enlace histórico sea de C&C ni permiso web; conservar identidades PY-016, PY-017 y PY-118 separadas. No es fuente multimedia."
+    },
+    {
+      "id": "PY-116",
+      "url": "https://cts.com.py/contacto/",
+      "type": "reference",
+      "note": "23/12/2026 PY: contacto institucional CTS, identifica explícitamente C.T.S. Canal 10 en Obligado, Itapúa. Página de la empresa comercializa TV por cable y fibra; no se halló señal libre directa del canal ni permiso M3U. Referencia de identidad y vía legítima de consulta, checker 0/2, Samsung no probado. No confundir canal 10 con Canal 8 CVS ni acceder a grilla de paga."
     }
   ],
   "reference_catalogs": [
