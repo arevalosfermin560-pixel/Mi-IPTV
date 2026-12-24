@@ -1,9 +1,9 @@
 # Fichas técnicas permanentes — Paraguay
 
-Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.
+Actualizado: 2026-12-24T03:37:15+00:00 (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.
 
 - Identidades totales preservadas: **207**; nacionales: **168**; con URL publicada: **51**; sin señal: **117**. Registros extranjeros sin señal (no cuentan como nacionales): **39**.
-- Samsung reciente: **0**; muestra técnica OK sin confirmación reciente: **22**; histórico/en gracia publicado: **29**.
+- Samsung reciente: **0**; muestra técnica OK sin confirmación reciente: **19**; histórico/en gracia publicado: **32**.
 - Canales sin una URL registrada: **80**. Los canales en espera siguen visibles con su mismo número.
 - El porcentaje de salud corresponde a las comprobaciones registradas desde esta mejora en los últimos 14 días; requiere tres muestras en dos fechas. No mide reproducción real en Samsung.
 - No se muestran URLs de candidatos ni credenciales; el catálogo interno conserva el enlace exacto.
@@ -11,13 +11,13 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 ## Diagnósticos de las señales no OK
 
 - Sin diagnóstico registrado: 55
-- HTTP 404: 40
+- HTTP 404: 36
+- servidor no accesible: 19
 - DNS no resolvió: 15
-- servidor no accesible: 14
-- ffprobe sin acceso o sin decodificación: 9
-- sin pista de video o audio: 6
+- ffprobe sin acceso o sin decodificación: 10
+- sin pista de video o audio: 8
 - HTTP 403: 4
-- muestra predominantemente negra, congelada o silenciosa; requiere revisión: 2
+- muestra predominantemente negra, congelada o silenciosa; requiere revisión: 3
 
 ## Canales (prioritarios primero, después por número permanente)
 
@@ -27,7 +27,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - raw.githubusercontent.com — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -36,9 +36,9 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 5 | cdn.jwplayer.com / 1cbd0c3b014f4b30 | failed | failed | no | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 6 | d2e809bgs49c6y.cloudfront.net / e76988494ce0765f | failed | failed | no | 2026-12-23T21:06:09+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 2317 | 45.184.109.10 / 1e393aff1857365c | failed | ok histórico; repetir | sí | 2026-12-24T02:32:53+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
+| 5 | cdn.jwplayer.com / 1cbd0c3b014f4b30 | failed | failed | no | 2026-12-24T03:33:50+00:00 | HTTP 404 | 0% (0/5) |
+| 6 | d2e809bgs49c6y.cloudfront.net / e76988494ce0765f | failed | failed | no | 2026-12-24T03:33:50+00:00 | DNS no resolvió | 0% (0/5) |
+| 2317 | 45.184.109.10 / 1e393aff1857365c | failed | ok histórico; repetir | sí | 2026-12-24T03:33:55+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
 | 27539 | www.youtube.com / 177e75641e3126dc | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 020 — Canal 8 C&amp;C Producciones
 - Identidad permanente: PY-016. Estado: **SIN SEÑAL**.
@@ -46,7 +46,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Buscar una nueva señal oficial y volver a comprobar; conservar identidad..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
@@ -59,7 +59,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Buscar una nueva señal oficial y volver a comprobar; conservar identidad..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - play.google.com — reference · Ficha de aplicación oficial de Visión TV Villarrica; no es una señal IPTV.
@@ -70,32 +70,32 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2329 | tigocloudgen.desdeparaguay.net / d922f34daae1fbfe | failed | failed | no | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 29042 | tigocloudgen.desdeparaguay.net / e275cbdcb3ffdc9b | failed | sin prueba | no | 2026-12-24T02:32:54+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/6) |
+| 2329 | tigocloudgen.desdeparaguay.net / d922f34daae1fbfe | failed | failed | no | 2026-12-24T03:33:50+00:00 | HTTP 404 | 0% (0/5) |
+| 29042 | tigocloudgen.desdeparaguay.net / e275cbdcb3ffdc9b | failed | sin prueba | no | 2026-12-24T03:33:55+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/7) |
 ### 023 — Canal Pro
 - Identidad permanente: PY-020. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.canalpro.com.py/ — reference · Registro público de metadatos iptv-org/database (CanalPro.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://www.canalpro.com.py/en-vivo — official · última consulta 2026-12-23T22:26:16+00:00; 0 HLS directos; Canal Pro: señal en vivo
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2331 | www.desde-paraguay.com / 1494500821ad9e5f | ok | ok histórico; repetir | sí | 2026-12-24T02:33:04+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 100% (36/36) |
+| 2331 | www.desde-paraguay.com / 1494500821ad9e5f | ok | ok histórico; repetir | sí | 2026-12-24T03:34:04+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 100% (37/37) |
 ### 044 — Latele
 - Identidad permanente: PY-043. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 3; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://latele.com.py/ — reference · Registro público de metadatos iptv-org/database (Latele.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
@@ -105,7 +105,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2348 | copacotf.desdeparaguay.net / d023e9d329e3d148 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2348 | copacotf.desdeparaguay.net / d023e9d329e3d148 | failed | ok histórico; repetir | sí | 2026-12-24T03:33:52+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/5) |
 | 4172 | copacotf.desdeparaguay.net / af9a93d34a55e50f | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 | 4231 | 190.128.214.97 / 4c4e242e9fab62e4 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 060 — NPY
@@ -114,7 +114,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://npy.com.py/en-vivo/ — official · última consulta 2026-12-23T22:26:14+00:00; 0 HLS directos; reproductor externo: www.desdepylabs.com; NPY: señal anunciada por NPY oficial
@@ -123,24 +123,24 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 61 | rds3tf.desdeparaguay.net / f1653f0ffa7bc887 | failed | ok histórico; repetir | sí | 2026-12-24T02:32:54+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/17) |
-| 2359 | copacogen.desdeparaguay.net / 26d19f0bba5c3237 | failed | failed | no | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 61 | rds3tf.desdeparaguay.net / f1653f0ffa7bc887 | failed | ok histórico; repetir | sí | 2026-12-24T03:33:55+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/18) |
+| 2359 | copacogen.desdeparaguay.net / 26d19f0bba5c3237 | failed | failed | no | 2026-12-24T03:33:52+00:00 | HTTP 404 | 0% (0/5) |
 ### 067 — Paraguay TV
-- Identidad permanente: PY-062. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-062. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.paraguaytv.gov.py/ — official · última consulta 2026-12-23T22:26:16+00:00; 0 HLS directos; Emisora estatal: permite únicamente su dominio oficial y el host de streaming ya registrado.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2365 | stream.paraguaytv.gov.py / 7c7a245a8ac6d9e0 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:22+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (33/36) |
+| 2365 | stream.paraguaytv.gov.py / 7c7a245a8ac6d9e0 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:04+00:00 | servidor no accesible | 89% (33/37) |
 ### 068 — Paravisión
 - Identidad permanente: PY-065. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 1.
@@ -148,22 +148,22 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://www.paravision.com.py/ — reference · Registro público de metadatos iptv-org/database (Paravision.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.paravision.com.py/ — official · última consulta 2026-12-23T22:26:11+00:00; 0 HLS directos; Sitio oficial con reproductor; solo enlace HLS abierto expresamente publicado.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 69 | 45.184.109.10 / f8e3ca1f96560aac | failed | ok histórico; repetir | sí | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 2366 | 45.170.130.224 / 16e551d3fef99d53 | ok | audio_only | no | 2026-12-24T02:33:22+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (36/36) |
+| 69 | 45.184.109.10 / f8e3ca1f96560aac | failed | ok histórico; repetir | sí | 2026-12-24T03:33:52+00:00 | HTTP 404 | 0% (0/5) |
+| 2366 | 45.170.130.224 / 16e551d3fef99d53 | ok | audio_only | no | 2026-12-24T03:34:16+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (37/37) |
 ### 087 — SNT
 - Identidad permanente: PY-088. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 6; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.snt.com.py/ — reference · Registro público de metadatos iptv-org/database (SNT.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -171,11 +171,11 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 88 | alba-py-snt-snt.stream.mediatiquestream.com / 4237aa65903bac2d | failed | failed | no | 2026-12-23T21:06:09+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 88 | alba-py-snt-snt.stream.mediatiquestream.com / 4237aa65903bac2d | failed | failed | no | 2026-12-24T03:33:52+00:00 | DNS no resolvió | 0% (0/5) |
 | 89 | alba-py-snt-snt.stream.mediatiquestream.com / c8c2b87791c0b46d | failed | failed | no | 2026-12-23T22:26:24+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 90 | d3epa8orr2qy3m.cloudfront.net / f052b0786501e5a7 | failed | failed | no | 2026-12-23T21:06:09+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 91 | deh05ueq91v6s.cloudfront.net / 4972d75bfb01ca30 | failed | failed | no | 2026-12-23T21:06:09+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 2382 | 45.184.109.10 / 40ad6750fee554ac | failed | ok histórico; repetir | sí | 2026-12-24T02:33:23+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
+| 90 | d3epa8orr2qy3m.cloudfront.net / f052b0786501e5a7 | failed | failed | no | 2026-12-24T03:33:52+00:00 | DNS no resolvió | 0% (0/5) |
+| 91 | deh05ueq91v6s.cloudfront.net / 4972d75bfb01ca30 | failed | failed | no | 2026-12-24T03:33:52+00:00 | DNS no resolvió | 0% (0/5) |
+| 2382 | 45.184.109.10 / 40ad6750fee554ac | failed | ok histórico; repetir | sí | 2026-12-24T03:34:16+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
 | 4235 | tv.mitvparaguay.com / 42672fa9eea91f7f | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 097 — Telefuturo
 - Identidad permanente: PY-092. Estado: **SIN SEÑAL**.
@@ -183,7 +183,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Verificar procedencia oficial de los candidatos; después comprobar multimedia..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - play.google.com — reference · Aplicación oficial de Grupo Vierci con transmisión en vivo declarada. Referencia de soporte; no extraer sesiones ni asumir M3U.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -193,9 +193,9 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 98 | copacotf.desdeparaguay.net / def2d6c63029e3f9 | failed | failed | no | 2026-12-23T21:06:09+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 98 | copacotf.desdeparaguay.net / def2d6c63029e3f9 | failed | failed | no | 2026-12-24T03:33:55+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/5) |
 | 99 | copacotf.desdeparaguay.net / 49e4f8d32db8ca19 | failed | failed | no | 2026-12-24T00:20:17+00:00 | HTTP 404 | 0% (0/34) |
-| 2386 | copacogen.desdeparaguay.net / 8b7033d56159e523 | failed | failed | no | 2026-12-24T02:32:54+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/36) |
+| 2386 | copacogen.desdeparaguay.net / 8b7033d56159e523 | failed | failed | no | 2026-12-24T03:33:55+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/37) |
 | 4173 | copacogen.desdeparaguay.net / 534cdda8b745191c | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 | 25632 | 158.172.217.18 / 57440eafa93df762 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 100 — Trece
@@ -205,10 +205,10 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://www.trece.com.py/ — reference · Registro público de metadatos iptv-org/database (Trece.py, nombre exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - teleonline.github.io — catalog_reference
 - https://trece.com.py/vivo — official · última consulta 2026-12-23T22:26:13+00:00; error HTTPError; Dirección anunciada por el propio canal, variante sin www.
@@ -216,10 +216,10 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 101 | rds3gen.desdeparaguay.net / 1022657839425dda | failed | sin prueba | no | 2026-12-24T02:32:54+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/36) |
-| 102 | streaming.trece.com.py / dc6ea802be6780e7 | failed | failed | no | 2026-12-24T02:32:54+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
-| 103 | tv.mitvparaguay.com / 04ae75f97ee21f7e | failed | ok histórico; repetir | sí | 2026-12-24T02:32:57+00:00 | sin pista de video o audio | 0% (0/36) |
-| 2387 | 45.184.109.10 / 0cfef841e039096c | failed | ok histórico; repetir | sí | 2026-12-24T02:33:34+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
+| 101 | rds3gen.desdeparaguay.net / 1022657839425dda | failed | sin prueba | no | 2026-12-24T03:33:55+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/37) |
+| 102 | streaming.trece.com.py / dc6ea802be6780e7 | failed | failed | no | 2026-12-24T03:33:55+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
+| 103 | tv.mitvparaguay.com / 04ae75f97ee21f7e | failed | ok histórico; repetir | sí | 2026-12-24T03:33:57+00:00 | sin pista de video o audio | 0% (0/37) |
+| 2387 | 45.184.109.10 / 0cfef841e039096c | failed | ok histórico; repetir | sí | 2026-12-24T03:34:17+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
 ### 111 — Unicanal
 - Identidad permanente: PY-101. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 6; visibles con URL real: 1.
@@ -227,7 +227,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://www.unicanal.com.py/ — reference · Registro público de metadatos iptv-org/database (Unicanal.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - raw.githubusercontent.com — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -237,11 +237,11 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 112 | 45.55.127.106 / 64318e5347bdc9ad | failed | failed | no | 2026-12-24T02:32:58+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
-| 113 | strm.unicanal.com.py / 9437dbf03e3b5368 | failed | failed | no | 2026-12-23T21:06:09+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 112 | 45.55.127.106 / 64318e5347bdc9ad | failed | failed | no | 2026-12-24T03:33:57+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
+| 113 | strm.unicanal.com.py / 9437dbf03e3b5368 | failed | failed | no | 2026-12-24T03:33:55+00:00 | DNS no resolvió | 0% (0/5) |
 | 114 | strm.unicanal.com.py / 741725a5938c2332 | failed | failed | no | 2026-12-23T22:26:24+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 115 | rds3gen.desdeparaguay.net / 0e37b01b714c1bd3 | failed | failed | no | 2026-12-24T02:32:58+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/36) |
-| 2394 | 45.184.109.10 / 59475aeb6e18e3f9 | failed | ok histórico; repetir | sí | 2026-12-24T02:32:58+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
+| 115 | rds3gen.desdeparaguay.net / 0e37b01b714c1bd3 | failed | failed | no | 2026-12-24T03:33:57+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/37) |
+| 2394 | 45.184.109.10 / 59475aeb6e18e3f9 | failed | ok histórico; repetir | sí | 2026-12-24T03:33:57+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
 | 27538 | www.youtube.com / 567444d29d895133 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 120 — Visión Villarrica
 - Identidad permanente: PY-107. Estado: **SIN SEÑAL**.
@@ -255,7 +255,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2399 | inliveserver.com / 53a7d1de1bbf3eea | failed | failed | no | 2026-12-24T02:32:57+00:00 | servidor no accesible | 0% (0/27) |
+| 2399 | inliveserver.com / 53a7d1de1bbf3eea | failed | failed | no | 2026-12-24T03:33:57+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/28) |
 ### 2217 — GEN
 - Identidad permanente: PY-037. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 2; visibles con URL real: 0.
@@ -263,10 +263,10 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://gentv.desdepylabs.com/External/gentv — official · última consulta 2026-12-23T22:25:16+00:00; error HTTPError; Reproductor de GEN enlazado desde gen.com.py; no accesible durante la revisión. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.gen.com.py/ — official · última consulta 2026-12-23T22:25:16+00:00; 0 HLS directos; reproductor externo: gentv.desdepylabs.com; Página de GEN enlaza su reproductor específico. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 - https://www.gen.com.py/senales/ — reference · GEN: información oficial de distribución
@@ -275,7 +275,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 4175 | rds3gen.desdeparaguay.net / 39e947c3e25c16b8 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
-| 4237 | tv.mitvparaguay.com / be1c669e127269ea | failed | sin prueba | no | 2026-12-24T02:33:22+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/36) |
+| 4237 | tv.mitvparaguay.com / be1c669e127269ea | failed | sin prueba | no | 2026-12-24T03:34:05+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/37) |
 ### 2245 — Red Guaraní
 - Identidad permanente: PY-NUEVO-2068. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 0; visibles con URL real: 0.
@@ -292,14 +292,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://4dmasnoticias.com.py/ — official · última consulta 2026-12-23T22:25:18+00:00; 0 HLS directos; Sitio del canal con señal en vivo identificada. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - www.desdepylabs.com — official · última consulta 2026-12-23T22:25:18+00:00; 0 HLS directos; Reproductor de 4D Más Noticias enlazado expresamente en su sitio oficial. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2314 | rds3.desdeparaguay.net / 4262b57320c55bca | failed | failed | no | 2026-12-23T21:06:41+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2314 | rds3.desdeparaguay.net / 4262b57320c55bca | failed | failed | no | 2026-12-24T03:34:16+00:00 | HTTP 404 | 0% (0/5) |
 ### 002 — 5 Días TV
 - Identidad permanente: PY-002. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -308,59 +308,59 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 **Fuentes y referencias:**
 - https://5dias.com.py/ — reference · Registro público de metadatos iptv-org/database (5DiasTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://5dias.com.py/5d-tv — reference · Sección 5D TV de 5 Días; incluye videos, no demuestra un stream lineal. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2315 | 45.184.109.10 / 314d3675e6113e00 | failed | ok histórico; repetir | sí | 2026-12-24T02:34:03+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/17) |
+| 2315 | 45.184.109.10 / 314d3675e6113e00 | failed | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/18) |
 ### 003 — A24 Paraguay
-- Identidad permanente: PY-003. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-003. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
 - https://a24.com.py/en-vivo/ — official · última consulta 2026-12-23T22:26:19+00:00; 0 HLS directos; A24 Paraguay: reproductor público (Dailymotion puede no ofrecer M3U)
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://www.a24.com.py/ — reference · Registro público de metadatos iptv-org/database (A24Paraguay.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2316 | a24-live.argosworkspace.com / 547980b9c8e880e7 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:32+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 83% (30/36) |
+| 2316 | a24-live.argosworkspace.com / 547980b9c8e880e7 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:48+00:00 | servidor no accesible | 81% (30/37) |
 ### 007 — AGR FM TV
 - Identidad permanente: PY-005. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.agrfmtv.com.py/ — reference · Registro público de metadatos iptv-org/database (AGRFMTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2318 | tigocloud.desdeparaguay.net / 570cf086d5ddb274 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:03+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (32/33) |
+| 2318 | tigocloud.desdeparaguay.net / 570cf086d5ddb274 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:23+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (33/34) |
 ### 008 — Alcance FM PLAY TV
 - Identidad permanente: PY-006. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.alcance.com.py/ — reference · Registro público de metadatos iptv-org/database (AlcanceFMPLAYTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2319 | video.wilohosting.com / 645059c81ea546a7 | ok | failed | no | 2026-12-24T02:33:46+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 75% (27/36) |
+| 2319 | video.wilohosting.com / 645059c81ea546a7 | ok | failed | no | 2026-12-24T03:35:00+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.02 s | 76% (28/37) |
 ### 009 — Almaya TV
 - Identidad permanente: PY-110. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -372,7 +372,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2320 | video.hostingcaaguazu.com / 21ba1d07cc0bb8a5 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:09+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 73% (22/30) |
+| 2320 | video.hostingcaaguazu.com / 21ba1d07cc0bb8a5 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:26+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 74% (23/31) |
 ### 010 — Alt Media TV
 - Identidad permanente: PY-007. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -380,28 +380,28 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://alt.com.py/ — reference · Registro público de metadatos iptv-org/database (AltMediaTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2321 | video.hostingcaaguazu.com / 4d4014cdaa5dba75 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:59+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2321 | video.hostingcaaguazu.com / 4d4014cdaa5dba75 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:32+00:00 | HTTP 404 | 0% (0/5) |
 ### 011 — América Paraguay
-- Identidad permanente: PY-008. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-008. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
 - https://americatv.com.py/ — reference · Registro público de metadatos iptv-org/database (AmericaParaguay.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://americatv.com.py/ver-vivo/ — official · última consulta 2026-12-23T22:25:50+00:00; 0 HLS directos; Página Ver en vivo del canal América Paraguay. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2322 | america-live.argosworkspace.com / 8b60fb2266d3a276 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:46+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 78% (28/36) |
+| 2322 | america-live.argosworkspace.com / 8b60fb2266d3a276 | failed | ok histórico; repetir | sí | 2026-12-24T03:35:00+00:00 | servidor no accesible | 76% (28/37) |
 ### 012 — Bruno Masi TV
 - Identidad permanente: PY-010. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -409,14 +409,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://www.brunomasi.tv/ — reference · Registro público de metadatos iptv-org/database (BrunoMasiTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2323 | rds3.desdeparaguay.net / 766b111f95937f22 | failed | ok histórico; repetir | sí | 2026-12-23T21:07:04+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2323 | rds3.desdeparaguay.net / 766b111f95937f22 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:36+00:00 | HTTP 404 | 0% (0/5) |
 ### 013 — C9N
 - Identidad permanente: PY-011. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 4; visibles con URL real: 0.
@@ -428,9 +428,9 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 14 | d2b5h5wyivfnfl.cloudfront.net / ac2f099382fc9e9b | failed | failed | no | 2026-12-23T21:06:41+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 15 | d2qsan2ut81n2k.cloudfront.net / 16dea25ce0e0e2c0 | failed | failed | no | 2026-12-23T21:06:41+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
-| 2324 | alba-py-c9n-c9n.stream.mediatiquestream.com / a4b3820a711df1e6 | failed | failed | no | 2026-12-23T21:06:41+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 14 | d2b5h5wyivfnfl.cloudfront.net / ac2f099382fc9e9b | failed | failed | no | 2026-12-24T03:34:16+00:00 | DNS no resolvió | 0% (0/5) |
+| 15 | d2qsan2ut81n2k.cloudfront.net / 16dea25ce0e0e2c0 | failed | failed | no | 2026-12-24T03:34:16+00:00 | DNS no resolvió | 0% (0/5) |
+| 2324 | alba-py-c9n-c9n.stream.mediatiquestream.com / a4b3820a711df1e6 | failed | failed | no | 2026-12-24T03:34:16+00:00 | DNS no resolvió | 0% (0/5) |
 | 4171 | alba-py-c9n-c9n.stream.mediatiquestream.com / 426ae25e9d6717d0 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 016 — Cablemás TV
 - Identidad permanente: PY-012. Estado: **SIN SEÑAL**.
@@ -447,54 +447,54 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.concepcionaldia.com/ — reference · Registro público de metadatos iptv-org/database (CADTV.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2326 | videoserver.tmcreativos.com / 5b0eff8831e114b7 | suspect | ok histórico; repetir | sí | 2026-12-24T02:33:46+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; h264 / aac / 720p / 15.0 s | 75% (27/36) |
+| 2326 | videoserver.tmcreativos.com / 5b0eff8831e114b7 | suspect | ok histórico; repetir | sí | 2026-12-24T03:34:48+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; h264 / aac / 720p / 15.0 s | 73% (27/37) |
 ### 018 — Canal 5 TV Max
 - Identidad permanente: PY-015. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://tvmaxsa.com.py/ — reference · Registro público de metadatos iptv-org/database (Canal5TVMax.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://tvmaxsa.com.py/canal-5/ — official · última consulta 2026-12-23T22:26:19+00:00; 0 HLS directos; Sección En Vivo de Canal 5 TV Max, anunciada en la página oficial.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 19 | video.wilohosting.com / cb3c31e5b03e05f3 | failed | failed | no | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 2327 | tvmaxsa.com.py / af23236f95a0fa82 | failed | ok histórico; repetir | sí | 2026-12-24T02:33:46+00:00 | HTTP 404 | 97% (35/36) |
+| 19 | video.wilohosting.com / cb3c31e5b03e05f3 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
+| 2327 | tvmaxsa.com.py / af23236f95a0fa82 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:56+00:00 | HTTP 404 | 95% (35/37) |
 ### 022 — Canal Guapa
-- Identidad permanente: PY-018. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-018. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
 - https://canalguapa.tv/ — reference · Registro público de metadatos iptv-org/database (CanalGuapa.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2330 | guapa-live.argosworkspace.com / 9d75f9fa796e1ba7 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:56+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 83% (30/36) |
+| 2330 | guapa-live.argosworkspace.com / 9d75f9fa796e1ba7 | failed | ok histórico; repetir | sí | 2026-12-24T03:35:00+00:00 | servidor no accesible | 81% (30/37) |
 ### 024 — Cáritas TV
 - Identidad permanente: PY-021. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
 - Próximo paso: Buscar una nueva señal oficial y volver a comprobar; conservar identidad..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.caritas.com.py/ — reference · Registro público de metadatos iptv-org/database (CaritasTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -502,7 +502,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2332 | rds3.desdeparaguay.net / 93745ee67e824d75 | failed | failed | no | 2026-12-23T21:07:13+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2332 | rds3.desdeparaguay.net / 93745ee67e824d75 | failed | failed | no | 2026-12-24T03:34:48+00:00 | HTTP 404 | 0% (0/5) |
 ### 025 — Central TV
 - Identidad permanente: PY-023. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -511,7 +511,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2333 | workingsolutionparaguay.store / 1c2c94805d9a3624 | failed | failed | no | 2026-12-23T21:06:41+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 2333 | workingsolutionparaguay.store / 1c2c94805d9a3624 | failed | failed | no | 2026-12-24T03:34:16+00:00 | DNS no resolvió | 0% (0/5) |
 ### 026 — Choré TV
 - Identidad permanente: PY-024. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -520,14 +520,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2334 | nextplayparaguay.live / 1b81040aacaa4b8c | failed | failed | no | 2026-12-23T21:06:53+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 2334 | nextplayparaguay.live / 1b81040aacaa4b8c | failed | failed | no | 2026-12-24T03:34:21+00:00 | DNS no resolvió | 0% (0/5) |
 ### 027 — Cosmos TV
 - Identidad permanente: PY-026. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://mediosenparaguay.com/tv/cosmos — reference · Proveedor lista Cosmos de Asunción, identidad respecto al canal Cosmos Multimedios pendiente; reproductor informa error. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -535,21 +535,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2335 | video.hostingcaaguazu.com / a12291654ab5ab49 | ok | failed | no | 2026-12-24T02:35:02+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (36/36) |
+| 2335 | video.hostingcaaguazu.com / a12291654ab5ab49 | ok | failed | no | 2026-12-24T03:36:30+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (37/37) |
 ### 028 — Del Rey TV
 - Identidad permanente: PY-028. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://mediosenparaguay.com/tv/del-rey-tv — provider · última consulta 2026-12-23T22:25:59+00:00; 0 HLS directos; Proveedor Grupo Alfa Comunicaciones enlaza exactamente Del Rey TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2336 | video.hostingcaaguazu.com / 750cb214916325cf | ok | ok histórico; repetir | sí | 2026-12-24T02:35:12+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 97% (35/36) |
+| 2336 | video.hostingcaaguazu.com / 750cb214916325cf | ok | ok histórico; repetir | sí | 2026-12-24T03:36:43+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 97% (36/37) |
 ### 029 — Dismar Radio TV
 - Identidad permanente: PY-030. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -557,14 +557,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://radiodismar.tv/ — reference · Registro público de metadatos iptv-org/database (DismarRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2337 | rds3.desdeparaguay.net / ba055a78482d9652 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:41+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2337 | rds3.desdeparaguay.net / ba055a78482d9652 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:17+00:00 | HTTP 404 | 0% (0/5) |
 ### 030 — E40
 - Identidad permanente: PY-031. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -572,7 +572,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://estacion40.com.py/ — reference · Registro público de metadatos iptv-org/database (E40.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -581,7 +581,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2338 | copacotf.desdeparaguay.net / f880ff2ba0c17789 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:41+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2338 | copacotf.desdeparaguay.net / f880ff2ba0c17789 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:21+00:00 | servidor no accesible | 0% (0/5) |
 ### 031 — Educanal
 - Identidad permanente: PY-032. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 3; visibles con URL real: 0.
@@ -589,14 +589,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://educanalparaguay.com.py/ — official · última consulta 2026-12-23T22:25:26+00:00; 0 HLS directos; reproductor externo: playerv.streaming.com.py; Fuente oficial ya registrada en catálogo nacional anterior.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 32 | 59ce1298bfb98.streamlock.net / ded06db632ea367a | failed | failed | no | 2026-12-23T23:44:37+00:00 | servidor no accesible | 0% (0/6) |
-| 33 | cloudtv.streaming.com.py / dde72cc39b7ac885 | failed | failed | no | 2026-12-23T21:06:42+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 2339 | 190.128.214.97 / ce0aac5e80d50edd | failed | failed | no | 2026-12-24T02:33:22+00:00 | HTTP 403 | 0% (0/36) |
+| 33 | cloudtv.streaming.com.py / dde72cc39b7ac885 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
+| 2339 | 190.128.214.97 / ce0aac5e80d50edd | failed | failed | no | 2026-12-24T03:34:31+00:00 | HTTP 403 | 0% (0/37) |
 ### 034 — Estación Cristal TV
 - Identidad permanente: PY-033. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -614,17 +614,17 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 **Fuentes y referencias:**
 - http://www.farra.com.py/ — reference · Registro público de metadatos iptv-org/database (FarraPlay.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://farra.com.py/ — reference · Dominio del medio identificado en Nexonic; confirmar que la emisión corresponde a Farra Play y no solo radio.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 36 | 159.203.148.226 / e79a1e94a20cb0b2 | failed | failed | no | 2026-12-24T02:33:34+00:00 | HTTP 404 | 61% (22/36) |
-| 37 | stream.farra.com.py / 587712ff52b1b20e | failed | failed | no | 2026-12-24T02:33:23+00:00 | HTTP 404 | 61% (22/36) |
-| 2341 | 159.203.148.226 / 7c599f3095088b57 | failed | failed | no | 2026-12-24T02:33:23+00:00 | HTTP 404 | 61% (22/36) |
+| 36 | 159.203.148.226 / e79a1e94a20cb0b2 | failed | failed | no | 2026-12-24T03:34:48+00:00 | HTTP 404 | 59% (22/37) |
+| 37 | stream.farra.com.py / 587712ff52b1b20e | failed | failed | no | 2026-12-24T03:34:36+00:00 | HTTP 404 | 59% (22/37) |
+| 2341 | 159.203.148.226 / 7c599f3095088b57 | failed | failed | no | 2026-12-24T03:34:31+00:00 | HTTP 404 | 59% (22/37) |
 ### 038 — GCV Canal 10 Guajayví
 - Identidad permanente: PY-036. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -633,7 +633,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2342 | nextplayparaguay.live / e270f8c916c1c33f | failed | failed | no | 2026-12-23T21:06:53+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 2342 | nextplayparaguay.live / e270f8c916c1c33f | failed | failed | no | 2026-12-24T03:34:26+00:00 | DNS no resolvió | 0% (0/5) |
 ### 039 — GO TV
 - Identidad permanente: PY-038. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -641,13 +641,13 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://goradio.com.py/gotv/ — provider · última consulta 2026-12-23T22:25:21+00:00; 0 HLS directos; Sección GO TV oficial, comparte programación de radio; confirmar video y no solo audio. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2343 | rds3.desdeparaguay.net / 4e3ff73c1388640b | failed | failed | no | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2343 | rds3.desdeparaguay.net / 4e3ff73c1388640b | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
 ### 040 — HEi Now
 - Identidad permanente: PY-039. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -655,7 +655,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://gentv.desdepylabs.com/External/heinetwork/heitv — provider · última consulta 2026-12-23T22:26:00+00:00; 0 HLS directos; Reproductor HEi TV enlazado desde https://www.lanacion.com.py/heimusica/; confirmar identidad actual antes de aprobar. Revisión 22/12/2026; la página no certifica reproducción Samsung.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -672,7 +672,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2345 | nextplayparaguay.live / d42dd9c7e87f591b | failed | failed | no | 2026-12-23T21:06:59+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 2345 | nextplayparaguay.live / d42dd9c7e87f591b | failed | failed | no | 2026-12-24T03:34:32+00:00 | DNS no resolvió | 0% (0/5) |
 ### 042 — Invasiva TV
 - Identidad permanente: PY-041. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -680,13 +680,13 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://invasivamedia.com — reference · Registro público de metadatos iptv-org/database (InvasivaTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2346 | tv-omega-nine.vercel.app / 3e12c61794ba675f | ok | ok histórico; repetir | sí | 2026-12-24T02:33:33+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 73% (8/11) |
+| 2346 | tv-omega-nine.vercel.app / 3e12c61794ba675f | ok | ok histórico; repetir | sí | 2026-12-24T03:34:48+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 75% (9/12) |
 ### 043 — KOA TV
 - Identidad permanente: PY-042. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -695,7 +695,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2347 | panel.dattalive.com / ca12ad869d646b4c | failed | failed | no | 2026-12-23T21:06:53+00:00 | DNS no resolvió | Sin datos suficientes (4 pruebas; 1 días) |
+| 2347 | panel.dattalive.com / ca12ad869d646b4c | failed | failed | no | 2026-12-24T03:34:21+00:00 | DNS no resolvió | 0% (0/5) |
 ### 045 — LIM TV
 - Identidad permanente: PY-044. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -706,23 +706,23 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2349 | tv.invasivamedia.com / 4097d3be176bdc40 | failed | failed | no | 2026-12-23T21:06:52+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2349 | tv.invasivamedia.com / 4097d3be176bdc40 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
 ### 046 — Los Ángeles TV Radio
 - Identidad permanente: PY-045. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://losangelestvradio.com/ — reference · Registro público de metadatos iptv-org/database (LosAngelesTVRadio.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2350 | stmv6.voxtvhd.com.br / c0a0b9b5daaa3c33 | ok | failed | no | 2026-12-24T02:33:56+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (36/36) |
+| 2350 | stmv6.voxtvhd.com.br / c0a0b9b5daaa3c33 | ok | failed | no | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 262p / 15.0 s | 100% (37/37) |
 ### 047 — Más TV Encarnación
 - Identidad permanente: PY-047. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -738,16 +738,16 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://megacadena.com.py/tv/ — reference · Registro público de metadatos iptv-org/database (MegaTV.py, nombre exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2352 | www.desde-paraguay.com / ccef48841413abf9 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:56+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (36/36) |
+| 2352 | www.desde-paraguay.com / ccef48841413abf9 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (37/37) |
 ### 049 — MiTV
 - Identidad permanente: PY-050. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 3; visibles con URL real: 0.
@@ -755,21 +755,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://cadenadelsuritapua.com.py/mitv-hd/ — reference · Registro público de metadatos iptv-org/database (MiTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 50 | rds3.desdeparaguay.net / 621d2231bd3a2c82 | failed | failed | no | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 51 | tigocloud.desdeparaguay.net / fddea0c3091a0395 | failed | failed | no | 2026-12-24T02:34:17+00:00 | servidor no accesible | 0% (0/33) |
-| 2353 | 190.128.214.97 / f9f947b9edabc3ec | failed | failed | no | 2026-12-24T02:33:31+00:00 | HTTP 403 | 0% (0/36) |
+| 50 | rds3.desdeparaguay.net / 621d2231bd3a2c82 | failed | failed | no | 2026-12-24T03:34:26+00:00 | HTTP 404 | 0% (0/5) |
+| 51 | tigocloud.desdeparaguay.net / fddea0c3091a0395 | failed | failed | no | 2026-12-24T03:35:34+00:00 | servidor no accesible | 0% (0/34) |
+| 2353 | 190.128.214.97 / f9f947b9edabc3ec | failed | failed | no | 2026-12-24T03:34:36+00:00 | HTTP 403 | 0% (0/37) |
 ### 052 — Monumental TV
 - Identidad permanente: PY-051. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 3; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -779,7 +779,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 53 | rds3gen.desdeparaguay.net / 7ff35dad16fd733a | failed | ok histórico; repetir | sí | 2026-12-24T00:20:40+00:00 | HTTP 404 | 0% (0/29) |
-| 2354 | copacogen.desdeparaguay.net / 2b019718af55bee8 | failed | failed | no | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2354 | copacogen.desdeparaguay.net / 2b019718af55bee8 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
 | 4232 | 190.128.214.97 / 67bfc70425b00e32 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 054 — Ñande Portetepe TV
 - Identidad permanente: PY-052. Estado: **SIN SEÑAL**.
@@ -787,20 +787,20 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Buscar una nueva señal oficial y volver a comprobar; conservar identidad..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://mediosenparaguay.com/tv/nande-portetepe-tv — provider · última consulta 2026-12-23T22:25:21+00:00; 0 HLS directos; Página del proveedor identifica canal de J. Augusto Saldívar; reproductor informa error; revisar futuras recuperaciones. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2355 | video.hostingcaaguazu.com / 90771e314317512d | failed | failed | no | 2026-12-23T21:07:04+00:00 | HTTP 404 | 0% (0/5) |
+| 2355 | video.hostingcaaguazu.com / 90771e314317512d | failed | failed | no | 2026-12-24T03:34:37+00:00 | HTTP 404 | 0% (0/6) |
 ### 055 — Ñandejara Ne&#x27;e TV
 - Identidad permanente: PY-053. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nandejaranee.org/ — official · última consulta 2026-12-23T22:25:52+00:00; 0 HLS directos; reproductor externo: www.desdepylabs.com; Fundación Ñandejara Ñe&#x27;e; identifica su reproductor TV. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -808,30 +808,30 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2356 | copacogen.desdeparaguay.net / 2f0c12d9c683da07 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:59+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2356 | copacogen.desdeparaguay.net / 2f0c12d9c683da07 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:32+00:00 | HTTP 404 | 0% (0/5) |
 ### 056 — Ñandutí TV
 - Identidad permanente: PY-054. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 2.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nanduti.com.py/nanduti-tv/ — official · última consulta 2026-12-23T22:26:20+00:00; error HTTPError; Página del medio identificada en el catálogo de evidencia Nexonic; no se autoriza CDN ajeno sin evidencia adicional.
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 57 | nanduti.b-cdn.net / 855c7db19b2ea6ad | failed | ok histórico; repetir | sí | 2026-12-24T02:33:23+00:00 | HTTP 403 | 0% (0/36) |
-| 2357 | nanduti.b-cdn.net / dab758bc04170da8 | failed | ok histórico; repetir | sí | 2026-12-24T02:33:34+00:00 | HTTP 403 | 0% (0/36) |
+| 57 | nanduti.b-cdn.net / 855c7db19b2ea6ad | failed | ok histórico; repetir | sí | 2026-12-24T03:34:36+00:00 | HTTP 403 | 0% (0/37) |
+| 2357 | nanduti.b-cdn.net / dab758bc04170da8 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:48+00:00 | HTTP 403 | 0% (0/37) |
 ### 058 — Next HD
 - Identidad permanente: PY-056. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 2.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://nexthdpy.blogspot.com/ — reference · Anuncio del canal NEXT HD en TV Abierta Paraguay; no demuestra HLS público. Revisión 22/12/2026; la página no certifica reproducción Samsung.
@@ -839,21 +839,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 59 | live.enhdtv.com / d4d99894d328f8bb | ok | ok histórico; repetir | sí | 2026-12-24T02:33:56+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (33/36) |
-| 2358 | edge.enhdtv.com / 3f231a1d0836cdec | ok | ok histórico; repetir | sí | 2026-12-24T02:33:56+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (33/36) |
+| 59 | live.enhdtv.com / d4d99894d328f8bb | ok | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (34/37) |
+| 2358 | edge.enhdtv.com / 3f231a1d0836cdec | ok | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (34/37) |
 ### 062 — Oasis TV
 - Identidad permanente: PY-059. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2360 | video.hostingcaaguazu.com / c17e34f3e416b8fc | failed | ok histórico; repetir | sí | 2026-12-24T02:33:56+00:00 | HTTP 404 | 56% (14/25) |
+| 2360 | video.hostingcaaguazu.com / c17e34f3e416b8fc | failed | ok histórico; repetir | sí | 2026-12-24T03:35:00+00:00 | HTTP 404 | 54% (14/26) |
 ### 063 — Obedira TV
 - Identidad permanente: PY-148. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -872,21 +872,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.occidentaltv.com.py/ — official · última consulta 2026-12-23T22:25:53+00:00; 1 HLS directos; Página oficial de Occidental TV. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2362 | video.wilohosting.com / d82f6cd3ecd20ea2 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:21+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 97% (35/36) |
+| 2362 | video.wilohosting.com / d82f6cd3ecd20ea2 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:26+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 97% (36/37) |
 ### 065 — Oviedo TV
 - Identidad permanente: PY-061. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://tvonline.com.py/tv/oviedotv.html — provider · última consulta 2026-12-23T22:25:29+00:00; 0 HLS directos; Página registrada del directorio asociado a Wilohosting; candidato por identidad exacta, requiere revisión. No extraer reproductores externos.
@@ -894,7 +894,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2363 | video.wilohosting.com / fdbbc6db024780eb | ok | failed | no | 2026-12-24T02:34:32+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (35/36) |
+| 2363 | video.wilohosting.com / fdbbc6db024780eb | ok | failed | no | 2026-12-24T03:35:41+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (36/37) |
 ### 066 — Panambi Vera TV
 - Identidad permanente: PY-149. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -905,28 +905,28 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2364 | video.hostingcaaguazu.com / d3b5066265ab27e2 | failed | failed | no | 2026-12-23T21:06:54+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2364 | video.hostingcaaguazu.com / d3b5066265ab27e2 | failed | failed | no | 2026-12-24T03:34:27+00:00 | HTTP 404 | 0% (0/5) |
 ### 070 — Popu TV
 - Identidad permanente: PY-067. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 2; visibles con URL real: 0.
 - Próximo paso: Buscar una nueva señal oficial y volver a comprobar; conservar identidad..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://www.popular.com.py/2025/05/01/se-estreno-popu-tv-y-atende-como-arranco-con-no-pense-pasar-x-esto/ — reference · La publicación del grupo identifica Popu TV y sus emisiones sociales; no confundir con GEN. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 71 | copacogen.desdeparaguay.net / b4bcf85691943886 | failed | failed | no | 2026-12-23T21:06:41+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
-| 2367 | 190.108.83.69 / d1a95e6f31ad2640 | failed | failed | no | 2026-12-23T21:06:52+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 71 | copacogen.desdeparaguay.net / b4bcf85691943886 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
+| 2367 | 190.108.83.69 / d1a95e6f31ad2640 | failed | failed | no | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
 ### 072 — Productiva TV
 - Identidad permanente: PY-068. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://productiva.tv/ — reference · Registro público de metadatos iptv-org/database (ProductivaTV.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -934,7 +934,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2368 | copacoradios.desdeparaguay.net / 8e20d5b68a8a5efa | failed | ok histórico; repetir | sí | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2368 | copacoradios.desdeparaguay.net / 8e20d5b68a8a5efa | failed | ok histórico; repetir | sí | 2026-12-24T03:34:21+00:00 | HTTP 404 | 0% (0/5) |
 | 4233 | 190.128.214.97 / 5833785345d14a45 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 073 — Radio Colmenar 92.5 FM TV
 - Identidad permanente: PY-071. Estado: **Muestra técnica OK; Samsung pendiente**.
@@ -942,21 +942,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://radiocolmenar.com.py/tv-en-vivo/ — official · última consulta 2026-12-23T22:25:56+00:00; 1 HLS directos; Página oficial identifica señal de televisión por streaming; web reciente indica no disponible; no asumir imagen. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2369 | tvdatta.com / 9f5bfd19f7752856 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:05+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (36/36) |
+| 2369 | tvdatta.com / 9f5bfd19f7752856 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (37/37) |
 ### 074 — Radio Guairá TV
 - Identidad permanente: PY-073. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://radioguairafm.com/ — reference · Web actual de Radio Guairá FM 103.5 Villarrica; anuncia Estudio en Vivo, no hay HLS de TV confirmado. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 - https://radios.com.py/guairafm — reference · Directorio alternativo, no prueba de disponibilidad de video actual. Revisión 22/12/2026; la página no certifica reproducción Samsung.
@@ -966,20 +966,20 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2370 | tvdatta.com / 8da8ca8662accf6c | ok | ok histórico; repetir | sí | 2026-12-24T02:34:21+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (35/36) |
+| 2370 | tvdatta.com / 8da8ca8662accf6c | ok | ok histórico; repetir | sí | 2026-12-24T03:35:26+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (36/37) |
 ### 075 — Radio San Cristóbal TV
 - Identidad permanente: PY-075. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2371 | video.wilohosting.com / 866d99662725a154 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:41+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 100% (36/36) |
+| 2371 | video.wilohosting.com / 866d99662725a154 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:54+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 100% (37/37) |
 ### 076 — Radio TV El Arca del Pacto
 - Identidad permanente: PY-076. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -987,34 +987,34 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - https://arcadelpactofm.com/ — reference · Registro público de metadatos iptv-org/database (RadioTVElArcadelPacto.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2372 | video.wilohosting.com / 4b083c1d7c60cf1f | failed | ok histórico; repetir | sí | 2026-12-23T21:06:54+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2372 | video.wilohosting.com / 4b083c1d7c60cf1f | failed | ok histórico; repetir | sí | 2026-12-24T03:34:22+00:00 | HTTP 404 | 0% (0/5) |
 ### 077 — RB TV
 - Identidad permanente: PY-077. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://mediosenparaguay.com/tv/rb-tv — provider · última consulta 2026-12-23T22:26:08+00:00; 0 HLS directos; Proveedor Grupo Alfa Comunicaciones enlaza exactamente RB TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2373 | video.hostingcaaguazu.com / 09feebb8c33c97e5 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2373 | video.hostingcaaguazu.com / 09feebb8c33c97e5 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:22+00:00 | HTTP 404 | 0% (0/5) |
 ### 078 — RCC TV
 - Identidad permanente: PY-078. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -1023,7 +1023,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 79 | copacoradios.desdeparaguay.net / 00289a661e572f12 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 79 | copacoradios.desdeparaguay.net / 00289a661e572f12 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:26+00:00 | HTTP 404 | 0% (0/5) |
 | 2374 | 59ce1298bfb98.streamlock.net / d4af68f6ca352796 | failed | failed | no | 2026-12-24T01:36:20+00:00 | servidor no accesible | 0% (0/6) |
 ### 080 — RCN TV
 - Identidad permanente: PY-079. Estado: **SIN SEÑAL**.
@@ -1043,7 +1043,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.reddigitalsanpedro.com.py/ — provider · última consulta 2026-12-23T22:26:09+00:00; 1 HLS directos; Portada identifica Red Digital San Pedro TV en vivo; revisar que el HLS corresponda a ese canal. Revisión 22/12/2026; la página no certifica reproducción Samsung.
@@ -1057,21 +1057,21 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://redinteriortv.com/ — reference · Registro público de metadatos iptv-org/database (RedInteriorTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2377 | video.wilohosting.com / b07f914763d0f425 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:06+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 100% (36/36) |
+| 2377 | video.wilohosting.com / b07f914763d0f425 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:13+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 100% (37/37) |
 ### 083 — Regional TV Yaguarón
 - Identidad permanente: PY-082. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://mediosenparaguay.com/tv/regional-tv — provider · última consulta 2026-12-23T22:26:12+00:00; 0 HLS directos; Proveedor Grupo Alfa Comunicaciones de Yaguarón enlaza Regional TV; subpágina no accesible en revisión. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -1079,7 +1079,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2378 | video.hostingcaaguazu.com / 8e17edbf84d373a8 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:21+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 69% (25/36) |
+| 2378 | video.hostingcaaguazu.com / 8e17edbf84d373a8 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:38+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 70% (26/37) |
 | 4234 | 190.128.214.97 / e8a5d2c63610877e | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 084 — República TV
 - Identidad permanente: PY-083. Estado: **Señal histórica/en gracia publicada**.
@@ -1087,7 +1087,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
@@ -1096,7 +1096,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2379 | rds3.desdeparaguay.net / b75a61b609622105 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:59+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2379 | rds3.desdeparaguay.net / b75a61b609622105 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:32+00:00 | HTTP 404 | 0% (0/5) |
 ### 085 — RTV 12
 - Identidad permanente: PY-085. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -1105,7 +1105,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2380 | 59ce1298bfb98.streamlock.net / 8ccb6587af017742 | failed | failed | no | 2026-12-23T21:07:03+00:00 | servidor no accesible | 0% (0/5) |
+| 2380 | 59ce1298bfb98.streamlock.net / 8ccb6587af017742 | failed | failed | no | 2026-12-24T03:34:26+00:00 | servidor no accesible | 0% (0/6) |
 ### 086 — Senado TV
 - Identidad permanente: PY-086. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -1113,10 +1113,10 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 **Fuentes y referencias:**
 - http://www.senado.gov.py/index.php/menu-contenido/listado-de-categoria-contenido/198-sesion-en-vivo — reference · Registro público de metadatos iptv-org/database (SenadoTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u — catalog_reference
-- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.senado.gov.py/ — reference
 - https://www.senado.gov.py/index.php/enlaces-adicionales/sub-menu-categoria-contenido/sesion-en-vivo.html — reference · Sesiones en vivo del Senado, con YouTube; no extraer URLs temporales. Revisión 22/12/2026; la página no certifica reproducción Samsung.
@@ -1135,22 +1135,22 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 93 | 59ce1298bfb98.streamlock.net / 78c475819a132e2c | failed | failed | no | 2026-12-23T22:27:18+00:00 | servidor no accesible | Sin datos suficientes (5 pruebas; 1 días) |
-| 2383 | 59ce1298bfb98.streamlock.net / 8278eef4cbd2804f | failed | failed | no | 2026-12-23T21:07:08+00:00 | servidor no accesible | Sin datos suficientes (5 pruebas; 1 días) |
+| 93 | 59ce1298bfb98.streamlock.net / 78c475819a132e2c | failed | failed | no | 2026-12-24T03:34:36+00:00 | servidor no accesible | 0% (0/6) |
+| 2383 | 59ce1298bfb98.streamlock.net / 8278eef4cbd2804f | failed | failed | no | 2026-12-24T03:34:31+00:00 | servidor no accesible | 0% (0/6) |
 ### 094 — Suceso TV
-- Identidad permanente: PY-090. Estado: **Señal histórica/en gracia publicada**.
+- Identidad permanente: PY-090. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
-- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
+- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://radiosuceso.com/sucesotv/ — reference · Registro público de metadatos iptv-org/database (SucesoTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 95 | live.enhdtv.com / 861c66bf06fb5976 | suspect | ok histórico; repetir | sí | 2026-12-24T02:34:06+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; h264 / aac / 720p / 15.0 s | 86% (31/36) |
+| 95 | live.enhdtv.com / 861c66bf06fb5976 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:23+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 86% (32/37) |
 | 2384 | 59ce1298bfb98.streamlock.net / 3f0777b6d9138d60 | failed | failed | no | 2026-12-23T22:27:23+00:00 | servidor no accesible | 0% (0/6) |
 ### 096 — SUR TV Itapúa
 - Identidad permanente: PY-091. Estado: **SIN SEÑAL**.
@@ -1158,60 +1158,60 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.snt.com.py/noticia/sur-tv-celebra-50-anos-de-trayectoria/ — reference · El grupo SNT confirma continuidad de Sur TV de Encarnación; sin enlace de emisión directa en el artículo. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2385 | 45.170.130.224 / 36f3e800578105b9 | ok | audio_only | no | 2026-12-24T02:34:09+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (36/36) |
+| 2385 | 45.170.130.224 / 36f3e800578105b9 | ok | audio_only | no | 2026-12-24T03:35:26+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (37/37) |
 ### 104 — Tropicalia 93.9 FM
 - Identidad permanente: PY-095. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.tropicalia.com.py/ — reference · Registro público de metadatos iptv-org/database (Tropicalia939FM.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2388 | 45.184.109.10 / ca9e24a18d45a4d1 | failed | ok histórico; repetir | sí | 2026-12-24T02:33:54+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/28) |
+| 2388 | 45.184.109.10 / ca9e24a18d45a4d1 | failed | ok histórico; repetir | sí | 2026-12-24T03:35:00+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/29) |
 ### 105 — TV Aire
 - Identidad permanente: PY-096. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://video.hostingcaaguazu.com:2020/public/tvairepy — reference · Registro público de metadatos iptv-org/database (TVAire.py, identificador exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2389 | video.hostingcaaguazu.com / ca013f8df1ec8bb8 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:32+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (36/36) |
+| 2389 | video.hostingcaaguazu.com / ca013f8df1ec8bb8 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:54+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (37/37) |
 | 4236 | 190.128.214.97 / bc3005e4c5c49cc8 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 106 — TV Cámara
 - Identidad permanente: PY-097. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 3; visibles con URL real: 0.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Verificar procedencia oficial de los candidatos; después comprobar multimedia..
 
 **Fuentes y referencias:**
 - http://tv.diputados.gov.py/ — reference · Registro público de metadatos iptv-org/database (TVCamara.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 - https://diputados.gov.py/ — reference
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.youtube.com/@tvcamarahcd — reference · Canal de TV Cámara; no extraer HLS temporal ni confundir sesión puntual con canal lineal. Revisión 22/12/2026; la página no certifica reproducción Samsung.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 107 | 45.170.130.224 / 91e465bb8822eba1 | ok | audio_only | no | 2026-12-24T02:34:21+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (36/36) |
-| 2390 | 158.172.217.18 / 9d1bf7feabaeb27e | ok | audio_only | no | 2026-12-24T02:34:09+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (36/36) |
+| 107 | 45.170.130.224 / 91e465bb8822eba1 | suspect | audio_only | no | 2026-12-24T03:35:41+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; mpeg2video / mp2 / 480p / 15.0 s | 97% (36/37) |
+| 2390 | 158.172.217.18 / 9d1bf7feabaeb27e | suspect | audio_only | no | 2026-12-24T03:35:26+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; mpeg2video / mp2 / 480p / 15.0 s | 97% (36/37) |
 | 4174 | 45.184.109.10 / 78dba28713d6919d | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 108 — TV Canindeyú
 - Identidad permanente: PY-098. Estado: **Muestra técnica OK; Samsung pendiente**.
@@ -1219,13 +1219,13 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2391 | video.hostingcaaguazu.com / 4faec5cfa12dfcc6 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:42+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (35/36) |
+| 2391 | video.hostingcaaguazu.com / 4faec5cfa12dfcc6 | ok | ok histórico; repetir | sí | 2026-12-24T03:36:06+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (36/37) |
 ### 109 — TVS
 - Identidad permanente: PY-099. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -1234,7 +1234,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2392 | tigocloud.desdeparaguay.net / 2ba7295ac4011991 | failed | failed | no | 2026-12-24T02:34:28+00:00 | servidor no accesible | 0% (0/33) |
+| 2392 | tigocloud.desdeparaguay.net / 2ba7295ac4011991 | failed | failed | no | 2026-12-24T03:35:49+00:00 | servidor no accesible | 0% (0/34) |
 ### 110 — UGA TV
 - Identidad permanente: PY-100. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -1243,14 +1243,14 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2393 | tigocloud.desdeparaguay.net / b1ab362805f2e6f3 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:31+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.01 s | 97% (31/32) |
+| 2393 | tigocloud.desdeparaguay.net / b1ab362805f2e6f3 | ok | ok histórico; repetir | sí | 2026-12-24T03:34:48+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 97% (32/33) |
 ### 116 — Unión TV
 - Identidad permanente: PY-102. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://uniontv.com.py/ — official · última consulta 2026-12-23T22:25:57+00:00; 0 HLS directos; reproductor externo: www.desdepylabs.com; Sitio del canal Unión TV. Revisión 22/12/2026; la página no certifica reproducción Samsung.
@@ -1258,28 +1258,28 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2395 | tigocloud.desdeparaguay.net / e2683c19dbccace1 | failed | ok histórico; repetir | sí | 2026-12-24T02:33:34+00:00 | HTTP 404 | 24% (5/21) |
+| 2395 | tigocloud.desdeparaguay.net / e2683c19dbccace1 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:56+00:00 | servidor no accesible | 23% (5/22) |
 ### 117 — UniRadio TV
 - Identidad permanente: PY-103. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - https://www.uniradiopy.com/ — reference · Registro público de metadatos iptv-org/database (UniRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2396 | video.hostingcaaguazu.com / f7bb37f0a2122906 | ok | ok histórico; repetir | sí | 2026-12-24T02:34:52+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 86% (31/36) |
+| 2396 | video.hostingcaaguazu.com / f7bb37f0a2122906 | ok | ok histórico; repetir | sí | 2026-12-24T03:36:18+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 86% (32/37) |
 ### 118 — Venus Media
 - Identidad permanente: PY-105. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u — catalog_reference
 - teleonline.github.io — catalog_reference
@@ -1288,20 +1288,20 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2397 | tigocloud.desdeparaguay.net / 08c480aeb385d9f5 | ok | ok histórico; repetir | sí | 2026-12-24T02:33:54+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 88% (29/33) |
+| 2397 | tigocloud.desdeparaguay.net / 08c480aeb385d9f5 | ok | ok histórico; repetir | sí | 2026-12-24T03:35:11+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 88% (30/34) |
 ### 119 — Villa Elisa Radio TV
 - Identidad permanente: PY-106. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
 - Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://villaelisaradiotv.com.py/ — reference · Registro público de metadatos iptv-org/database (VillaElisaRadioTV.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2398 | copacogen.desdeparaguay.net / 41bfa36d55d899b7 | failed | ok histórico; repetir | sí | 2026-12-23T21:06:53+00:00 | HTTP 404 | Sin datos suficientes (4 pruebas; 1 días) |
+| 2398 | copacogen.desdeparaguay.net / 41bfa36d55d899b7 | failed | ok histórico; repetir | sí | 2026-12-24T03:34:26+00:00 | HTTP 404 | 0% (0/5) |
 ### 2011 — Canal 11 Yvy Pytã TV
 - Identidad permanente: PY-118. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 0; visibles con URL real: 0.
@@ -1847,7 +1847,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Verificar procedencia oficial de los candidatos; después comprobar multimedia..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 - https://iptv-org.github.io/iptv/index.m3u — catalog_reference
 - https://www.tigosports.com.py/ — reference
 
@@ -1933,7 +1933,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1944,7 +1944,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1955,7 +1955,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1966,7 +1966,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1977,7 +1977,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1988,7 +1988,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -1999,7 +1999,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2010,7 +2010,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2021,7 +2021,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2032,7 +2032,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2043,7 +2043,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2054,7 +2054,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2065,7 +2065,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2076,7 +2076,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2087,7 +2087,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2098,7 +2098,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2109,7 +2109,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2120,7 +2120,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2131,7 +2131,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2142,7 +2142,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2153,7 +2153,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2164,7 +2164,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2175,7 +2175,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2186,7 +2186,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2197,7 +2197,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2208,7 +2208,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2219,7 +2219,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2230,7 +2230,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2241,7 +2241,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2252,7 +2252,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2263,7 +2263,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2274,7 +2274,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2285,7 +2285,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2296,7 +2296,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2307,7 +2307,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2318,7 +2318,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2329,7 +2329,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2340,7 +2340,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
@@ -2351,7 +2351,7 @@ Actualizado: 2026-12-24T02:35:38+00:00 (UTC). Generado automáticamente a partir
 - Próximo paso: Registro extranjero conservado; no es un canal paraguayo y requiere fuente autorizada antes de cualquier publicación internacional..
 
 **Fuentes y referencias:**
-- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T01:35:31+00:00
+- https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-24T03:33:49+00:00
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
