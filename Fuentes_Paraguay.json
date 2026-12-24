@@ -6,6 +6,24 @@
   "discovery_interval_hours": 6,
   "official_pages": [
     {
+      "id": "PY-092",
+      "url": "https://www.tdtchannels.com/catalogo/television/TelefuturoParaguay/",
+      "type": "reference",
+      "note": "23/12/2026 22:15 PY: TDTChannels identifica Telefuturo, remite exactamente a https://www.telefuturo.com.py/envivo e indica M3U/M3U8 no disponible. En nueva comprobación del reproductor enlazado por el sitio oficial https://www.desdepylabs.com/External/tvaccion/telefuturo, tras finalizar anuncio y accionar Reproducir, se observó imagen con logo del canal y reloj 22:15; vídeo 640×360, readyState=4, avance 2,66→7,76→14,85 s. El vídeo usa blob de la sesión web; no es enlace M3U independiente ni acredita dos pruebas checker, audio ni Samsung. No extraer sesión, no activar catálogo de terceros ni aprobar. Mantener PY-092 en espera hasta disponer de HLS abierto, autorizado y dos pruebas multimedia consecutivas."
+    },
+    {
+      "id": "PY-121",
+      "url": "https://www.ccv.net.py/",
+      "type": "reference",
+      "note": "23/12/2026 22:14 PY: sitio oficial de Caacupé Cable Visión S.A. publica una sección Programación Canal 2 (Purahey Poty, lunes 20–22) y lista Canal 2 en su propia grilla. CONATEL RNST de octubre de 2026 https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1 registra el operador Caacupé Cable Visión S.A.; referencia de identidad territorial probable para Canal 2 CCV, sin señal pública directa localizada. La grilla corresponde a servicio comercial de cable, no autoriza extraer ni republicar ningún canal. No aprobar, no cambiar numeración ni confundir con otras entidades Canal 2."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.youtube.com/@VisionComunicaciones",
+      "type": "reference",
+      "note": "23/12/2026 22:16 PY: enlace social YouTube observado en el pie de la página oficial https://www.visioncomunicaciones.com.py/; confirma vía de comunicación del medio, no emisión lineal pública confirmada. La portada oficial muestra el iframe Vision TV ebec6a_4e85ee1d147beb22b237824c0c9c222c.html y mensaje «Sesión expirada. Vuelva a cargar el video». El listado del canal YouTube no pudo verificarse directamente; no extraer HLS temporal ni aprobar. Mantener PY-017 y PY-107 por separado, sin duplicar una señal."
+    },
+    {
       "id": "PY-016",
       "url": "https://tvonline.com.py/tv/canal8cvs.html",
       "type": "reference",
