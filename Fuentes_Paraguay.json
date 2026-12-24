@@ -6,6 +6,12 @@
   "discovery_interval_hours": 6,
   "official_pages": [
     {
+      "id": "PY-016",
+      "url": "https://tvonline.com.py/tv/canal8cvs.html",
+      "type": "reference",
+      "note": "23/12/2026 21:16 PY: nuevo reproductor público de CANAL 8 enlazado directamente en el directorio del proveedor https://tvonline.com.py/ (Wilohosting, antes Hosting Caaguazú). El cartel visible dice «CANAL 8 — conectados con la realidad» y el propio reproductor reportó «STREAMING FUERA DE LINEA», error hls:networkError_manifestLoadError; vídeo 0×0, tiempo 0, sin decodificación. Coincidencia del identificador canal8cvs con el enlace histórico, pero marca C&C Producciones no confirmada. Evidencia de investigación y diagnóstico del proveedor; no es URL multimedia directa ni prueba checker/Samsung, no aprobar ni fusionar identidades."
+    },
+    {
       "id": "PY-092",
       "url": "https://www.telefuturo.com.py/envivo",
       "type": "official",
