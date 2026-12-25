@@ -1,9 +1,9 @@
 # Fichas técnicas permanentes — Paraguay
 
-Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.
+Actualizado: 2026-12-25T02:56:31+00:00 (UTC). Generado automáticamente a partir del catálogo persistente y del M3U nacional.
 
 - Identidades totales preservadas: **207**; nacionales: **168**; con URL publicada: **51**; sin señal: **117**. Registros extranjeros sin señal (no cuentan como nacionales): **39**.
-- Samsung reciente: **0**; muestra técnica OK sin confirmación reciente: **23**; histórico/en gracia publicado: **28**.
+- Samsung reciente: **0**; muestra técnica OK sin confirmación reciente: **25**; histórico/en gracia publicado: **26**.
 - Canales sin una URL registrada: **80**. Los canales en espera siguen visibles con su mismo número.
 - El porcentaje de salud corresponde a las comprobaciones registradas desde esta mejora en los últimos 14 días; requiere tres muestras en dos fechas. No mide reproducción real en Samsung.
 - No se muestran URLs de candidatos ni credenciales; el catálogo interno conserva el enlace exacto.
@@ -11,12 +11,13 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 ## Diagnósticos de las señales no OK
 
 - Sin diagnóstico registrado: 55
-- HTTP 404: 36
-- servidor no accesible: 18
+- HTTP 404: 39
+- servidor no accesible: 16
 - DNS no resolvió: 15
-- ffprobe sin acceso o sin decodificación: 9
-- sin pista de video o audio: 7
+- ffprobe sin acceso o sin decodificación: 10
 - HTTP 403: 4
+- sin pista de video o audio: 3
+- muestra predominantemente negra, congelada o silenciosa; requiere revisión: 2
 
 ## Canales (prioritarios primero, después por número permanente)
 
@@ -37,7 +38,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 |---:|---|---|---|---|---|---|---|
 | 5 | cdn.jwplayer.com / 1cbd0c3b014f4b30 | failed | failed | no | 2026-12-24T23:25:58+00:00 | HTTP 404 | 0% (0/8) |
 | 6 | d2e809bgs49c6y.cloudfront.net / e76988494ce0765f | failed | failed | no | 2026-12-24T23:25:58+00:00 | DNS no resolvió | 0% (0/8) |
-| 2317 | 45.184.109.10 / 1e393aff1857365c | failed | ok histórico; repetir | sí | 2026-12-25T02:02:32+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 2317 | 45.184.109.10 / 1e393aff1857365c | failed | ok histórico; repetir | sí | 2026-12-25T02:53:22+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 | 27539 | www.youtube.com / 177e75641e3126dc | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 020 — Canal 8 C&amp;C Producciones
 - Identidad permanente: PY-016. Estado: **SIN SEÑAL**.
@@ -51,7 +52,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2328 | video.hostingcaaguazu.com / ee15b97f99e2783d | ok | failed | no | 2026-12-25T02:02:49+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 37% (17/46) |
+| 2328 | video.hostingcaaguazu.com / ee15b97f99e2783d | ok | failed | no | 2026-12-25T02:53:59+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 38% (18/47) |
 ### 021 — Canal 8 Visión TV
 - Identidad permanente: PY-017. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 2; visibles con URL real: 0.
@@ -70,7 +71,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 2329 | tigocloudgen.desdeparaguay.net / d922f34daae1fbfe | failed | failed | no | 2026-12-24T23:25:59+00:00 | HTTP 404 | 0% (0/8) |
-| 29042 | tigocloudgen.desdeparaguay.net / e275cbdcb3ffdc9b | failed | sin prueba | no | 2026-12-25T02:02:33+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/32) |
+| 29042 | tigocloudgen.desdeparaguay.net / e275cbdcb3ffdc9b | failed | sin prueba | no | 2026-12-25T02:53:25+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/33) |
 ### 023 — Canal Pro
 - Identidad permanente: PY-020. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -87,7 +88,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2331 | www.desde-paraguay.com / 1494500821ad9e5f | ok | ok histórico; repetir | sí | 2026-12-25T02:02:49+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 100% (62/62) |
+| 2331 | www.desde-paraguay.com / 1494500821ad9e5f | ok | ok histórico; repetir | sí | 2026-12-25T02:53:59+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 100% (63/63) |
 ### 044 — Latele
 - Identidad permanente: PY-043. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 3; visibles con URL real: 1.
@@ -122,12 +123,12 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 61 | rds3tf.desdeparaguay.net / f1653f0ffa7bc887 | failed | ok histórico; repetir | sí | 2026-12-25T02:02:33+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/42) |
+| 61 | rds3tf.desdeparaguay.net / f1653f0ffa7bc887 | failed | ok histórico; repetir | sí | 2026-12-25T02:53:29+00:00 | servidor no accesible | 0% (0/43) |
 | 2359 | copacogen.desdeparaguay.net / 26d19f0bba5c3237 | failed | failed | no | 2026-12-24T23:25:59+00:00 | HTTP 404 | 0% (0/8) |
 ### 067 — Paraguay TV
-- Identidad permanente: PY-062. Estado: **Señal histórica/en gracia publicada**.
+- Identidad permanente: PY-062. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
+- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
 - https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-25T02:02:32+00:00
@@ -139,7 +140,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2365 | stream.paraguaytv.gov.py / 7c7a245a8ac6d9e0 | failed | ok histórico; repetir | sí | 2026-12-25T02:02:49+00:00 | servidor no accesible | 92% (57/62) |
+| 2365 | stream.paraguaytv.gov.py / 7c7a245a8ac6d9e0 | ok | ok histórico; repetir | sí | 2026-12-25T02:53:59+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 92% (58/63) |
 ### 068 — Paravisión
 - Identidad permanente: PY-065. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 2; visibles con URL real: 1.
@@ -155,7 +156,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 69 | 45.184.109.10 / f8e3ca1f96560aac | failed | ok histórico; repetir | sí | 2026-12-24T23:25:59+00:00 | HTTP 404 | 0% (0/8) |
-| 2366 | 45.170.130.224 / 16e551d3fef99d53 | ok | audio_only | no | 2026-12-25T02:03:01+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (62/62) |
+| 2366 | 45.170.130.224 / 16e551d3fef99d53 | ok | audio_only | no | 2026-12-25T02:53:59+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (63/63) |
 ### 087 — SNT
 - Identidad permanente: PY-088. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 6; visibles con URL real: 1.
@@ -174,7 +175,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 | 89 | alba-py-snt-snt.stream.mediatiquestream.com / c8c2b87791c0b46d | failed | failed | no | 2026-12-25T01:00:24+00:00 | DNS no resolvió | 0% (0/8) |
 | 90 | d3epa8orr2qy3m.cloudfront.net / f052b0786501e5a7 | failed | failed | no | 2026-12-24T23:25:59+00:00 | DNS no resolvió | 0% (0/8) |
 | 91 | deh05ueq91v6s.cloudfront.net / 4972d75bfb01ca30 | failed | failed | no | 2026-12-24T23:25:59+00:00 | DNS no resolvió | 0% (0/8) |
-| 2382 | 45.184.109.10 / 40ad6750fee554ac | failed | ok histórico; repetir | sí | 2026-12-25T02:02:51+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 2382 | 45.184.109.10 / 40ad6750fee554ac | failed | ok histórico; repetir | sí | 2026-12-25T02:53:59+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 | 4235 | tv.mitvparaguay.com / 42672fa9eea91f7f | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 097 — Telefuturo
 - Identidad permanente: PY-092. Estado: **SIN SEÑAL**.
@@ -192,8 +193,8 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 98 | copacotf.desdeparaguay.net / def2d6c63029e3f9 | failed | failed | no | 2026-12-25T02:02:51+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/30) |
-| 99 | copacotf.desdeparaguay.net / 49e4f8d32db8ca19 | failed | failed | no | 2026-12-25T02:02:41+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/57) |
+| 98 | copacotf.desdeparaguay.net / def2d6c63029e3f9 | failed | failed | no | 2026-12-25T02:53:59+00:00 | HTTP 404 | 0% (0/31) |
+| 99 | copacotf.desdeparaguay.net / 49e4f8d32db8ca19 | failed | failed | no | 2026-12-25T02:53:29+00:00 | HTTP 404 | 0% (0/58) |
 | 2386 | copacogen.desdeparaguay.net / 8b7033d56159e523 | failed | failed | no | 2026-12-24T23:26:06+00:00 | HTTP 404 | 0% (0/53) |
 | 4173 | copacogen.desdeparaguay.net / 534cdda8b745191c | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 | 25632 | 158.172.217.18 / 57440eafa93df762 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
@@ -215,10 +216,10 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 101 | rds3gen.desdeparaguay.net / 1022657839425dda | failed | sin prueba | no | 2026-12-25T02:02:39+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/62) |
-| 102 | streaming.trece.com.py / dc6ea802be6780e7 | failed | failed | no | 2026-12-25T02:02:39+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
-| 103 | tv.mitvparaguay.com / 04ae75f97ee21f7e | failed | ok histórico; repetir | sí | 2026-12-25T02:02:41+00:00 | sin pista de video o audio | 0% (0/62) |
-| 2387 | 45.184.109.10 / 0cfef841e039096c | failed | ok histórico; repetir | sí | 2026-12-25T02:03:02+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 101 | rds3gen.desdeparaguay.net / 1022657839425dda | failed | sin prueba | no | 2026-12-25T02:53:29+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/63) |
+| 102 | streaming.trece.com.py / dc6ea802be6780e7 | failed | failed | no | 2026-12-25T02:53:29+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
+| 103 | tv.mitvparaguay.com / 04ae75f97ee21f7e | failed | ok histórico; repetir | sí | 2026-12-25T02:53:30+00:00 | sin pista de video o audio | 0% (0/63) |
+| 2387 | 45.184.109.10 / 0cfef841e039096c | failed | ok histórico; repetir | sí | 2026-12-25T02:54:12+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 ### 111 — Unicanal
 - Identidad permanente: PY-101. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 6; visibles con URL real: 1.
@@ -236,11 +237,11 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 112 | 45.55.127.106 / 64318e5347bdc9ad | failed | failed | no | 2026-12-25T02:02:41+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 112 | 45.55.127.106 / 64318e5347bdc9ad | failed | failed | no | 2026-12-25T02:53:29+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 | 113 | strm.unicanal.com.py / 9437dbf03e3b5368 | failed | failed | no | 2026-12-24T23:25:59+00:00 | DNS no resolvió | 0% (0/8) |
 | 114 | strm.unicanal.com.py / 741725a5938c2332 | failed | failed | no | 2026-12-25T01:00:24+00:00 | DNS no resolvió | 0% (0/8) |
-| 115 | rds3gen.desdeparaguay.net / 0e37b01b714c1bd3 | failed | failed | no | 2026-12-25T02:02:49+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/62) |
-| 2394 | 45.184.109.10 / 59475aeb6e18e3f9 | failed | ok histórico; repetir | sí | 2026-12-25T02:02:41+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 115 | rds3gen.desdeparaguay.net / 0e37b01b714c1bd3 | failed | failed | no | 2026-12-25T02:53:59+00:00 | sin pista de video o audio; h264 / 720p | 0% (0/63) |
+| 2394 | 45.184.109.10 / 59475aeb6e18e3f9 | failed | ok histórico; repetir | sí | 2026-12-25T02:53:30+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 | 27538 | www.youtube.com / 567444d29d895133 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 120 — Visión Villarrica
 - Identidad permanente: PY-107. Estado: **SIN SEÑAL**.
@@ -274,7 +275,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 4175 | rds3gen.desdeparaguay.net / 39e947c3e25c16b8 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
-| 4237 | tv.mitvparaguay.com / be1c669e127269ea | failed | sin prueba | no | 2026-12-25T02:02:39+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/62) |
+| 4237 | tv.mitvparaguay.com / be1c669e127269ea | failed | sin prueba | no | 2026-12-25T02:53:29+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/63) |
 ### 2245 — Red Guaraní
 - Identidad permanente: PY-NUEVO-2068. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 0; visibles con URL real: 0.
@@ -313,11 +314,11 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2315 | 45.184.109.10 / 314d3675e6113e00 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:29+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/43) |
+| 2315 | 45.184.109.10 / 314d3675e6113e00 | failed | ok histórico; repetir | sí | 2026-12-25T02:54:41+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/44) |
 ### 003 — A24 Paraguay
-- Identidad permanente: PY-003. Estado: **Señal histórica/en gracia publicada**.
+- Identidad permanente: PY-003. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
+- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
 - https://a24.com.py/en-vivo/ — official · última consulta 2026-12-25T00:01:21+00:00; 0 HLS directos; A24 Paraguay: reproductor público (Dailymotion puede no ofrecer M3U)
@@ -329,7 +330,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2316 | a24-live.argosworkspace.com / 547980b9c8e880e7 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:08+00:00 | servidor no accesible | 82% (51/62) |
+| 2316 | a24-live.argosworkspace.com / 547980b9c8e880e7 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:11+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 83% (52/63) |
 ### 007 — AGR FM TV
 - Identidad permanente: PY-005. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -359,7 +360,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2319 | video.wilohosting.com / 645059c81ea546a7 | ok | failed | no | 2026-12-25T02:03:22+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 82% (51/62) |
+| 2319 | video.wilohosting.com / 645059c81ea546a7 | ok | failed | no | 2026-12-25T02:54:25+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.01 s | 83% (52/63) |
 ### 009 — Almaya TV
 - Identidad permanente: PY-110. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -371,7 +372,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2320 | video.hostingcaaguazu.com / 21ba1d07cc0bb8a5 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:10+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 86% (48/56) |
+| 2320 | video.hostingcaaguazu.com / 21ba1d07cc0bb8a5 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:16+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 86% (49/57) |
 ### 010 — Alt Media TV
 - Identidad permanente: PY-007. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -384,11 +385,11 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2321 | video.hostingcaaguazu.com / 4d4014cdaa5dba75 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:22+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 36% (4/11) |
+| 2321 | video.hostingcaaguazu.com / 4d4014cdaa5dba75 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:38+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 42% (5/12) |
 ### 011 — América Paraguay
-- Identidad permanente: PY-008. Estado: **Señal histórica/en gracia publicada**.
+- Identidad permanente: PY-008. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
+- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
 - https://americatv.com.py/ — reference · Registro público de metadatos iptv-org/database (AmericaParaguay.py, identificador exacto). Página consultada; identidad/emisión de TV precisa verificación adicional. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -400,7 +401,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2322 | america-live.argosworkspace.com / 8b60fb2266d3a276 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:22+00:00 | servidor no accesible | 79% (49/62) |
+| 2322 | america-live.argosworkspace.com / 8b60fb2266d3a276 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:21+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 79% (50/63) |
 ### 012 — Bruno Masi TV
 - Identidad permanente: PY-010. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -453,7 +454,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2326 | videoserver.tmcreativos.com / 5b0eff8831e114b7 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:29+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 74% (46/62) |
+| 2326 | videoserver.tmcreativos.com / 5b0eff8831e114b7 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:40+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 75% (47/63) |
 ### 018 — Canal 5 TV Max
 - Identidad permanente: PY-015. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
@@ -471,11 +472,11 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
 | 19 | video.wilohosting.com / cb3c31e5b03e05f3 | failed | failed | no | 2026-12-24T23:26:42+00:00 | HTTP 404 | 0% (0/8) |
-| 2327 | tvmaxsa.com.py / af23236f95a0fa82 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:34+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 90% (56/62) |
+| 2327 | tvmaxsa.com.py / af23236f95a0fa82 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:40+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 90% (57/63) |
 ### 022 — Canal Guapa
-- Identidad permanente: PY-018. Estado: **Señal histórica/en gracia publicada**.
+- Identidad permanente: PY-018. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
+- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
 
 **Fuentes y referencias:**
 - https://canalguapa.tv/ — reference · Registro público de metadatos iptv-org/database (CanalGuapa.py, identificador exacto). No accesible durante la revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -486,7 +487,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2330 | guapa-live.argosworkspace.com / 9d75f9fa796e1ba7 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:29+00:00 | servidor no accesible | 82% (51/62) |
+| 2330 | guapa-live.argosworkspace.com / 9d75f9fa796e1ba7 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:38+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 83% (52/63) |
 ### 024 — Cáritas TV
 - Identidad permanente: PY-021. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -548,7 +549,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2336 | video.hostingcaaguazu.com / 750cb214916325cf | ok | ok histórico; repetir | sí | 2026-12-25T02:04:53+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 98% (61/62) |
+| 2336 | video.hostingcaaguazu.com / 750cb214916325cf | ok | ok histórico; repetir | sí | 2026-12-25T02:56:09+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 98% (62/63) |
 ### 029 — Dismar Radio TV
 - Identidad permanente: PY-030. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -595,7 +596,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 |---:|---|---|---|---|---|---|---|
 | 32 | 59ce1298bfb98.streamlock.net / ded06db632ea367a | failed | failed | no | 2026-12-24T23:26:47+00:00 | servidor no accesible | 0% (0/10) |
 | 33 | cloudtv.streaming.com.py / dde72cc39b7ac885 | failed | failed | no | 2026-12-24T23:26:42+00:00 | HTTP 404 | 0% (0/8) |
-| 2339 | 190.128.214.97 / ce0aac5e80d50edd | failed | failed | no | 2026-12-25T02:03:01+00:00 | HTTP 403 | 0% (0/62) |
+| 2339 | 190.128.214.97 / ce0aac5e80d50edd | failed | failed | no | 2026-12-25T02:53:59+00:00 | HTTP 403 | 0% (0/63) |
 ### 034 — Estación Cristal TV
 - Identidad permanente: PY-033. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -621,9 +622,9 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 36 | 159.203.148.226 / e79a1e94a20cb0b2 | failed | failed | no | 2026-12-25T02:03:08+00:00 | HTTP 404 | 56% (35/62) |
-| 37 | stream.farra.com.py / 587712ff52b1b20e | failed | failed | no | 2026-12-25T02:03:08+00:00 | HTTP 404 | 58% (36/62) |
-| 2341 | 159.203.148.226 / 7c599f3095088b57 | failed | failed | no | 2026-12-25T02:03:01+00:00 | HTTP 404 | 56% (35/62) |
+| 36 | 159.203.148.226 / e79a1e94a20cb0b2 | failed | failed | no | 2026-12-25T02:54:12+00:00 | HTTP 404 | 56% (35/63) |
+| 37 | stream.farra.com.py / 587712ff52b1b20e | failed | failed | no | 2026-12-25T02:54:11+00:00 | HTTP 404 | 57% (36/63) |
+| 2341 | 159.203.148.226 / 7c599f3095088b57 | failed | failed | no | 2026-12-25T02:53:59+00:00 | HTTP 404 | 56% (35/63) |
 ### 038 — GCV Canal 10 Guajayví
 - Identidad permanente: PY-036. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -662,7 +663,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2344 | copacogen.desdeparaguay.net / 29f1b9705fc9cf8b | failed | ok histórico; repetir | sí | 2026-12-24T20:03:52+00:00 | HTTP 404 | 0% (0/13) |
+| 2344 | copacogen.desdeparaguay.net / 29f1b9705fc9cf8b | failed | ok histórico; repetir | sí | 2026-12-25T02:53:59+00:00 | HTTP 404 | 0% (0/14) |
 ### 041 — Integración TV
 - Identidad permanente: PY-040. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -685,7 +686,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2346 | tv-omega-nine.vercel.app / 3e12c61794ba675f | ok | ok histórico; repetir | sí | 2026-12-25T02:03:34+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 92% (34/37) |
+| 2346 | tv-omega-nine.vercel.app / 3e12c61794ba675f | ok | ok histórico; repetir | sí | 2026-12-25T02:54:40+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 92% (35/38) |
 ### 043 — KOA TV
 - Identidad permanente: PY-042. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -721,7 +722,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2350 | stmv6.voxtvhd.com.br / c0a0b9b5daaa3c33 | ok | failed | no | 2026-12-25T02:03:34+00:00 | Muestra multimedia completada; h264 / aac / 360p / 15.0 s | 98% (61/62) |
+| 2350 | stmv6.voxtvhd.com.br / c0a0b9b5daaa3c33 | ok | failed | no | 2026-12-25T02:54:40+00:00 | Muestra multimedia completada; h264 / aac / 288p / 15.0 s | 98% (62/63) |
 ### 047 — Más TV Encarnación
 - Identidad permanente: PY-047. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -746,7 +747,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2352 | www.desde-paraguay.com / ccef48841413abf9 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:22+00:00 | HTTP 404 | 90% (56/62) |
+| 2352 | www.desde-paraguay.com / ccef48841413abf9 | failed | ok histórico; repetir | sí | 2026-12-25T02:54:21+00:00 | HTTP 404 | 89% (56/63) |
 ### 049 — MiTV
 - Identidad permanente: PY-050. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 3; visibles con URL real: 0.
@@ -761,7 +762,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 |---:|---|---|---|---|---|---|---|
 | 50 | rds3.desdeparaguay.net / 621d2231bd3a2c82 | failed | failed | no | 2026-12-24T23:26:47+00:00 | HTTP 404 | 0% (0/8) |
 | 51 | tigocloud.desdeparaguay.net / fddea0c3091a0395 | failed | failed | no | 2026-12-25T02:03:41+00:00 | servidor no accesible | 0% (0/55) |
-| 2353 | 190.128.214.97 / f9f947b9edabc3ec | failed | failed | no | 2026-12-25T02:03:08+00:00 | HTTP 403 | 0% (0/62) |
+| 2353 | 190.128.214.97 / f9f947b9edabc3ec | failed | failed | no | 2026-12-25T02:54:12+00:00 | HTTP 403 | 0% (0/63) |
 ### 052 — Monumental TV
 - Identidad permanente: PY-051. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 3; visibles con URL real: 1.
@@ -822,8 +823,8 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 57 | nanduti.b-cdn.net / 855c7db19b2ea6ad | failed | ok histórico; repetir | sí | 2026-12-25T02:03:22+00:00 | HTTP 403 | 0% (0/62) |
-| 2357 | nanduti.b-cdn.net / dab758bc04170da8 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:01+00:00 | HTTP 403 | 0% (0/62) |
+| 57 | nanduti.b-cdn.net / 855c7db19b2ea6ad | failed | ok histórico; repetir | sí | 2026-12-25T02:54:21+00:00 | HTTP 403 | 0% (0/63) |
+| 2357 | nanduti.b-cdn.net / dab758bc04170da8 | failed | ok histórico; repetir | sí | 2026-12-25T02:53:59+00:00 | HTTP 403 | 0% (0/63) |
 ### 058 — Next HD
 - Identidad permanente: PY-056. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 2.
@@ -838,8 +839,8 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 59 | live.enhdtv.com / d4d99894d328f8bb | ok | ok histórico; repetir | sí | 2026-12-25T02:03:41+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 95% (59/62) |
-| 2358 | edge.enhdtv.com / 3f231a1d0836cdec | ok | ok histórico; repetir | sí | 2026-12-25T02:03:34+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 95% (59/62) |
+| 59 | live.enhdtv.com / d4d99894d328f8bb | ok | ok histórico; repetir | sí | 2026-12-25T02:54:43+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 95% (60/63) |
+| 2358 | edge.enhdtv.com / 3f231a1d0836cdec | ok | ok histórico; repetir | sí | 2026-12-25T02:54:40+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 95% (60/63) |
 ### 062 — Oasis TV
 - Identidad permanente: PY-059. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -852,7 +853,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2360 | video.hostingcaaguazu.com / c17e34f3e416b8fc | ok | ok histórico; repetir | sí | 2026-12-25T02:03:54+00:00 | Muestra multimedia completada; h264 / aac / 720p / 14.98 s | 63% (32/51) |
+| 2360 | video.hostingcaaguazu.com / c17e34f3e416b8fc | ok | ok histórico; repetir | sí | 2026-12-25T02:55:03+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 63% (33/52) |
 ### 063 — Obedira TV
 - Identidad permanente: PY-148. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -893,7 +894,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2363 | video.wilohosting.com / fdbbc6db024780eb | ok | failed | no | 2026-12-25T02:03:59+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (60/62) |
+| 2363 | video.wilohosting.com / fdbbc6db024780eb | ok | failed | no | 2026-12-25T02:55:04+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 97% (61/63) |
 ### 066 — Panambi Vera TV
 - Identidad permanente: PY-149. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -948,7 +949,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2369 | tvdatta.com / 9f5bfd19f7752856 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:41+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (62/62) |
+| 2369 | tvdatta.com / 9f5bfd19f7752856 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:46+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (63/63) |
 ### 074 — Radio Guairá TV
 - Identidad permanente: PY-073. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -965,7 +966,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2370 | tvdatta.com / 8da8ca8662accf6c | ok | ok histórico; repetir | sí | 2026-12-25T02:03:56+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 98% (61/62) |
+| 2370 | tvdatta.com / 8da8ca8662accf6c | ok | ok histórico; repetir | sí | 2026-12-25T02:55:04+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 98% (62/63) |
 ### 075 — Radio San Cristóbal TV
 - Identidad permanente: PY-075. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -978,7 +979,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2371 | video.wilohosting.com / 866d99662725a154 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:10+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 100% (62/62) |
+| 2371 | video.wilohosting.com / 866d99662725a154 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:16+00:00 | Muestra multimedia completada; h264 / aac / 614p / 15.0 s | 100% (63/63) |
 ### 076 — Radio TV El Arca del Pacto
 - Identidad permanente: PY-076. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -1049,7 +1050,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2376 | video.hostingcaaguazu.com / 8f546fdcafb7bcda | ok | ok histórico; repetir | sí | 2026-12-25T02:03:43+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 73% (32/44) |
+| 2376 | video.hostingcaaguazu.com / 8f546fdcafb7bcda | ok | ok histórico; repetir | sí | 2026-12-25T02:54:53+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.0 s | 73% (33/45) |
 ### 082 — Red Interior TV
 - Identidad permanente: PY-081. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -1063,7 +1064,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2377 | video.wilohosting.com / b07f914763d0f425 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:44+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 100% (62/62) |
+| 2377 | video.wilohosting.com / b07f914763d0f425 | ok | ok histórico; repetir | sí | 2026-12-25T02:54:53+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.01 s | 100% (63/63) |
 ### 083 — Regional TV Yaguarón
 - Identidad permanente: PY-082. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
@@ -1078,7 +1079,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2378 | video.hostingcaaguazu.com / 8e17edbf84d373a8 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:19+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 82% (51/62) |
+| 2378 | video.hostingcaaguazu.com / 8e17edbf84d373a8 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:26+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 83% (52/63) |
 | 4234 | 190.128.214.97 / e8a5d2c63610877e | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 084 — República TV
 - Identidad permanente: PY-083. Estado: **Señal histórica/en gracia publicada**.
@@ -1149,7 +1150,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 95 | live.enhdtv.com / 861c66bf06fb5976 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:56+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 90% (56/62) |
+| 95 | live.enhdtv.com / 861c66bf06fb5976 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:04+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 90% (57/63) |
 | 2384 | 59ce1298bfb98.streamlock.net / 3f0777b6d9138d60 | failed | failed | no | 2026-12-25T02:03:13+00:00 | servidor no accesible | 0% (0/11) |
 ### 096 — SUR TV Itapúa
 - Identidad permanente: PY-091. Estado: **SIN SEÑAL**.
@@ -1164,7 +1165,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2385 | 45.170.130.224 / 36f3e800578105b9 | ok | audio_only | no | 2026-12-25T02:03:46+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (62/62) |
+| 2385 | 45.170.130.224 / 36f3e800578105b9 | ok | audio_only | no | 2026-12-25T02:54:53+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 100% (63/63) |
 ### 104 — Tropicalia 93.9 FM
 - Identidad permanente: PY-095. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -1178,7 +1179,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2388 | 45.184.109.10 / ca9e24a18d45a4d1 | failed | ok histórico; repetir | sí | 2026-12-25T02:03:22+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/54) |
+| 2388 | 45.184.109.10 / ca9e24a18d45a4d1 | failed | ok histórico; repetir | sí | 2026-12-25T02:54:25+00:00 | ffprobe sin acceso o sin decodificación | 0% (0/55) |
 ### 105 — TV Aire
 - Identidad permanente: PY-096. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 2; visibles con URL real: 1.
@@ -1192,12 +1193,12 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2389 | video.hostingcaaguazu.com / ca013f8df1ec8bb8 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:29+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (62/62) |
+| 2389 | video.hostingcaaguazu.com / ca013f8df1ec8bb8 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:36+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 100% (63/63) |
 | 4236 | 190.128.214.97 / bc3005e4c5c49cc8 | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 106 — TV Cámara
 - Identidad permanente: PY-097. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 3; visibles con URL real: 0.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Verificar procedencia oficial de los candidatos; después comprobar multimedia..
 
 **Fuentes y referencias:**
 - http://tv.diputados.gov.py/ — reference · Registro público de metadatos iptv-org/database (TVCamara.py, nombre exacto). No comprobada directamente durante esta revisión. No constituye autorización ni HLS validado; no comprobar automáticamente.
@@ -1209,8 +1210,8 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 107 | 45.170.130.224 / 91e465bb8822eba1 | ok | audio_only | no | 2026-12-25T02:03:59+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 89% (55/62) |
-| 2390 | 158.172.217.18 / 9d1bf7feabaeb27e | ok | audio_only | no | 2026-12-25T02:03:46+00:00 | Muestra multimedia completada; mpeg2video / mp2 / 480p / 15.0 s | 89% (55/62) |
+| 107 | 45.170.130.224 / 91e465bb8822eba1 | suspect | audio_only | no | 2026-12-25T02:55:06+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; mpeg2video / mp2 / 480p / 15.0 s | 87% (55/63) |
+| 2390 | 158.172.217.18 / 9d1bf7feabaeb27e | suspect | audio_only | no | 2026-12-25T02:54:53+00:00 | muestra predominantemente negra, congelada o silenciosa; requiere revisión; mpeg2video / mp2 / 480p / 15.0 s | 87% (55/63) |
 | 4174 | 45.184.109.10 / 78dba28713d6919d | pending / por aprobar | sin prueba | no | sin prueba | Sin diagnóstico registrado | Sin datos suficientes (0 pruebas; 0 días) |
 ### 108 — TV Canindeyú
 - Identidad permanente: PY-098. Estado: **Muestra técnica OK; Samsung pendiente**.
@@ -1224,7 +1225,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2391 | video.hostingcaaguazu.com / 4faec5cfa12dfcc6 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:35+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 79% (49/62) |
+| 2391 | video.hostingcaaguazu.com / 4faec5cfa12dfcc6 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:48+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 79% (50/63) |
 ### 109 — TVS
 - Identidad permanente: PY-099. Estado: **SIN SEÑAL**.
 - Alternativas registradas: 1; visibles con URL real: 0.
@@ -1235,18 +1236,18 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 |---:|---|---|---|---|---|---|---|
 | 2392 | tigocloud.desdeparaguay.net / 2ba7295ac4011991 | failed | failed | no | 2026-12-25T02:03:54+00:00 | servidor no accesible | 0% (0/55) |
 ### 110 — UGA TV
-- Identidad permanente: PY-100. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-100. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 - Fuente oficial: sin localizar.
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2393 | tigocloud.desdeparaguay.net / b1ab362805f2e6f3 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:08+00:00 | Muestra multimedia completada; h264 / aac / 1080p / 15.01 s | 94% (51/54) |
+| 2393 | tigocloud.desdeparaguay.net / b1ab362805f2e6f3 | failed | ok histórico; repetir | sí | 2026-12-25T02:54:19+00:00 | servidor no accesible | 93% (51/55) |
 ### 116 — Unión TV
-- Identidad permanente: PY-102. Estado: **Muestra técnica OK; Samsung pendiente**.
+- Identidad permanente: PY-102. Estado: **Señal histórica/en gracia publicada**.
 - Alternativas registradas: 1; visibles con URL real: 1.
-- Próximo paso: Prueba Samsung de la alternativa que superó el checker..
+- Próximo paso: Validar en Samsung; mantener el historial y la señal publicada..
 
 **Fuentes y referencias:**
 - https://iptv-org.github.io/iptv/countries/py.m3u — catalog_reference · última consulta 2026-12-25T02:02:32+00:00
@@ -1257,7 +1258,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2395 | tigocloud.desdeparaguay.net / e2683c19dbccace1 | ok | ok histórico; repetir | sí | 2026-12-25T02:03:01+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 22% (6/27) |
+| 2395 | tigocloud.desdeparaguay.net / e2683c19dbccace1 | failed | ok histórico; repetir | sí | 2026-12-25T02:54:00+00:00 | HTTP 404 | 21% (6/28) |
 ### 117 — UniRadio TV
 - Identidad permanente: PY-103. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
@@ -1271,7 +1272,7 @@ Actualizado: 2026-12-25T02:05:18+00:00 (UTC). Generado automáticamente a partir
 
 | Nº señal | Host / huella | Técnico | Samsung | Publicada | Última prueba | Diagnóstico / calidad | 14 días |
 |---:|---|---|---|---|---|---|---|
-| 2396 | video.hostingcaaguazu.com / f7bb37f0a2122906 | ok | ok histórico; repetir | sí | 2026-12-25T02:04:44+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 81% (50/62) |
+| 2396 | video.hostingcaaguazu.com / f7bb37f0a2122906 | ok | ok histórico; repetir | sí | 2026-12-25T02:55:58+00:00 | Muestra multimedia completada; h264 / aac / 720p / 15.0 s | 81% (51/63) |
 ### 118 — Venus Media
 - Identidad permanente: PY-105. Estado: **Muestra técnica OK; Samsung pendiente**.
 - Alternativas registradas: 1; visibles con URL real: 1.
