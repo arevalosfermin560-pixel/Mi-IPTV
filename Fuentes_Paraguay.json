@@ -6,6 +6,36 @@
   "discovery_interval_hours": 6,
   "official_pages": [
     {
+      "id": "PY-134",
+      "url": "https://radioestacion.com.py/gobernador-de-caazapa-presentara-rendicion-de-cuentas-del-periodo-2025-en-audiencia-publica/",
+      "type": "reference",
+      "note": "23/12/2026 — investigación: artículo oficial de Estación Radio y TV (Caazapá, Red Suceso Multimedios) anuncia retransmisión pública de un evento del 12/03/2026 por sus redes y las de Suceso; no acredita una señal lineal permanente ni equivalencia con PY-090. En la portada oficial, el reproductor ESTACIÓN TV de VoxTVHD respondió con imagen (1280x720, fuente blob del navegador); no se identificó inequívocamente la señal en pantalla ni se verificó una URL directa pública autorizada. YouTube enlazado por la web oficial: @estacionradioytelevision (disponibilidad no comprobada). Solo referencia de investigación; 0/2 comprobaciones multimedia del checker; Samsung no probado. No aprobar ni publicar."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://www.tdtchannels.com/catalogo/television/TelefuturoParaguay/",
+      "type": "reference",
+      "note": "23/12/2026 22:15 PY: TDTChannels identifica Telefuturo, remite exactamente a https://www.telefuturo.com.py/envivo e indica M3U/M3U8 no disponible. En nueva comprobación del reproductor enlazado por el sitio oficial https://www.desdepylabs.com/External/tvaccion/telefuturo, tras finalizar anuncio y accionar Reproducir, se observó imagen con logo del canal y reloj 22:15; vídeo 640×360, readyState=4, avance 2,66→7,76→14,85 s. El vídeo usa blob de la sesión web; no es enlace M3U independiente ni acredita dos pruebas checker, audio ni Samsung. No extraer sesión, no activar catálogo de terceros ni aprobar. Mantener PY-092 en espera hasta disponer de HLS abierto, autorizado y dos pruebas multimedia consecutivas."
+    },
+    {
+      "id": "PY-121",
+      "url": "https://www.ccv.net.py/",
+      "type": "reference",
+      "note": "23/12/2026 22:14 PY: sitio oficial de Caacupé Cable Visión S.A. publica una sección Programación Canal 2 (Purahey Poty, lunes 20–22) y lista Canal 2 en su propia grilla. CONATEL RNST de octubre de 2026 https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1 registra el operador Caacupé Cable Visión S.A.; referencia de identidad territorial probable para Canal 2 CCV, sin señal pública directa localizada. La grilla corresponde a servicio comercial de cable, no autoriza extraer ni republicar ningún canal. No aprobar, no cambiar numeración ni confundir con otras entidades Canal 2."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.youtube.com/@VisionComunicaciones",
+      "type": "reference",
+      "note": "23/12/2026 22:16 PY: enlace social YouTube observado en el pie de la página oficial https://www.visioncomunicaciones.com.py/; confirma vía de comunicación del medio, no emisión lineal pública confirmada. La portada oficial muestra el iframe Vision TV ebec6a_4e85ee1d147beb22b237824c0c9c222c.html y mensaje «Sesión expirada. Vuelva a cargar el video». El listado del canal YouTube no pudo verificarse directamente; no extraer HLS temporal ni aprobar. Mantener PY-017 y PY-107 por separado, sin duplicar una señal."
+    },
+    {
+      "id": "PY-016",
+      "url": "https://tvonline.com.py/tv/canal8cvs.html",
+      "type": "reference",
+      "note": "23/12/2026 21:16 PY: nuevo reproductor público de CANAL 8 enlazado directamente en el directorio del proveedor https://tvonline.com.py/ (Wilohosting, antes Hosting Caaguazú). El cartel visible dice «CANAL 8 — conectados con la realidad» y el propio reproductor reportó «STREAMING FUERA DE LINEA», error hls:networkError_manifestLoadError; vídeo 0×0, tiempo 0, sin decodificación. Coincidencia del identificador canal8cvs con el enlace histórico, pero marca C&C Producciones no confirmada. Evidencia de investigación y diagnóstico del proveedor; no es URL multimedia directa ni prueba checker/Samsung, no aprobar ni fusionar identidades."
+    },
+    {
       "id": "PY-092",
       "url": "https://www.telefuturo.com.py/envivo",
       "type": "official",
@@ -1093,6 +1123,510 @@
       "url": "https://www.snt.com.py/noticia/sur-tv-celebra-50-anos-de-trayectoria/",
       "type": "reference",
       "note": "El grupo SNT confirma continuidad de Sur TV de Encarnación; sin enlace de emisión directa en el artículo. Revisión 22/12/2026; publicación supeditada a identidad y pruebas multimedia."
+    },
+    {
+      "id": "PY-109",
+      "url": "https://alberdinet.com/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): sitio corporativo de AlberdiNET, Ñeembucú, enlaza su Canal 20.4 en vivo en canal.alberdinet.com; identidad confirmada. No es URL multimedia; checker y Samsung pendientes."
+    },
+    {
+      "id": "PY-109",
+      "url": "https://canal.alberdinet.com/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): reproductor oficial Canal 20.4, HTTP 200, identidad AlberdiNET Red de Medios confirmada. HLS anunciado por el reproductor; la solicitud normal redirige a comprobación de cookie y el manifiesto devuelve una variante ligada a sesión. No extraer/reutilizar sesión, no proponer HLS directo, no habilitar checker. Multimedia 0/2, Samsung sin prueba. En una revisión adicional del 23/12/2026, 01:15 PY, se observó en el reproductor oficial imagen en vivo de cámara de Alberdi con sello horario y marca ARM, 1280x720, avance de tiempo y estado de reproducción activo. Audio no verificado; controles previos de cookie/sesión siguen aplicando. No guardar URL del reproductor ni habilitar comprobaciones."
+    },
+    {
+      "id": "PY-NUEVO-2071",
+      "url": "https://radioconcierto.com.py/nosotros/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): página institucional indexada confirma ZPV 64 Radio Concierto 89.1 FM, Presidente Franco; consulta directa del portal obtuvo HTTP 403. No intentar eludir; sin HLS público comprobado."
+    },
+    {
+      "id": "PY-NUEVO-2071",
+      "url": "https://www.youtube.com/channel/UCp866KgzF6KD3hos13gmxUg",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): canal audiovisual que se identifica como oficial de Radio Concierto 89.1 FM de Presidente Franco; historial de emisiones recientes visible. Solo referencia de identidad/emisión por plataforma, no extraer URL multimedia. Checker y Samsung pendientes."
+    },
+    {
+      "id": "PY-099",
+      "url": "https://tvs.com.py/category/tvs-en-vivo/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): portal de TVS Digital, Encarnación; su menú TVS EN VIVO remite directamente a Twitch tvs_encarnacion y la sección contiene material de TVS/Studio FM. Identidad y enlace de plataforma verificados, no emisión continua ni HLS directo. No extraer Twitch; multimedia 0/2, Samsung sin prueba."
+    },
+    {
+      "id": "PY-099",
+      "url": "https://www.twitch.tv/tvs_encarnacion",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): destino oficial enlazado por el menú TVS EN VIVO de tvs.com.py. No se confirmó transmisión activa; no extraer HLS de plataforma ni habilitar checker."
+    },
+    {
+      "id": "PY-047",
+      "url": "https://www.mastv.tv/",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): sitio de Más TV Encarnación con programación de Itapúa y noticias fechadas 22/12/2026; identidad corroborada por publicación municipal de Hohenau sobre Ruta Sexta y Más TV. Sin HLS directo autorizado verificado, sin checker ni Samsung."
+    },
+    {
+      "id": "PY-114",
+      "url": "https://play.google.com/store/apps/details?id=com.radiocampo9online",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): ficha pública de Campo 9 Online - Radio y TV, desarrollador CamaronHosting.com; declara origen paraguayo. Aplicación no equivale a señal de video en vivo; no extraer ni habilitar checker."
+    },
+    {
+      "id": "PY-111",
+      "url": "https://www.youtube.com/channel/UC0fDK3J1WVLisyz-zjzVNgw",
+      "type": "reference",
+      "note": "Investigación 23/12/2026 (PY): canal audiovisual autodenominado ARTIGAS TV ONLINE con videos recientes de General Artigas e Itapúa, incluida final de Liga Artigueña 2026. Referencia de identidad por plataforma; emisión continua y autorización de HLS no verificadas. No extraer ni habilitar checker."
+    },
+    {
+      "id": "PY-064",
+      "url": "https://paranatv.com/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página de emisión del medio Paraná TV (paranatv.com, marca Seguimos Contigo). Reproductor público mostró HLS HTTPS explícito de edge.enhdtv.com, sin query ni credenciales; imagen en movimiento con logotipo Paraná TV dentro del vídeo, 1280×720, readyState 4, tiempo 21,7→27,4 s, duración Infinity. Identidad nacional corroborada por registro DINAPI del lema PARANÁ TV SEGUIMOS CONTIGO, acta 2105332 (https://www.dinapi.gov.py/media/legacy/assets/boletines/pdf-boletines/Marcas-y-Documentos-Recibidos-18-22-Enero-2021.pdf#page=49), y documento de Ciudad del Este, 20/01/2021. Contrastar identidad exacta con el canal de catálogo (no fusionar con Paraná Medios ni con el homónimo de SNT). Audio no verificado; checker 0/2, Samsung sin prueba. Referencia de investigación; no copiar señal de terceros, aprobar ni verificar automáticamente hasta acreditar autorización de uso directo y pruebas multimedia."
+    },
+    {
+      "id": "PY-093",
+      "url": "https://tn.com.py/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página propia TN Noticias de Ciudad del Este, Paraguay, con reproductor público y atributo HLS HTTPS de stmv4.voxtvhd.com.br, sin query ni credenciales; mostró Unable to play media, 0:00, readyState 0 y sin dimensiones. No confundir con TN argentino; identidad del medio comprobada, contenido audiovisual no. Checker 0/2 y Samsung sin prueba; referencia no aprobada, no verificar automáticamente."
+    },
+    {
+      "id": "PY-029",
+      "url": "https://diariolajornada.com.py/vivo",
+      "type": "reference",
+      "note": "23/12/2026 PY: página propia de La Jornada TV, Ciudad del Este, Paraguay; video con atributo HLS HTTPS de stmv7.voxtvhd.com.br sin query ni credenciales, pero quedó en buffering, 0:00, readyState 0 y sin dimensiones. El nombre de ruta apunta a mundoceleste, que Tele Paraguay lista como otro medio; no confirmar correspondencia ni reutilizar la señal. Checker 0/2 y Samsung sin prueba; referencia de investigación, no activar comprobación."
+    },
+    {
+      "id": "PY-026",
+      "url": "https://www-cosmosmultimedios-com-py.filesusr.com/html/0365c0_62f07f42c051066be3868839526f1637.html",
+      "type": "reference",
+      "note": "23/12/2026 04:14 PY: reproductor de televisión embebido por https://www.cosmosmultimedios.com.py/ (no radio). Reproducción visual oficial confirmada; logotipo COSMOS y reloj dentro de vídeo, 1280×720, readyState 4, tiempo 25,10→30,83 s, imagen cambiante. El reproductor usa blob; no se extrae HLS ni se presume que corresponda a URL histórica. Audio no comprobado. La señal 2335 ya registrada, independiente de esta observación, tiene 14/14 muestras técnicas OK (H.264/AAC, 720p, 15 s, 23/12/2026 04:04 PY) y Samsung failed histórico 01/12/2026; permanece SIN SEÑAL. No activar checker nuevo ni publicar sin autorización y prueba de correspondencia."
+    },
+    {
+      "id": "PY-026",
+      "url": "https://play.google.com/store/apps/details?id=com.wilohosting.cosmos",
+      "type": "reference",
+      "note": "23/12/2026 PY: aplicación Cosmos Multimedios publicada por Host.net.py, enlazada desde el perfil público https://linktr.ee/cosmostvpy que también enlaza el sitio institucional. Confirma oferta de radio y televisión en vivo; no prueba HLS reutilizable ni compatibilidad Tizen. No extraer señal de aplicación."
+    },
+    {
+      "id": "PY-046",
+      "url": "https://magazineglobaltv.com/",
+      "type": "reference",
+      "note": "23/12/2026 PY: página de Magazine Global TV indexada con sección EN VIVO, reconexión y departamentos paraguayos; acceso de navegador falló ERR_HTTP2_PROTOCOL_ERROR. No se pudo verificar reproducción ni HLS. La ficha de su app de Tele Paraguay confirma identidad audiovisual; solo referencia, sin checker ni Samsung."
+    },
+    {
+      "id": "PY-046",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.magazineglobal.magiadigitalpy",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Magazine Global, publicada por Tele Paraguay (actualización 21/07/2026), declara radio y TV online con programación variada. Identificación del medio, no prueba de señal continua, URL multimedia ni permiso de reutilización."
+    },
+    {
+      "id": "PY-014",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=app.radios.com.py.cambyreta",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Cambyreta Tv de INFOCEL RÁDIOS, declara programación de Cambyretá (Paraguay) y enlaza soporte de radios.com.py. El catálogo web Tele Paraguay lista CAMBYRETÁ TV, pero la selección de su reproductor no produjo vídeo (0 s, 0×0, readyState 0); no se comprobó correspondencia de señal directa. Referencia de identidad, no candidato aprobado ni permiso M3U; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-118",
+      "url": "https://play.google.com/store/apps/details?hl=es_PY&id=com.hugorol.yvypyta",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Yvy Pyta 94.1 FM - Hohenau identifica explícitamente Canal 11 TV del mismo grupo de Hohenau, Itapúa, y ofrece contacto del medio. La app declara Shoutcast v2 (radio); no demuestra vídeo lineal ni HLS. No sustituir TV por audio; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-063",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.paranamedios.magiadigitalpy",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Paraná Medios, identificada como aplicación de radio y televisión online. La grilla del proveedor Tele Paraguay incluye PARANA MEDIOS y enlaza redes del medio desde RTV; mantener PY-063 distinto de PY-064 Paraná TV y de RTV hasta probar cada identidad. No se verificó emisión, enlace directo ni permiso; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-066",
+      "url": "https://play.google.com/store/apps/details?id=com.plra.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de PLRA TV, publicada por Tele Paraguay (actualización 16/09/2026), declara TV online y enlaza el sitio institucional plra.org.py. Identidad corroborada; no se verificó vídeo lineal y la ficha no concede permiso de republicación. checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-019",
+      "url": "https://www.ultimahora.com/presentacion-oficial-del-nuevo-canal-noticias-py-n1079256",
+      "type": "reference",
+      "note": "23/12/2026 PY: noticia de presentación de abril de 2017 denomina explícitamente Noticias Py – NPY a la misma emisora. Posible identidad duplicada de PY-058 (NPY, 060, publicado); conservar PY-019 (2203) y ambas numeraciones, sin copiar señal ni fusionar. Revisión manual de identidad histórica antes de cualquier decisión. No es enlace multimedia."
+    },
+    {
+      "id": "PY-042",
+      "url": "https://envivo.koaradio.net/",
+      "type": "reference",
+      "note": "23/12/2026 08:13 PY: página oficial Energía KOA 2.0, KOA Radio & TV, dirigida a comunidad paraguaya en Buenos Aires. Su reproductor público incrustado en tv.koaradio.net reprodujo imagen en movimiento (logotipo de KOA y cintillo KOA DIARIO visibles, 640×360, readyState 4, tiempo 19,17→25,13 segundos); indica calidades 144p a 720p, no todas probadas. Video usa blob, audio silenciado no probado; no consta HLS directo reutilizable ni permiso M3U. No confundir enlace directo de radio con TV. Señal histórica 2347 distinta/no vinculada, checker 0 OK/210 fallos, DNS no resuelto, Samsung failed 01/12/2026. Para nueva fuente: checker 0/2, Samsung no probado. Preservar PY-042/043: medio para comunidad PY de base argentina, aclarar mercado e identidad antes de cualquier integración; no publicar ni modificar nacionalidad automáticamente."
+    },
+    {
+      "id": "PY-016",
+      "url": "https://www.colonias.com.py/wp-content/uploads/2024/04/MEMORIA-ANUAL-2023-Provisorio.pdf#page=12",
+      "type": "reference",
+      "note": "23/12/2026 09:13 PY: Memoria 2023 de Cooperativa Colonias Unidas, sección 6.2, documenta un Canal 8 CVS Cable Visión Satelital. Coincide con el identificador textual canal8cvs del enlace histórico 2328, NO confirma equivalencia con C&C Producciones ni titularidad/permiso del stream; requiere comprobar logotipo, medio y autorización. Checker histórico: dos pruebas consecutivas OK, 08:10:03 y 09:04:37 PY (720p H.264/AAC, muestra 15 s, 375 cuadros, sin negro/congelación/silencio en última; salud 2/19). Samsung failed 01/12/2026, no publicado. No aprobar, renombrar, trasladar ni fusionar."
+    },
+    {
+      "id": "PY-016",
+      "url": "https://www.cird.org.py/wp-content/uploads/sites/10/2018/08/Plan_Local_Salud_Hohenau2012.pdf#page=27",
+      "type": "reference",
+      "note": "23/12/2026 PY: Plan Local de Salud Hohenau 2012, sección Medios de Comunicación y Transporte, documenta Canal 11 y Canal 8 CVS en Hohenau, Itapúa. El RNST de CONATEL octubre 2026 (https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1) identifica operador Cable Televisión Satelital S.R.L. en Obligado, cobertura Hohenau y zonas vecinas, licencia 2075/2019. Evidencia territorial para investigar coincidencia textual canal8cvs, no certifica que el enlace histórico sea de C&C ni permiso web; conservar identidades PY-016, PY-017 y PY-118 separadas. No es fuente multimedia."
+    },
+    {
+      "id": "PY-116",
+      "url": "https://cts.com.py/contacto/",
+      "type": "reference",
+      "note": "23/12/2026 PY: contacto institucional CTS, identifica explícitamente C.T.S. Canal 10 en Obligado, Itapúa. Página de la empresa comercializa TV por cable y fibra; no se halló señal libre directa del canal ni permiso M3U. Referencia de identidad y vía legítima de consulta, checker 0/2, Samsung no probado. No confundir canal 10 con Canal 8 CVS ni acceder a grilla de paga."
+    },
+    {
+      "id": "PY-069",
+      "url": "https://tutv.com.py/progresotv",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: TuTV Paraguay, de Streaming Infinity Paraguay, declara distribución autorizada de las señales oficiales en https://tutv.com.py/nosotros y solicita a los medios su propio enlace M3U8 en https://tutv.com.py/agregar-tv. Reproductor público de Progreso TV (Paraguarí): vídeo 1280x720, readyState 4, tiempo 1,89→4,35 s, logotipo PROGRESO TV y reloj 10:15 sobre programa en movimiento. Reproducción web verificada; audio no comprobado. Usa blob, sin HLS directo reutilizable confirmado; permiso para plataforma no implica autorización de Mi-IPTV. Checker 0/2, Samsung no probado. Solicitar vía legítima al titular/proveedor."
+    },
+    {
+      "id": "PY-014",
+      "url": "https://tutv.com.py/cambyreta-tv",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: plataforma TuTV Paraguay (Streaming Infinity Paraguay) declara trabajar con autorización de cada canal en https://tutv.com.py/nosotros. Vídeo del reproductor público de Cambyretá TV 1280x720, readyState 4, tiempo 2,46→5,08 s, marca circular coincidente con la ficha del canal visible sobre imágenes de un DJ y reloj 10:15. Identidad respaldada por la ficha oficial de Cambyretá TV de INFOCEL RÁDIOS ya registrada. Usa blob, audio no comprobado, sin HLS directo ni autorización de redistribución Mi-IPTV. Checker 0/2, Samsung no probado; conserva SIN SEÑAL."
+    },
+    {
+      "id": "PY-125",
+      "url": "https://tutv.com.py/tv-concepcion",
+      "type": "reference",
+      "note": "23/12/2026 10:15 PY: TuTV Paraguay (Streaming Infinity Paraguay), plataforma que declara distribución autorizada en https://tutv.com.py/nosotros. Reproductor público de TV Concepción con marca 40 TV Concepción, noticia local y reloj 10:15; vídeo 1092x614, readyState 4, tiempo 2,00→3,33 s. Identidad corroborada por https://tvconcepcion.com/tv, que integra el reproductor de playerv.streaming.com.py, y registro CONATEL Servicio de Televisión 12/10/2026. El vídeo web utiliza blob; no se extrae, no hay HLS directo reutilizable verificado ni autorización de redistribución para Mi-IPTV. Audio no comprobado, checker 0/2, Samsung no probado. Contacto institucional https://tvconcepcion.com/contact; solicitar enlace para cliente M3U autorizado."
+    },
+    {
+      "id": "PY-133",
+      "url": "https://tutv.com.py/en-lengua-de-se-as-tv",
+      "type": "reference",
+      "note": "23/12/2026 PY: TuTV Paraguay lista En Lengua de Señas TV en su catálogo de señales cuya distribución afirma autorizada; nombre y logotipo visibles en ficha. El reproductor público indicó 'No pudimos reproducir este canal', vídeo 0x0, tiempo 0, readyState 0; no se verificó disponibilidad ni identidad de imagen. Referencia para consulta al medio/proveedor, no aprobar; checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-032",
+      "url": "https://tutv.com.py/educanal",
+      "type": "reference",
+      "note": "23/12/2026 PY: TuTV Paraguay incluye Educanal, declara distribución autorizada de su catálogo. El reproductor público indicó 'No pudimos reproducir este canal', 0x0, tiempo 0, readyState 0. No constituye nueva señal; la alternativa histórica con HTTP 403 sigue respetada, no buscar vías de elusión. Referencia exclusivamente; checker 0/2 para fuente nueva, Samsung no probado."
+    },
+    {
+      "id": "PY-057",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 11:15 PY: proveedor Tele Paraguay lista NotiFranco dentro de su grilla Paraguay y ofrece servicios de streaming profesional. Selección del canal en página principal: vídeo 720x480, readyState 4, tiempo 41,74→41,98 s, concierto en imagen; etiqueta NotiFranco en la interfaz, sin logotipo inequívoco dentro de la imagen ni correspondencia territorial independiente. Reproducción web observada, no identidad de vídeo confirmada; audio silenciado, blob, no HLS reutilizable ni permiso para Mi-IPTV. Checker 0/2, Samsung no probado. Referencia de investigación; no aprobar."
+    },
+    {
+      "id": "PY-117",
+      "url": "https://www.cah.gov.py/blog/noticias-1/horqueta-credito-agricola-de-habilitacion-ofrece-productos-financieros-para-agricultores-y-emprendedores-263",
+      "type": "reference",
+      "note": "23/12/2026 PY: publicación institucional Crédito Agrícola de Habilitación acredita a Canal 11 Damoa TV Regional como fuente de cobertura en Horqueta, Paraguay; identidad respaldada por organismo público. No aporta señal continua ni permiso para IPTV."
+    },
+    {
+      "id": "PY-117",
+      "url": "https://www.youtube.com/channel/UCNuD_qpblvdB_vDlLcB1zyg",
+      "type": "reference",
+      "note": "23/12/2026 PY: canal audiovisual autodenominado CANAL 11 DAMOA con clips de Horqueta y antiguas emisiones en directo (2018); corresponde a la identidad documentada por CAH. No se verificó emisión activa 24/7, ni se extrae enlace temporal de YouTube. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-120",
+      "url": "https://www.gacetaweb.org/2016/05/canal-16-de-fernando-de-la-mora.html",
+      "type": "reference",
+      "note": "23/12/2026 PY: documento de GacetaWeb de mayo 2016 identifica Canal 16 de Fernando de la Mora; otras publicaciones del mismo medio mencionan TV Municipal. Identidad histórica, no confirma que siga emitiendo ni permiso para una fuente directa. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-115",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: la grilla oficial de GEN identifica Canal 10 Atyrá como operador/distribuidor en Atyrá, con GEN en canal 7. Referencia de presencia comercial territorial, no prueba que la señal local Canal 10 esté activa ni que pueda sustituirse por GEN. No autoriza copiar grilla de cable."
+    },
+    {
+      "id": "PY-136",
+      "url": "https://www.tigo.com.py/tv/grilla-de-senales/cable",
+      "type": "reference",
+      "note": "23/12/2026 PY: grilla comercial oficial de Tigo Paraguay lista Fe TV en canal 45. Confirma oferta legal en TV por cable, no HLS público ni derecho de redistribución; no copiar ni examinar señal de paga. Checker 0/2, Samsung no probado."
+    },
+    {
+      "id": "PY-NUEVO-2069",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.tvl.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha TVL TV publicada por Tele Paraguay (actualización 14/05/2026) declara oferta de vídeos, programas y música desde Lambaré. Referencia de identidad y soporte del medio, no prueba vídeo lineal, HLS ni autorización M3U. No extraer media de la app."
+    },
+    {
+      "id": "PY-127",
+      "url": "https://rpc.ift.org.mx/vrpc/pdfs/96506_220120003614_1927.pdf#page=2",
+      "type": "reference",
+      "note": "23/12/2026 PY: IFT México, oficio 048/2021, documenta cambio de Multimedios a Canal 6 en canal virtual 6.1. El proveedor Tele Paraguay clasifica Canal 6 Multimedios en México, no Paraguay, y la web del titular https://www.multimedios.com/telediario/local/cambio-al-canal-y-ventajas.html confirma cobertura mexicana. Alerta de posible identidad mal clasificada PY-127 (2200), sin external_ids ni URL. No afirmar equivalencia definitiva ni modificar número, grupo, identidad, estado o históricos; revisar origen de registro y distinguir homónimo nacional antes de cualquier cambio."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://www.tigo.com.py/tv/tigo-sports",
+      "type": "reference",
+      "note": "23/12/2026 PY: portal oficial Tigo Sports señala canales exclusivos y app de suscripción para fútbol de primera, Copa Paraguay y eventos según derechos. El registro permanente 2250 conserva external_id TigoSportsPlus.py@SD y alias Tigo Sports+; documentación oficial distingue ambas señales. No tratar candidata histórica como señal abierta ni probarla; no fusionar/sustituir identidades. La APF confirma en su portal transmisión de sorteos de 2027 por Tigo Sports: https://www.apf.org.py/noticias/el-futbol-paraguayo-comienza-a-palpitar-la-temporada-2027. Esto no concede derechos de redistribución."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/2226174965729711-que-diferencias-hay-entre-tigo-sports-y-tigo-sports",
+      "type": "reference",
+      "note": "23/12/2026 PY: Tigo diferencia Tigo Sports y Tigo Sports+ por contenidos; no utilizar el external_id Plus del registro 2250 para presumir señal principal. Mantener identidad y número hasta revisión explícita."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/1418174965551411-cuanto-cuesta-el-pase-de-tigo-sports-app",
+      "type": "reference",
+      "note": "23/12/2026 PY: ayuda oficial anuncia pase premium de Gs 69.000 por 30 días desde Paraguay con tarjeta emitida en el país y acceso incluido en planes elegibles de TV Tigo; renovación automática según https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/1370174965545411-tigo-sports-app-es-para-todos. Revisar vigencia y condiciones con el operador. También existe autenticación con proveedor admitido (ayuda Tigo). No integrar sesión, credenciales, DRM o enlaces premium en M3U."
+    },
+    {
+      "id": "PY-NUEVO-2073",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/28174965152811-en-que-dispositivos-puedo-visualizar-contenidos-de-tigo-sports-app-web",
+      "type": "reference",
+      "note": "23/12/2026 PY: Tigo da soporte a Android TV/TV Box, Windows/Mac y casting/AirPlay en receptores compatibles; Samsung utiliza Tizen, no Android TV. Otra ayuda advierte limitaciones de transmisión de partidos a Smart TV: verificar modelo/evento y usar equipo oficial compatible (sin eludir controles). No confirma reproducción por M3U/Tizen; no existe autorización de integración directa constatada. Checker no corresponde a acceso premium, Samsung no probado."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://www.telefuturo.com.py/contacto",
+      "type": "reference",
+      "note": "23/12/2026 12:15 PY: en la página oficial /envivo se observó Meridiano Informativo en directo con identidad Telefuturo y reloj del canal; reproducción avanzó a 640x360 y 1280x720 al seleccionar calidad oficial. Menú ofrece 360p, 720p y 1080p (1080p no probado). No se pudo confirmar audio ni obtener un enlace directo expresamente autorizado; el reproductor usa blob:. Las pruebas multimedia del checker para alternativas históricas no detectan ambas pistas (0/22); no equivale a recuperación ni prueba Samsung. Vía legal: solicitar al contacto oficial (telefuturo@telefuturo.com.py) una URL estable HLS audiovisual con autorización para cliente M3U/Tizen, o instrucciones oficiales. No se ha enviado solicitud ni aprobado candidato."
+    },
+    {
+      "id": "PY-092",
+      "url": "https://www.telefuturo.com.py/tfstream",
+      "type": "reference",
+      "note": "23/12/2026 PY: página oficial de contenido digital TF Stream, con grilla propia, reproductor Twitch de telefuturoparaguay y archivos YouTube. Es una alternativa de consulta web, no el simulcast lineal Telefuturo (PY-092): no sustituirlo ni asignar al mismo número; no extraer URLs ni habilitar descubrimiento. Reproducción de TF Stream no comprobada, checker y Samsung no probados."
+    },
+    {
+      "id": "PY-141",
+      "url": "https://milideasproduccion.wixsite.com/1000ideas",
+      "type": "reference",
+      "note": "23/12/2026 PY: sitio de 1000 Ideas Producciones, que declara producir contenidos y gestionar Canal 10 InterCable. Es la primera referencia de la productora para esta identidad; pie de página 2019, vigencia de la operación no confirmada. Dispone de contacto oficial. No se observó una señal directa HLS ni autorización de integración M3U. Checker y Samsung no probados. Próximo paso: consultar al operador por simulcast público autorizado."
+    },
+    {
+      "id": "PY-141",
+      "url": "https://municipalidadita.gov.py/ya-comenzo/",
+      "type": "reference",
+      "note": "23/12/2026 PY: la Municipalidad de Itá reconoce a 1000 Ideas Producciones por la cobertura de la Expo Frutilla. Corrobora la presencia local del medio; por sí sola no acredita disponibilidad actual de Canal 10 ni una señal directa. Checker y Samsung no probados."
+    },
+    {
+      "id": "PY-033",
+      "url": "https://cooptobati.com.py/uploads/CooperativaTobati_memoria-y-balance-2023.pdf#page=64",
+      "type": "reference",
+      "note": "23/12/2026 PY: memoria institucional 2023 de la Cooperativa Tobatí documenta contenidos educativos de salud para su programación en Estación Cristal. Evidencia histórica local; no acredita que exista hoy un simulcast ni identifica una URL directa. No modificar la alternativa histórica fallida. Checker y Samsung no probados para esta referencia."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.contrataciones.gov.py/licitaciones/convocatoria/324113-servicio-publicidad-propaganda-1/items-solicitados/lotes/0nxKqDNZ6ec%253D.html",
+      "type": "reference",
+      "note": "23/12/2026 PY: DNCP, ítem 6 de publicidad televisiva, identifica el Canal 8 de Cable Visión Color S.A. como pista del operador local. No demuestra por sí solo disponibilidad actual de la señal ni equivalencia con PY-107; preservar ambas identidades. Complementa sitio oficial ya registrado; no aporta HLS directo. Checker y Samsung no probados."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro público CONATEL de octubre 2026 identifica Cable Visión Color S.A. en Villarrica (Guairá), res. 2091/2020. Corrobora operador/localidad de la referencia DNCP; no autoriza redistribuir señales y no demuestra disponibilidad de HLS. Mantener PY-017 y PY-107 separados. Próximo paso: consulta al responsable de Visión TV sobre señal pública estable y uso externo autorizado; checker y Samsung no probados."
+    },
+    {
+      "id": "PY-084",
+      "url": "https://m3u.cl/canal-iptv/156_Rewind",
+      "type": "reference",
+      "note": "23/12/2026 PY: riesgo de clasificación territorial: el catálogo M3U.CL, fuente histórica de PY-084 (Rewind), identifica su ficha exacta Rewind como canal musical de Chile. Su lista PY aparece indexada con Rewind destacado y código cl, no py (https://m3u.cl/v2/lista.php?lista=PY; acceso directo no disponible durante búsqueda). La ficha original sí fue abierta. No implica prueba de equivalencia definitiva con PY-084 ni permiso de redistribución; preservar número 2240, identidad, grupo y métricas. Revisar trazabilidad antes de cualquier reclasificación. No se probó señal directa, checker ni Samsung."
+    },
+    {
+      "id": "PY-079",
+      "url": "https://www.youtube.com/@rcntvpy/streams",
+      "type": "reference",
+      "note": "23/12/2026 PY: canal de YouTube enlazado desde la propia página rcn.com.py/tv/ y con enlace recíproco; identifica a RCN Red Ciudadana de Noticias TV. En la pestaña Live, la última emisión visible corresponde al 02/10/2020, no se observó directo actual. El reproductor oficial web mostró Unable to play media. El sitio muestra un sello de infraestructura que enlaza a Wilohosting y dispone de contacto institucional. Consultar medio por HLS estable autorizado; la referencia no es señal, no extraer HLS temporal, checker y Samsung no probados."
+    },
+    {
+      "id": "PY-022",
+      "url": "https://play.google.com/store/apps/details?hl=en_GB&id=com.causacomun.magiadigital",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Causa Comun TV publicada por Tele Paraguay, actualizada 31/08/2026, declara aplicación audiovisual y proporciona soporte del proveedor. Se seleccionó el medio en https://teleparaguay.com.py/ (grilla Paraguay); reproductor en carga, 0x0, 0 segundos, readyState 0, blob. No se constató vídeo, HLS directo ni permiso M3U. No extraer media de la aplicación; checker no ejecutado para esta referencia (0/2 pruebas satisfactorias) y Samsung no probado."
+    },
+    {
+      "id": "PY-129",
+      "url": "https://play.google.com/store/apps/details?id=com.radiosenpy.canaldesalvacion",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Canal de Salvación TV publicada por Creativa MediApps, actualizada 17/12/2024; declara iniciativa audiovisual cristiana paraguaya y enlaza canaldesalvacion.org (ya registrado), con soporte de radiosenparaguay. Corrobora identidad y vía de consulta, no la disponibilidad actual de vídeo ni HLS público autorizado. No extraer media de la app; checker y Samsung no probados."
+    },
+    {
+      "id": "PY-055",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: se abrió Natalicio TV en el reproductor público del proveedor Tele Paraguay, grilla Paraguay; aunque rotulado ONLINE, quedó cargando con 0x0, 0 segundos, readyState 0, blob. Se verificó únicamente la presencia de una entrada con identidad nominal; no se obtuvo vídeo, HLS ni autorización M3U. Checker no ejecutado para esta referencia (0/2 pruebas satisfactorias); Samsung no probado. No aprobar."
+    },
+    {
+      "id": "PY-074",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: entrada Radio Iguazu Tv en grilla Paraguay del proveedor; seleccionada en reproductor público pero quedó cargando con 0x0, 0 segundos, readyState 0, blob. No se confirma identidad territorial exacta: existe homónimo Radio Yguazú en Puerto Iguazú, Argentina, cuyo sitio https://radioiguazu.com/ declara cobertura en CDE y Presidente Franco. No afirmar equivalencia, sustituir ni reclasificar; se requiere prueba de identidad de vídeo. Checker no ejecutado para esta referencia (0/2 pruebas satisfactorias); Samsung no probado."
+    },
+    {
+      "id": "PY-034",
+      "url": "https://www.twitch.tv/radiofarra",
+      "type": "reference",
+      "note": "23/12/2026, 15:16 PY: enlace a Twitch desde el sitio oficial https://farra.com.py/ y perfil recíproco de Radio Farra 101.3 FM Asunción. Webcast público «El Recreo» en video 1280x720, avance del reproductor 8,536 a 16,458 s, imagen del Puente de la Amistad con marca Farra y reloj local. Audio no comprobado (silenciado); confirma emisión audiovisual del medio, no equivalencia exacta con Farra Play. Checker #1081: las tres alternativas existentes 2341, 36 y 37 alcanzaron dos OK técnicos consecutivos, H.264/AAC 426x238; fallaron en Samsung históricamente, no publicadas. Referencia web solamente; no extraer HLS ni aprobar host/señal; solicitar URL estable y permiso al medio para integración M3U. Samsung pendiente."
+    },
+    {
+      "id": "PY-006",
+      "url": "https://www.alcance.com.py/radio",
+      "type": "reference",
+      "note": "23/12/2026, 15:17 PY: página oficial enlazada desde https://www.alcance.com.py/; reproductor LIVE TV de Alcance FM activado y observado con video 1920x1080, readyState 4, avance 74,005 a 78,019 s e imagen visible con reloj local; audio no silenciado, no comprobado auditivamente. Checker #1081: alternativa existente 2319 con nueve OK técnicos consecutivos H.264/AAC 1920x1080; Samsung históricamente falló, sigue sin publicación. Reproductor web blob no es URL M3U reutilizable; no se extrajo HLS ni se autorizó host o señal. Solicitar URL estable con autorización explícita del medio y verificar compatibilidad Samsung."
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.twitch.tv/somosgen",
+      "type": "reference",
+      "note": "23/12/2026 16:16 PY: perfil oficial enlazado explícitamente en https://www.gen.com.py/video/5593/universoparalelo-28052026-at-somosgen/. Identidad recíproca Nación Media y distribución Tigo 12/612, Personal 12, Claro 16, Copaco 8. Twitch mostraba OFFLINE al consultar; YouTube oficial https://www.youtube.com/@SomosGEN/streams mostraba programa UniversoParalelo del 23/12 finalizado hace 20 min, duración 1 h 47 min. No se observó vivo continuo ni se obtuvo URL multimedia autorizada. Checker #1082: alternativa existente 4237 falló ffprobe, 4175 pendiente; Samsung no probado para estas alternativas. Referencia web solamente; no extraer HLS temporal ni aprobar host."
+    },
+    {
+      "id": "PY-037",
+      "url": "https://www.nacionmedia.com/gen",
+      "type": "reference",
+      "note": "23/12/2026 PY: titular Nación Media identifica GEN como señal nacional con más de 100 cableoperadores asociados, producción en vivo 05:00–23:00 y acuerdo de cobertura argentina. Vía oficial para solicitar autorización M3U/URL estable al titular; no es señal directa ni prueba checker/Samsung."
+    },
+    {
+      "id": "PY-012",
+      "url": "https://rcc.com.py/nacionales/el-holding-de-medios-de-rcc-se-expande-llegando-al-departamento-de-san-pedro01/",
+      "type": "reference",
+      "note": "23/12/2026 PY: RCC identifica cableoperadora Cablemas de Santa Rosa del Aguaray, San Pedro, como distribuidora de RCC (canal 139). También figura en https://www.gen.com.py/senales/ (GEN canal 10). Pista territorial del operador, no confirma que Cablemás TV local PY-012 sea su señal propia ni autorización/reproducción; el histórico del canal falló por servidor inaccesible. Solicitar identidad y URL al operador; sin prueba Samsung."
+    },
+    {
+      "id": "PY-036",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN documenta Guayaibí Cable Visión, San Pedro, como distribuidora de GEN en canal 36. Coincidencia territorial/acrónimo con GCV Canal 10 Guajayví; no confirma emisión del canal local ni el número de distribución de este. Histórico DNS fallido. Solicitar identidad exacta y URL pública autorizada; sin prueba multimedia nueva ni Samsung."
+    },
+    {
+      "id": "PY-024",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN identifica dos operadores de Choré, San Pedro: Cacique Cable Visión (GEN 12) y Cable Visión Choré SRL (GEN 7). No permite asignar identidad del canal local Choré TV a ninguno ni confundirlo con Guayabí; rescate histórico DNS fallido. Pista territorial, no HLS ni evidencia de disponibilidad directa. Samsung pendiente."
+    },
+    {
+      "id": "PY-112",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN identifica CBC Cnel. Bogado Cable Visión, que distribuye GEN en canal 42. Coincidencia de sigla con CBC Canal 8, no confirma titularidad del canal local ni su emisión; Coronel Bogado, Itapúa (la página de GEN agrupa erróneamente en Misiones). No cambiar canal/número ni aprobar señal. Buscar confirmación del operador; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-126",
+      "url": "https://www.gen.com.py/senales/",
+      "type": "reference",
+      "note": "23/12/2026 PY: GEN confirma operador Cable Color Caaguazú como distribuidor de GEN en canal 57. Coincidencia nominal y territorial con Canal 41 TV Cable Color Caaguazú, sin prueba de titularidad o emisión del canal 41 ni autorización M3U. No confundir numeración de GEN con canal local. Solicitar fuente propia autorizada; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-122",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=2",
+      "type": "reference",
+      "note": "23/12/2026 PY: TVChannel.world identifica Canal 2 Teve con Entretenimientos Piribebuy S.A. (https://tvchannel.world/channel/canal-2-teve-py/); registro oficial CONATEL octubre 2026 corrobora operador licenciado en Piribebuy, res. 1563/2017, vencimiento 11/12/2027. La relación canal-operador sigue siendo candidata de metadatos; no se documenta emisión web ni permiso. Solicitar confirmación/URL autorizada; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-045",
+      "url": "https://play.google.com/store/apps/details?id=com.losangelesmagiadigital.app",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha de Los Angeles TV Radio, publicada por Tele Paraguay, declara medio audiovisual de Asunción con programas en vivo y música. Aplicación no instalada ni probada. Corrobora identidad y relación con proveedor Tele Paraguay; no equivale a permiso de redistribución ni URL directa."
+    },
+    {
+      "id": "PY-045",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026 PY: portal de Tele Paraguay (proveedor identificado también en ficha Play Store de Los Angeles TV Radio). Selección de Los Angeles TV, Paraguay, en reproductor público: imagen musical visible, video 480x360, readyState 4, no pausado, avance 35,232 a 39,724 s; audio silenciado, no verificado auditivamente. Checker #1083: alternativa histórica 2350 con 30 OK multimedia consecutivos, 480x360; Samsung históricamente falló. No se confirma si corresponde al mismo endpoint; no se extrajo URL ni se verificó autorización para M3U. Solicitar enlace estable y permiso al proveedor/medio antes de nueva prueba; continúa SIN SEÑAL."
+    },
+    {
+      "id": "PY-150",
+      "url": "https://play.google.com/store/apps/details?id=com.pdsradiotv",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha PDS Radio y TV declara su web y portales alternativos de audio turadio.com.py y paraguayonline.net; confirma nombre/mercado. Aplicación no instalada, TV lineal no probada. Precaución: la página en vivo del dominio declarado (pdsdigital.com.py) mostró numerosos enlaces ajenos de spam/apuestas en la consulta textual; posible alteración, no confirmada. No extraer ni incorporar dicha página o señal hasta confirmación de seguridad y titularidad por el medio. Checker/Samsung sin prueba."
+    },
+    {
+      "id": "PY-139",
+      "url": "https://play.google.com/store/apps/details?hl=es_PY&id=com.luquepuroite",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha Luque Puroite Radio TV publicada por CamaronHosting identifica radio y TV de Luque, Paraguay. La web previamente registrada mostraba una página de alojamiento. App no instalada, señal no verificada. Solicitar al medio URL estable y permiso; checker/Samsung pendientes."
+    },
+    {
+      "id": "PY-139",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/05/RNST-Radiodifusion-Sonora-de-Pequena-y-Mediana-Cobertura-05.2026.pdf#page=4",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro regulatorio CONATEL mayo 2026 identifica Asociación Luque Puroité, FM 87.9, ZPC764, res. 2233/2022. Confirma titularidad radiofónica/localidad, no licencia ni transmisión de TV ni autorización M3U. Vía para confirmar identidad y titular; sin checker/Samsung."
+    },
+    {
+      "id": "PY-135",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/05/RNST-Radiodifusion-Sonora-de-Pequena-y-Mediana-Cobertura-05.2026.pdf#page=4",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro regulatorio CONATEL mayo 2026 identifica Frutillar FM, ZPD936, 101.7 FM, Areguá, Comisión de Productores de Frutilla Cocué Guazú, res. 26/2021. Evidencia de la radio y su titular, no de un simulcast de TV ni permiso de M3U. Solicitar confirmación audiovisual al medio; sin checker/Samsung."
+    },
+    {
+      "id": "PY-097",
+      "url": "https://www.diputados.gov.py/application/files/7717/3098/5041/7_dias_32_2024.pdf#page=3",
+      "type": "reference",
+      "note": "23/12/2026 PY: publicación institucional Cámara de Diputados describe TV Cámara y convenios de distribución con Tigo, Personal, Claro, Copaco y cableoperadores, así como transmisión de sesiones. Página TV institucional inaccesible durante consulta; canal YouTube ya registrado. Checker #1083: alternativas 2390/107 con 29/30 OK consecutivos, MPEG-2/MP2, 720x480; Samsung registró solo audio. Solicitar alternativa H.264/AAC estable y autorización al titular; no publicar ni afirmar compatibilidad."
+    },
+    {
+      "id": "PY-NUEVO-2081",
+      "url": "https://www.urbana.com.py/comercial",
+      "type": "reference",
+      "note": "23/12/2026 PY: condiciones comerciales oficiales identifican Hispanoamérica TV del Paraguay S.A. (Latele/Urbana FM). Evidencia de titularidad de radio/marca, no confirma canal lineal Urbana TV ni emisión audiovisual. Solicitar información al medio; sin URL multimedia, checker o Samsung."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.radiosenpy.visioncomunicaciones",
+      "type": "reference",
+      "note": "23/12/2026 PY: ficha publicada por Creativa MediApps se identifica como aplicación oficial de Canal 8 Visión TV de Villarrica; última actualización 15/04/2023; el soporte enlaza radiosenparaguay.com. Aplicación no instalada ni reproducción comprobada. Identidad exacta PY-017, no fusionar con PY-107. Solicitar URL estable H.264/AAC y permiso al medio/proveedor; checker #1085 alternativa 2329 fallida, Samsung histórico fallido."
+    },
+    {
+      "id": "PY-017",
+      "url": "https://www.youtube.com/watch?v=vNbE7cDrpy4",
+      "type": "reference",
+      "note": "23/12/2026 PY: publicación histórica del perfil Visión Comunicaciones (30/01/2019) identifica expresamente Canal 8 Visión TV de Villarrica, Paraguay. Corrobora marca/localidad; no es transmisión lineal actual ni prueba checker/Samsung. No extraer HLS temporal ni confundir PY-017 con PY-107."
+    },
+    {
+      "id": "PY-052",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026, 18:15 PY: reproductor público de Tele Paraguay seleccionado Ñandeportetepe, Paraguay. Imagen visible con rótulo/marca Ñande Portetepe dentro del video y escena agrícola, 640x360, readyState 4, avance 40,145 a 45,170 s, audio silenciado/no verificado auditivamente. Corrobora identidad del canal previamente listado por Grupo Alfa Comunicaciones EAS en mediosenparaguay.com. Checker #1085: alternativa existente no OK, Samsung histórico fallido; no se obtuvo URL directa ni permiso de M3U. No aprobar ni publicar; consultar proveedor/medio."
+    },
+    {
+      "id": "PY-063",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026, 18:15 PY: reproductor público PARANA MEDIOS; video 1920x1080, readyState 4, avance 6,211 a 9,580 s, imagen con logo Paraná Medios, Radio Paraná 89.7 FM, reloj local y gráfica radiofónica. Audio silenciado/no verificado auditivamente; no afirmar programación audiovisual lineal más allá del video observado. App previa del mismo proveedor confirma nombre. No confundir con Paraná TV ni RTV 12. Sin señal directa aprobada, checker/Samsung no probados."
+    },
+    {
+      "id": "PY-069",
+      "url": "https://play.google.com/store/apps/details?id=com.farfanonline.magiadigitalpy",
+      "type": "reference",
+      "note": "23/12/2026 PY: app PROGRESO TV - CARAPEGUÁ del proveedor Tele Paraguay, actualizada 21/11/2026, declara radio musical tropical y TV online. Coincide localidad/departamento con ficha TuTV que no pudo reproducir. Aplicación no instalada, no constituye autorización ni HLS; checker/Samsung no probados."
+    },
+    {
+      "id": "PY-069",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026, 18:15 PY: selección PROGRESO TV en página pública; video 1280x720, readyState 4, avance 5,026 a 8,361 s. Pantalla oscura con logo animado Progreso TV Carapeguá Paraguay y reloj 18:15; no se vio programación ni se verificó audio (silenciado). Candidato de identidad confirmado por app del mismo proveedor; no prueba de emisión completa, checker o Samsung. Sin URL directa ni permiso M3U. Solicitar señal autorizada."
+    },
+    {
+      "id": "PY-022",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026, 18:15 PY: selección Causa Comun en el reproductor del proveedor de su app Play Store. Video 1092x614, readyState 4, avance 5,439 a 11,420 s; imagen en movimiento de fauna con reloj local y logotipo C en pantalla. Audio silenciado/no verificado auditivamente. Identidad concordante con nombre/app, no prueba de derechos del contenido ni autorización M3U. Sin URL directa ni pruebas checker/Samsung; solicitar medio/proveedor."
+    },
+    {
+      "id": "PY-029",
+      "url": "https://teleparaguay.com.py/",
+      "type": "reference",
+      "note": "23/12/2026, 18:16 PY: página de Tele Paraguay ofrece Diario La Jornada, enlaza el dominio oficial diariolajornada.com.py y su perfil social. Reproductor seleccionado: imagen musical 720x480, readyState 4, avance 40,928 a 44,506 s. Sin logo visible dentro de la señal en las capturas, por tanto identidad del contenido no concluyente aunque coincide la ficha del proveedor; audio silenciado. No aprobar señal ni verificar derechos, no hay URL autorizada ni checker/Samsung."
+    },
+    {
+      "id": "PY-119",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/01/RNST_CABLE_ENE.pdf#page=3",
+      "type": "reference",
+      "note": "23/12/2026 PY: registro cable de CONATEL enero 2026 identifica operador local de San Joaquín, Caaguazú, resolución 538/2022, vencimiento 30/03/2032; no localizado en texto consultado de octubre 2026. TVChannel.world registra Canal 15 San Joaquín con LN Producciones (dato de directorio no corroborado). Pista territorial únicamente; no prueba vínculo canal-operador o señal autorizada, checker/Samsung no probados."
+    },
+    {
+      "id": "PY-123",
+      "url": "https://www.conatel.gov.py/wp-content/uploads/2026/10/RNST_CABLE_OCT.pdf#page=1",
+      "type": "reference",
+      "note": "23/12/2026 PY: CONATEL octubre 2026 confirma operadores de cable con cobertura Iturbe, Guairá (res. 334/2022 y 745/2023). La búsqueda indexada de 1000 Noticias del 13/09/2026 cita Canal 4 Iturbe como fuente de información de obras; artículo completo no recuperable. Pista reciente de identidad/localidad, sin relación comprobada con los operadores, sin emisión directa o permiso M3U ni checker/Samsung."
+    },
+    {
+      "id": "PY-NUEVO-2075",
+      "url": "https://ayuda.tigo.com.py/hc/centro-de-ayuda/articles/2231174965730411-cual-es-la-grilla-de-canales-del-plan-tigo-on_etv-lite",
+      "type": "reference",
+      "note": "23/12/2026 PY: grilla oficial Tigo ONEtv Lite lista canales denominados Institucional en posiciones 1, 99, 299, 599, 899, no menciona nombre exacto Tigo Informativo. Directorio comunitario lo atribuye a Millicom como feed regional SD; identidad pendiente, no fusionar ni renumerar. Consultar Tigo para confirmar si existe señal separada y distribución autorizada; grilla corresponde a servicio contratado, no M3U libre. Sin checker/Samsung."
     }
   ],
   "reference_catalogs": [
